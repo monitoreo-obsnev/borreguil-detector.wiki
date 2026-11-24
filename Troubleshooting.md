@@ -1,0 +1,21 @@
+*[Versión en español](Problemas-frecuentes)*
+
+# Troubleshooting
+
+| What happens | What to do |
+|---|---|
+| Windows blocks the app | **More info → Run anyway**. |
+| macOS: "cannot be verified" | Right-click → **Open**. If it persists, in Terminal: `xattr -dr com.apple.quarantine /path/to/Borreguil`. |
+| The browser does not open | Go to http://localhost:8501. |
+| Earth Engine error | Check the project identifier and click **🔑 Authenticate GEE** and **✓ Test connection** again. |
+| It is very slow | Use Earth Engine instead of Planetary Computer. |
+| The radar appears as "skipped" | It is only read with Earth Engine. With Planetary Computer, the app uses the version of the model without radar by itself. |
+| Purity appears as "—" | It needs Earth Engine. |
+| "The Shapefile is missing .dbf and .shx" | Select all its files at once (`.shp`, `.dbf`, `.shx` and `.prj`) or upload it as a `.zip`. |
+| When uploading the field points, all of them come out as borreguil | The file has no label column. Add a `presence` column (1 = borreguil, 0 = no). See [Field points](Field-points). |
+| "The table has changed since this model was trained" | You verified, added or removed points, or changed the variables. Read the new samples under **2 · Table** and train again under **3 · Model**. |
+| The model does poorly in my area | It was trained only in Sierra Nevada. Review points, mark them as verified and tick **Add my points to the model's and retrain it**. |
+
+Still not working? Use the **💬 Suggest a change or report an error** button of the app, or
+open an [issue on GitHub](https://github.com/Bea-Cazorla/borreguil-detector/issues/new/choose)
+with your operating system and the text of the console window.

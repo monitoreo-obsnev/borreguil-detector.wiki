@@ -1,0 +1,21 @@
+*[English version](Troubleshooting)*
+
+# Problemas frecuentes
+
+| Qué pasa | Qué hacer |
+|---|---|
+| Windows bloquea la app | **Más información → Ejecutar de todas formas**. |
+| macOS: «no se puede comprobar» | Clic derecho → **Abrir**. Si sigue, en Terminal: `xattr -dr com.apple.quarantine /ruta/a/Borreguil`. |
+| El navegador no se abre | Entra en http://localhost:8501. |
+| Error de Earth Engine | Revisa el identificador del proyecto y vuelve a pulsar **🔑 Autenticar GEE** y **✓ Probar conexión**. |
+| Va muy lento | Usa Earth Engine en vez de Planetary Computer. |
+| El radar sale como «omitido» | Solo se lee con Earth Engine. Con Planetary Computer, la app usa sola la versión del modelo sin radar. |
+| La pureza sale como «—» | Necesita Earth Engine. |
+| «Al Shapefile le falta .dbf y .shx» | Selecciona a la vez todos sus ficheros (`.shp`, `.dbf`, `.shx` y `.prj`) o súbelo en un `.zip`. |
+| Al subir los puntos de campo, todos salen como borreguil | El fichero no trae columna de etiqueta. Pon una columna `presence` (1 = borreguil, 0 = no). Ver [Puntos de campo](Puntos-de-campo). |
+| «La tabla ha cambiado desde que se entrenó este modelo» | Has verificado, añadido o quitado puntos, o cambiado las variables. Lee las muestras nuevas en **2 · Tabla** y vuelve a entrenar en **3 · Modelo**. |
+| El modelo acierta poco en mi zona | Se entrenó solo en Sierra Nevada. Revisa puntos, márcalos como verificados y marca **Sumar mis puntos a los del modelo y reentrenarlo**. |
+
+¿Sigue sin funcionar? Usa el botón **💬 Sugerir un cambio o informar de un error** de la app, o
+abre una [issue en GitHub](https://github.com/Bea-Cazorla/borreguil-detector/issues/new/choose)
+con tu sistema operativo y el texto de la ventana de consola.

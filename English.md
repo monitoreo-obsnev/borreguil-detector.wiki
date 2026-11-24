@@ -1,0 +1,52 @@
+*[Versión en español](Home)*
+
+# Borreguil mapper
+
+**Borreguiles** are the wet meadows of high mountains (*mountain wet meadows*; in Spanish,
+*cervunales higroturbosos*). This app helps you **find them in an area** and **map them** with
+satellite imagery, relief and aerial imagery, and Random Forest models trained in Sierra
+Nevada. Managers with no previous experience can use it, but the method is scientific: every
+result comes with its validation.
+
+## What it does
+
+1. **It looks at your points.** For each point it computes variables from Sentinel-1 (radar),
+   Sentinel-2, relief and the texture of the aerial image, and a Random Forest trained in
+   Sierra Nevada estimates the probability that it is a borreguil, and of which type
+   (environment, moisture and purity).
+2. **It lets you review them.** You see each point on the orthophoto, verify it as borreguil or
+   not (with who reviews, their profile and their certainty) and correct its type.
+3. **It maps your area.** With the reviewed points it trains a model for your area, validates
+   it by zones and classifies every 10 m pixel.
+
+No points? The app generates them at random in your area.
+
+## Where to start
+
+| I want to... | Page |
+|---|---|
+| Install the app, connect Earth Engine and run the first test | [Getting started](Getting-started) |
+| Prepare my field data (template, columns, absences) | [Field points](Field-points) |
+| Understand the results and review the points | [Reviewing points](Reviewing-points) |
+| Map borreguiles in my area and know how many points I need | [Borreguil map](Borreguil-map) |
+| Solve a problem | [Troubleshooting](Troubleshooting) |
+
+The [full manual](https://github.com/Bea-Cazorla/borreguil-detector/blob/main/MANUAL.md) (in
+Spanish) explains every option in detail.
+
+## How accurate it is
+
+| Starting model | Variables | AUC (validation by basins) | Where it can be used |
+|---|---|---|---|
+| `rf_sierra_nevada` | 27 | 0.847 (0.833 without radar) | Anywhere |
+| `rf_sierra_nevada_cir` | 32 (adds the PNOA infrared orthophoto) | 0.945 | Andalusia, Catalonia and the Canary Islands |
+
+Both were trained with 769 points from Sierra Nevada. **In other mountains, review the results
+before trusting them**: the app tells you how many of your field points it gets right and lets
+you add them to the model.
+
+## Suggestions and errors
+
+To suggest a change or report something that does not work, use the **💬 Suggest a change or
+report an error** button of the app (side panel, at the bottom), or open an
+[issue on GitHub](https://github.com/Bea-Cazorla/borreguil-detector/issues/new/choose).

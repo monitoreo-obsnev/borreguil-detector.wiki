@@ -1,0 +1,83 @@
+*[English version](Reviewing-points)*
+
+# Revisar puntos
+
+Al terminar el análisis, los resultados salen en la pestaña **📍 Verdad terreno**. El
+desplegable **🧭 Modelo usado y acierto con tus puntos de campo** dice qué modelo ha dado la
+probabilidad y, si hay puntos de campo, cuántos borreguiles y ausencias acierta.
+
+## Quién revisa
+
+Encima de las pestañas de resultados puedes escribir **quién revisa** y elegir su **perfil**
+(estudiante, gestor/a o investigador/a). Se apuntan en cada punto que verifiques o añadas en el
+mapa, junto con la **certidumbre** que indiques al hacerlo. Todo es opcional y sale en las
+descargas (`observer`, `expertise`, `certainty`).
+
+## Las seis pestañas
+
+| Pestaña | Para qué |
+|---|---|
+| **Mapa de los puntos** | Todos los puntos, coloreados por decisión. Con **➕ Añadir puntos pinchando en el mapa** añades sitios que conoces. |
+| **Revisar puntos** | La tabla de puntos. Al seleccionar uno sale su ficha y puedes verificarlo, quitarlo o revisar su tipo. |
+| **Probabilidades** | El reparto de probabilidades: dos grupos separados quieren decir que el modelo distingue bien. |
+| **Peso de las variables** | Qué variables pesan más en el modelo. |
+| **Tipos y distribuciones** | Los tipos de borreguil (ambiente, humedad y pureza) y la distribución de cada variable. |
+| **Descargas** | Excel, CSV, `puntos.geojson` (para volver a cargar tu trabajo) y el mapa en HTML. |
+
+## La ficha de un punto
+
+Al seleccionar una fila en **Revisar puntos**:
+
+- **Lo que más pesa en el modelo**: el valor del punto en las variables que más pesan.
+- **📈 Este punto frente a los borreguiles verdaderos**: para cada variable, dónde cae el punto
+  entre los borreguiles con los que aprendió el modelo (de 0 a 100). La franja verde es la
+  mitad central de ellos; el **rombo gris**, el no borreguil típico. Si el punto está más cerca
+  del rombo que de la franja, se parece más a un no borreguil.
+- La **ortofoto** con el píxel de 10 m del punto (recuadro amarillo).
+
+## Verificar
+
+Con uno o varios puntos seleccionados:
+
+- **✓ Marcar como borreguil verificado** o **✗ Marcar como no borreguil verificado**. Al lado
+  puedes indicar la **certidumbre**: **alta** (no hay duda), **media** (hay alguna duda) o
+  **baja** (es lo más probable, pero hay bastante duda). Si no sabes decir si es borreguil, no
+  lo verifiques.
+- **🗑 Quitar del análisis**: lo quita del mapa, la tabla y las descargas.
+
+Los verificados cuentan para medir cuánto acierta el modelo. En **🧭 Modelo usado…**, el
+desplegable **Acierto según la certidumbre y el perfil de quien revisa** separa los aciertos:
+si el modelo falla sobre todo en los puntos de certidumbre baja, puede que el error esté en la
+etiqueta y no en el modelo.
+
+## Revisar el tipo
+
+Si el punto es borreguil, sale **🌿 Revisar el tipo de borreguil**. La app propone:
+
+- **Ambiente**: arroyo, laguna o ladera, por la cercanía a lagunas y a los ríos y arroyos de
+  OpenStreetMap.
+- **Humedad**: húmedo o seco, por el NDMI.
+- **Pureza**: cuánto verde hay en el píxel de 10 m, según su NDVI de inicio de verano. Es
+  **puro** si llega al 75 %; si no, **mixto-agua** si el píxel es agua o toca agua, y
+  **mixto-roca** si no. Necesita Earth Engine.
+
+Confírmalo o corrígelo mirando la ortofoto y pulsa **✓ Guardar tipo revisado**. Solo los tipos
+revisados sirven para entrenar el mapa de tipos.
+
+## Añadir puntos pinchando en el mapa
+
+En **Mapa de los puntos**, activa **➕ Añadir puntos pinchando en el mapa**, pincha donde sepas
+si hay borreguil y contesta **✓ Aquí hay borreguil**, **✗ Aquí no hay** o **? No estoy seguro**
+(con la certidumbre, si quieres). La app lee solo ese punto y dice qué opinaba el modelo antes
+de saber tu respuesta. Es útil en un taller con quien conoce el terreno.
+
+## Reentrenar el modelo con tus puntos
+
+En el panel lateral, **Modelo de partida**, marca **Sumar mis puntos a los del modelo y
+reentrenarlo**. La app vuelve a entrenar el modelo con los 769 puntos de Sierra Nevada y todos
+tus puntos con etiqueta, en el momento y sin volver a ejecutar. Mientras esté marcada, se
+reentrena cada vez que verificas o añades un punto, y **🧭 Modelo usado…** compara el acierto
+en tus puntos con y sin ellos. Para usarlo otro día: **💾 Guardar el modelo reentrenado**, debajo
+de las pestañas.
+
+**Siguiente paso:** [Mapa de borreguil](Mapa-de-borreguil).

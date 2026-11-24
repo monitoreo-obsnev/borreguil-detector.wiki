@@ -1,0 +1,64 @@
+*[Versión en español](Puntos-de-campo)*
+
+# Field points
+
+They are the places where you already know whether there is a borreguil, because you visited
+them or from the orthophoto. They are used to **measure how well the model does**, to
+**retrain it** and to **map your area**.
+
+They can go in two places of the side panel:
+
+- **Inside "Your points"**, in a `presence` column. The app reads them directly.
+- **In a separate file**, under **Optional: field points to check the model**. If a field
+  point is less than 20 m from one of your points, it labels it; otherwise, it adds it.
+
+## The template
+
+Download it on the start screen (**⬇ Download the field data template (Excel)**). It is the
+same for all partners. One row per point; only the point and `presence` are required:
+
+| Column | Values | Required? |
+|---|---|---|
+| `lon`, `lat` | decimal degrees, WGS84 | yes |
+| `presence` | `1` borreguil · `0` not a borreguil | yes |
+| `id` | anything (if missing, the app sets one) | no |
+| `doubtful` | `1` if you cannot tell: it does not count | no |
+| `environment` | `stream` · `lake` · `slope` | no (only if `presence` = 1) |
+| `moisture` | `wet` · `dry` | no (only if `presence` = 1) |
+| `purity` | `pure` · `mixed-water` · `mixed-rock` | no (only if `presence` = 1) |
+| `method` | `field` · `orthophoto` | recommended |
+| `date` | `YYYY-MM-DD` | recommended |
+| `observer` | who observed or reviewed the point | no |
+| `expertise` | `student` · `manager` · `researcher` | no |
+| `certainty` | `high` · `medium` · `low`: how sure the answer is | no |
+| `notes` | text | no |
+
+- Save it as CSV (`lon` and `lat` columns) or as GeoJSON, Shapefile or KML with those column
+  names.
+- **The type counts by level**: a point with only `moisture` is useful for the moisture model.
+  Spanish values also work (`arroyo`, `húmedo`, `puro`…).
+- The definition of each value is in `plantilla/definitions_EN.md`. Use the same criterion for
+  every point.
+
+## Include absences
+
+The places where you have checked there is **no** borreguil (`presence` = 0) are worth as much
+as the borreguiles. Without them, how well the model does cannot be measured properly and the
+borreguil yes-or-no map cannot be made: **the app never invents absences**.
+
+## Other column names
+
+If your file carries the label under another name (`Borreguil`, `presencia`, `label`,
+`clase`…, case-insensitive) with yes/no, 1/0 (also 1.0/0.0), sí/no or true/false values, the
+app recognises it. When you upload the file it says which column it has read and how many
+borreguiles and non-borreguiles there are. If the column exists but its values cannot be
+understood, no point is used, so that absences are never taken as borreguiles.
+
+**With no label column at all** (only in the field-points file), every point is taken as a
+borreguil. It shows how many borreguiles the model gets right, but it brings no absences.
+
+## Saving your work
+
+Under **Downloads**, `puntos.geojson` carries your points with the template columns: what you
+verified, the reviewed type, who reviewed and with what certainty. Next time, upload it under
+**Your points** and carry on where you left off.

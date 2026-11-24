@@ -1,0 +1,66 @@
+*[English version](Field-points)*
+
+# Puntos de campo
+
+Son los sitios donde ya sabes si hay borreguil, por haberlos visitado o por la ortofoto. Sirven
+para **medir cuánto acierta el modelo**, para **reentrenarlo** y para **hacer el mapa de tu
+zona**.
+
+Pueden ir en dos sitios del panel lateral:
+
+- **Dentro de «Tus puntos»**, en una columna `presence`. La app los lee directamente.
+- **En un fichero aparte**, en **Opcional: puntos de campo para comprobar el modelo**. Si un
+  punto de campo está a menos de 20 m de uno de tus puntos, lo etiqueta; si no, lo añade.
+
+## La plantilla
+
+Descárgala en la pantalla de inicio (**⬇ Descargar la plantilla de datos de campo (Excel)**).
+Es la misma para todos los socios. Una fila por punto; solo son obligatorios el punto y
+`presence`:
+
+| Columna | Valores | ¿Obligatoria? |
+|---|---|---|
+| `lon`, `lat` | grados decimales, WGS84 | sí |
+| `presence` | `1` borreguil · `0` no borreguil | sí |
+| `id` | cualquiera (si falta, la app pone uno) | no |
+| `doubtful` | `1` si no sabes decirlo: no cuenta | no |
+| `environment` | `stream` · `lake` · `slope` | no (solo si `presence` = 1) |
+| `moisture` | `wet` · `dry` | no (solo si `presence` = 1) |
+| `purity` | `pure` · `mixed-water` · `mixed-rock` | no (solo si `presence` = 1) |
+| `method` | `field` · `orthophoto` | recomendada |
+| `date` | `AAAA-MM-DD` | recomendada |
+| `observer` | quién observó o revisó el punto | no |
+| `expertise` | `student` · `manager` · `researcher` | no |
+| `certainty` | `high` · `medium` · `low`: lo segura que es la respuesta | no |
+| `notes` | texto | no |
+
+- Se guarda como CSV (columnas `lon` y `lat`) o como GeoJSON, Shapefile o KML con esos
+  nombres de columna.
+- **El tipo cuenta por niveles**: un punto con solo `moisture` sirve para el modelo de humedad.
+  Los valores también valen en español (`arroyo`, `húmedo`, `puro`…).
+- La definición de cada valor está en `plantilla/definitions_EN.md`. Usa el mismo criterio en
+  todos los puntos.
+
+## Incluye ausencias
+
+Los sitios donde has comprobado que **no** hay borreguil (`presence` = 0) valen tanto como los
+borreguiles. Sin ellos no se mide bien cuánto acierta el modelo ni se puede hacer el mapa de
+borreguil sí o no: **la app no se inventa ausencias**.
+
+## Otros nombres de columna
+
+Si tu fichero ya trae la etiqueta con otro nombre (`Borreguil`, `presencia`, `label`, `clase`…,
+sin distinguir mayúsculas) y valores sí/no, 1/0 (también 1.0/0.0), yes/no o true/false, la app
+la reconoce. Al subir el fichero dice qué columna ha leído y cuántos borreguiles y no
+borreguiles hay. Si la columna existe pero sus valores no se entienden, no se usa ningún punto,
+para no tomar ausencias por borreguiles.
+
+**Sin ninguna columna de etiqueta** (solo en el fichero de puntos de campo), cada punto se toma
+como borreguil. Sirve para ver cuántos borreguiles acierta el modelo, pero no aporta
+ausencias.
+
+## Guardar tu trabajo
+
+En la pestaña **Descargas**, `puntos.geojson` lleva tus puntos con las columnas de la
+plantilla: lo que verificaste, el tipo revisado, quién revisó y con qué certidumbre. La próxima
+vez, súbelo en **Tus puntos** y sigues donde lo dejaste.

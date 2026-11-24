@@ -1,0 +1,71 @@
+*[English version](Getting-started)*
+
+# Primeros pasos
+
+## 1. Descargar y abrir la app
+
+No hay que instalar nada: se descarga, se descomprime y se ejecuta. En la página de
+[Releases](https://github.com/Bea-Cazorla/borreguil-detector/releases) descarga el archivo de
+tu sistema:
+
+| Tu ordenador | Archivo |
+|---|---|
+| Windows 10/11 | `Borreguil-windows.zip` |
+| macOS Apple Silicon (M1–M4) | `Borreguil-macos-arm64.zip` |
+| macOS Intel | `Borreguil-macos-intel.zip` |
+| Linux | `Borreguil-linux.tar.gz` |
+
+- **Windows**: extrae el `.zip` y abre `Borreguil.exe`. Si sale «Windows protegió su PC»,
+  pulsa **Más información → Ejecutar de todas formas**.
+- **macOS**: la primera vez, clic derecho sobre `Borreguil` → **Abrir** → **Abrir**.
+- **Linux**: `tar -xzf Borreguil-linux.tar.gz`, `cd Borreguil` y `./Borreguil`.
+
+Se abre una ventana de consola (no la cierres) y, a los pocos segundos, la app en el
+navegador. Si no se abre sola, entra en http://localhost:8501. El primer arranque tarda
+30–60 segundos.
+
+## 2. Earth Engine o Planetary Computer
+
+La app calcula las variables con uno de estos dos servicios gratuitos. Se elige en el panel
+lateral, en **Fuente de datos satelitales**.
+
+| | Google Earth Engine | Microsoft Planetary Computer |
+|---|---|---|
+| Cuenta | Hace falta (gratuita para uso académico y no comercial) | No |
+| Velocidad | Segundos: calcula en los servidores de Google | Más lento: descarga las imágenes |
+| Radar (Sentinel-1) | Sí (AUC 0,847) | No: usa un modelo sin radar (AUC 0,833) |
+| Pureza del borreguil y mapa de tu zona | Sí | No |
+
+**Conectar Earth Engine** (una sola vez por ordenador):
+
+1. Regístrate en https://earthengine.google.com con uso no comercial y crea o elige un
+   proyecto de Google Cloud. Anota su identificador (por ejemplo, `ee-tunombre`).
+2. En la app: **Fuente de datos satelitales** → **🌍 Google Earth Engine**, escribe el
+   proyecto en **Proyecto Google Earth Engine** y pulsa **🔑 Autenticar GEE**.
+3. Elige tu cuenta de Google en el navegador y acepta. Después, **✓ Probar conexión**.
+
+Las credenciales se quedan en tu ordenador.
+
+## 3. La primera prueba: 20 puntos de ejemplo
+
+En la pantalla de inicio, pulsa **▶ Probar con 20 puntos de ejemplo de Sierra Nevada**. La app
+analiza 12 borreguiles y 8 sitios sin borreguil (con Earth Engine, alrededor de un minuto) y
+enseña los resultados. Es la forma más rápida de ver qué hace.
+
+## 4. Con tus puntos
+
+En el panel lateral, **Datos de entrada**:
+
+- **¿Tienes puntos?** Elige **📁 Subir archivo** y súbelos en **Tus puntos** (KML, GeoJSON,
+  Shapefile o CSV). Un Shapefile se sube seleccionando a la vez todos sus ficheros (`.shp`,
+  `.dbf`, `.shx` y `.prj`) o en un `.zip`.
+- **¿No tienes puntos?** Elige **🎲 Generar aleatoriamente en el área**, indica el área y la
+  estrategia: **Repartidos por altitud** (cinco franjas iguales), **Al azar** o **Al azar,
+  separados una distancia mínima**.
+- **¿Tienes datos de campo en un fichero aparte?** Súbelos en **Opcional: puntos de campo para
+  comprobar el modelo**. Ver [Puntos de campo](Puntos-de-campo).
+
+Después pulsa **▶ Ejecutar pipeline**, abajo del todo en el panel lateral. Con 20 puntos tarda
+alrededor de un minuto.
+
+**Siguiente paso:** [Revisar puntos](Revisar-puntos).
