@@ -17,9 +17,9 @@ descargas (`observer`, `expertise`, `certainty`).
 
 | Pestaña | Para qué |
 |---|---|
-| **Mapa de los puntos** | Todos los puntos, coloreados por decisión. Con **➕ Añadir puntos pinchando en el mapa** añades sitios que conoces. |
+| **Mapa de los puntos** | Todos los puntos, coloreados por su resultado. Con **➕ Añadir puntos pinchando en el mapa** añades sitios que conoces. |
 | **Revisar puntos** | La tabla de puntos. Al seleccionar uno sale su ficha y puedes verificarlo, quitarlo o revisar su tipo. |
-| **Resumen de los puntos** | Lo que ha encontrado la app: cuántos puntos hay de cada decisión; el reparto de probabilidades (dos grupos separados quieren decir que el modelo distingue bien), y los tipos de borreguil (ambiente, humedad y pureza), cada categoría con su color, el mismo en toda la app: arroyo verde, laguna azul, ladera amarillo verdoso. |
+| **Resumen de los puntos** | Lo que ha encontrado la app: el reparto de probabilidades (dos grupos separados quieren decir que el modelo distingue bien); cuántos puntos hay de cada resultado, y los tipos de borreguil (ambiente, humedad y pureza), cada categoría con su color, el mismo en toda la app: arroyo verde, laguna azul, ladera amarillo verdoso. |
 | **Variables del modelo** | En qué se fija el modelo: el peso de cada variable y, debajo, las que más pesan comparadas entre grupos, en cajas, curvas de distribución, diferencia estandarizada de medianas o dos a la vez: borreguil frente a no borreguil, o por humedad o ambiente. |
 | **Descargas** | Excel, CSV, `puntos.geojson` (para volver a cargar tu trabajo) y el mapa en HTML. |
 
@@ -42,6 +42,12 @@ Con uno o varios puntos seleccionados, junto al mapa del punto sale la revisión
    Puedes indicar la **certidumbre**: **alta** (no hay duda), **media** (hay alguna duda) o
    **baja** (es lo más probable, pero hay bastante duda).
 2. **Tipo**, solo si es sí (ver abajo).
+
+**Mira el píxel, no solo el punto.** Decide por lo que hay dentro del recuadro amarillo (el
+píxel de 10 m del que aprende el mapa); el detector de puntos promedia además unos 50 m
+alrededor. Si el píxel es casi todo roca o agua, dilo en la pureza o marca **No estoy seguro**.
+En el mapa del punto van en azul los ríos y arroyos de OpenStreetMap, y debajo, a cuántos
+metros está el más cercano (para «arroyo», 30 m o menos).
 
 **💾 Guardar la revisión** guarda las dos cosas a la vez. **↩ Deshacer** deshace la última
 revisión y **🗑 Quitar del análisis** quita los puntos del mapa, la tabla y las descargas.

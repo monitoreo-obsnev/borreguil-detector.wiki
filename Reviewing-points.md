@@ -17,9 +17,9 @@ map, together with the **certainty** you give. It is all optional and goes into 
 
 | Tab | What for |
 |---|---|
-| **Points map** | All the points, coloured by decision. With **➕ Add points by clicking on the map** you add places you know. |
+| **Points map** | All the points, coloured by their result. With **➕ Add points by clicking on the map** you add places you know. |
 | **Review points** | The table of points. Selecting one shows its card, and you can verify it, remove it or review its type. |
-| **Points summary** | What the app has found: how many points there are of each decision; how the probabilities are spread (two separate groups mean the model tells them apart well), and the borreguil types (environment, moisture and purity), each category with its colour, the same throughout the app: stream green, lake blue, slope yellow-green. |
+| **Points summary** | What the app has found: how the probabilities are spread (two separate groups mean the model tells them apart well); how many points there are of each result, and the borreguil types (environment, moisture and purity), each category with its colour, the same throughout the app: stream green, lake blue, slope yellow-green. |
 | **Model variables** | What the model looks at: the weight of each variable and, below, the ones that weigh most compared between groups, as boxes, distribution curves, standardized median difference or two at once: borreguil versus not a borreguil, or by moisture or environment. |
 | **Downloads** | Excel, CSV, `puntos.geojson` (to load your work again) and the map as HTML. |
 
@@ -43,6 +43,12 @@ steps:
    train). You can give the **certainty**: **high** (no doubt), **medium** (some doubt) or
    **low** (the most likely answer, but with quite a lot of doubt).
 2. **Type**, only if yes (see below).
+
+**Look at the pixel, not only the point.** Decide by what is inside the yellow square (the
+10 m pixel the map learns from); the point detector also averages about 50 m around it. If the
+pixel is almost all rock or water, say so in the purity or choose **Not sure**. The map of the
+point shows the OpenStreetMap rivers and streams in blue and, below, how many metres away the
+nearest one is (for "stream", 30 m or less).
 
 **💾 Save the review** saves both at once. **↩ Undo** undoes the last review and **🗑 Remove
 from the analysis** removes the points from the map, the table and the downloads.
