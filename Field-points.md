@@ -26,7 +26,7 @@ same for all partners. One row per point; only the point and `presence` are requ
 | `environment` | `stream` · `lake` · `slope` | no (only if `presence` = 1) |
 | `moisture` | `wet` · `dry` | no (only if `presence` = 1) |
 | `purity` | `pure` · `mixed-water` · `mixed-rock` | no (only if `presence` = 1) |
-| `method` | `field` · `orthophoto` | recommended |
+| `method` | `field` · `orthophoto` (the app writes `local knowledge` for points added on the map) | recommended |
 | `date` | `YYYY-MM-DD` | recommended |
 | `observer` | who observed or reviewed the point | no |
 | `expertise` | `student` · `manager` · `researcher` | no |
@@ -38,7 +38,8 @@ same for all partners. One row per point; only the point and `presence` are requ
 - **The type counts by level**: a point with only `moisture` is useful for the moisture model.
   Spanish column names and values also work: `ambiente` (`arroyo` · `laguna` · `ladera`),
   `humedad` (`húmedo` · `seco`) and `pureza` (`puro` · `mixto-agua` · `mixto-roca`).
-- The definition of each value is in `plantilla/definitions_EN.md`. Use the same criterion for
+- The definition of each value is in `plantilla/definitions_EN.md` (**draft**, still to be
+  agreed with the partners). Use the same criterion for
   every point.
 
 ## Include absences
