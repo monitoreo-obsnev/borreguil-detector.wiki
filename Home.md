@@ -38,7 +38,7 @@ El [manual completo](https://github.com/Bea-Cazorla/borreguil-detector/blob/main
 | Modelo de partida | Variables | AUC (validación por cuencas) | Dónde se puede usar |
 |---|---|---|---|
 | `rf_sierra_nevada` | 27 | 0,847 (0,833 sin radar) | En cualquier zona |
-| `rf_sierra_nevada_cir` | 32 (añade la ortofoto infrarroja del PNOA) | 0,945 | Andalucía, Cataluña y Canarias |
+| `rf_sierra_nevada_cir` | 32 (añade la ortofoto infrarroja del PNOA) | 0,945 (0,937 sin radar) | Andalucía, Cataluña y Canarias |
 
 Los dos se entrenaron con 769 puntos de Sierra Nevada. **En otras montañas, revisa los
 resultados antes de fiarte de ellos**: la app te dice cuánto acierta con tus puntos de campo y

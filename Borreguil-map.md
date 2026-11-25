@@ -38,19 +38,20 @@ later, the app tells you which samples still have to be read.
 
 **🌲 Train and validate** validates the Random Forest **by zones** (each basin, or cell of
 about 5 km, is predicted by a model that has seen no point from it) and then trains the final
-model with all the samples. The borreguil threshold is chosen with the F1 or the TSS of the
-validation. If the samples or the variables change, the app warns that the model belongs to a
+model with all the samples. The threshold is, by default, the one with the highest F1 in the
+validation; the highest-TSS one or a manual value can also be used. If the samples or the variables change, the app warns that the model belongs to a
 previous table.
 
 ## 4 · Map and 5 · Weights
 
 **4 · Map** classifies every pixel of the area and adds the purity within the pixel. Under
-"Environment and moisture", the map sets the environment from the closeness to lakes and
-streams. **5 · Weights** says how much each variable weighs in the model.
+"Borreguil yes or no" (box **Give the environment of each borreguil pixel**, ticked by default)
+and under "Environment and moisture", the map sets the environment from the closeness to lakes
+and streams. **5 · Weights** says how much each variable weighs in the model.
 
 ## How many points do I need?
 
-This same procedure was repeated with the 948 reviewed points of Sierra Nevada (315
+This same procedure, with the VIF (threshold 10), was repeated with the 948 reviewed points of Sierra Nevada (315
 borreguiles), training with 20, 30… up to 682 points at random and measuring the accuracy in
 areas the model had not seen (10 repetitions):
 
@@ -65,6 +66,24 @@ areas the model had not seen (10 repetitions):
 It is a reference: a more varied mountain may need more, and points spread over the whole area
 teach more than points concentrated in a few valleys.
 
+### The curve with your points
+
+In your area, what counts is the curve with **your** points. Under **3 · Model**, after
+training, **📈 Compute the curve with my points** repeats the model's validation by zones, with
+the same folds. In each fold, the model learns from only 25, 50 or 75 % of the points of the
+other zones, with 3 draws of each share; 100 % is the model's own validation.
+
+It then looks at what happens from half of the points to all of them, that is, with twice as
+many:
+
+- If the AUC rises by **0.010 or more**: **it is still rising**. With twice as many points as
+  now, expect it to rise by about as much, or a little less.
+- If it rises less: **it has almost stopped rising**. More similar points will hardly change
+  the map.
+
+With the 948 Sierra Nevada points, from half to all the AUC rises by 0.004 (from 0.964 to
+0.968). With about a thousand points, the curve takes half a minute.
+
 ## Repeated variables (VIF or PCA)
 
 Many variables say almost the same (the greenness indices, for instance). Under **1 · Data**,
@@ -76,8 +95,13 @@ Many variables say almost the same (the greenness indices, for instance). Under 
   1): among those strongly tied to it (correlation of 0.65 or more), the one that best
   separates the categories on its own.
 
-In both, elevation always stays. They are computed when the values are read under
-**2 · Table**, which shows which variables stay; **1 · Data** says how many.
+By default none is removed. In both, elevation always stays. They are computed from the
+values of the samples, which are read under **2 · Table**.
+
+The **✔ Apply the VIF** (or **✔ Apply the PCA**) button shows under **1 · Data** which variables
+stay and why, and leaves **only those selected** under **Predictor variables**. **↺ Select the
+ones from before again** brings back the previous ones, for instance to train with all of them
+and compare.
 
 The Random Forest does not need them to be right, but with fewer variables the model is simpler
 and its weights are easier to read. In Sierra Nevada:

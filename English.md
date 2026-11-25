@@ -39,7 +39,7 @@ Spanish) explains every option in detail.
 | Starting model | Variables | AUC (validation by basins) | Where it can be used |
 |---|---|---|---|
 | `rf_sierra_nevada` | 27 | 0.847 (0.833 without radar) | Anywhere |
-| `rf_sierra_nevada_cir` | 32 (adds the PNOA infrared orthophoto) | 0.945 | Andalusia, Catalonia and the Canary Islands |
+| `rf_sierra_nevada_cir` | 32 (adds the PNOA infrared orthophoto) | 0.945 (0.937 without radar) | Andalusia, Catalonia and the Canary Islands |
 
 Both were trained with 769 points from Sierra Nevada. **In other mountains, review the results
 before trusting them**: the app tells you how many of your field points it gets right and lets

@@ -6,7 +6,8 @@
 |---|---|
 | Windows blocks the app | **More info → Run anyway**. |
 | macOS: "cannot be verified" | Right-click → **Open**. If it persists, in Terminal: `xattr -dr com.apple.quarantine /path/to/Borreguil`. |
-| The browser does not open | Go to http://localhost:8501. |
+| The browser does not open | Go to the address shown in the console, usually http://localhost:8501. |
+| "No connection to GitHub" at the end of the panel | The app goes on with the models it already has. To receive new ones, the network has to let port 443 (HTTPS) out to `raw.githubusercontent.com`, the same one Earth Engine uses. |
 | Earth Engine error | Check the project identifier and click **🔑 Authenticate GEE** and **✓ Test connection** again. |
 | It is very slow | Use Earth Engine instead of Planetary Computer. |
 | The radar appears as "skipped" | It is only read with Earth Engine. With Planetary Computer, the app uses the version of the model without radar by itself. |

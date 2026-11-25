@@ -21,8 +21,11 @@ tu sistema:
 - **Linux**: `tar -xzf Borreguil-linux.tar.gz`, `cd Borreguil` y `./Borreguil`.
 
 Se abre una ventana de consola (no la cierres) y, a los pocos segundos, la app en el
-navegador. Si no se abre sola, entra en http://localhost:8501. El primer arranque tarda
-30–60 segundos.
+navegador. Si no se abre sola, entra en la dirección que da la consola («Abriendo el
+navegador en:»), normalmente http://localhost:8501. El primer arranque tarda 30–60 segundos.
+
+Al abrirse, la app trae de GitHub los modelos nuevos o actualizados; la última línea del panel
+lateral dice si están al día.
 
 ## 2. Earth Engine o Planetary Computer
 

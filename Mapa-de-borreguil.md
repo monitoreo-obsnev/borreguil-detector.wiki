@@ -39,19 +39,20 @@ la app avisa de las muestras que faltan por leer.
 
 **🌲 Entrenar y validar** valida el Random Forest **por zonas** (cada cuenca, o celda de unos
 5 km, se predice con un modelo que no ha visto ningún punto de ella) y después entrena el modelo
-final con todas las muestras. El umbral de borreguil se elige con el F1 o el TSS de la
-validación. Si cambian las muestras o las variables, la app avisa de que el modelo es de una
+final con todas las muestras. El umbral es, de entrada, el de mayor F1 en la validación;
+también se puede usar el de mayor TSS o fijarlo a mano. Si cambian las muestras o las variables, la app avisa de que el modelo es de una
 tabla anterior.
 
 ## 4 · Mapa y 5 · Peso
 
-**4 · Mapa** clasifica cada píxel de la zona y añade la pureza dentro del píxel. En «Ambiente y
-humedad», el ambiente lo pone el mapa por la cercanía a lagunas y cauces. **5 · Peso** dice
+**4 · Mapa** clasifica cada píxel de la zona y añade la pureza dentro del píxel. En «Borreguil
+sí o no» (casilla **Decir el ambiente de cada píxel de borreguil**, marcada de entrada) y en
+«Ambiente y humedad», el ambiente lo pone el mapa por la cercanía a lagunas y cauces. **5 · Peso** dice
 cuánto pesa cada variable en el modelo.
 
 ## ¿Cuántos puntos necesito?
 
-Se repitió este mismo procedimiento con los 948 puntos revisados de Sierra Nevada (315
+Se repitió este mismo procedimiento, con el VIF (umbral 10), con los 948 puntos revisados de Sierra Nevada (315
 borreguiles), entrenando con 20, 30… hasta 682 puntos al azar y midiendo el acierto en zonas que
 el modelo no había visto (10 repeticiones):
 
@@ -66,6 +67,22 @@ el modelo no había visto (10 repeticiones):
 Es una referencia: en una montaña más variada pueden hacer falta más, y los puntos repartidos
 por toda la zona enseñan más que los concentrados en pocos valles.
 
+### La curva con tus puntos
+
+En tu zona, lo que vale es la curva con **tus** puntos. En **3 · Modelo**, después de entrenar,
+**📈 Calcular la curva con mis puntos** repite la validación por zonas del modelo, con las mismas
+partes. En cada parte, el modelo aprende solo con el 25, el 50 o el 75 % de los puntos de las
+otras zonas, con 3 sorteos de cada fracción; el 100 % es la validación del propio modelo.
+
+Después mira lo que pasa de la mitad de los puntos a todos, es decir, con el doble:
+
+- Si el AUC sube **0,010 o más**: **todavía sube**. Con el doble de puntos que ahora, cabe
+  esperar que suba algo parecido, o algo menos.
+- Si sube menos: **ya casi no sube**. Más puntos parecidos apenas cambiarán el mapa.
+
+Con los 948 puntos de Sierra Nevada, de la mitad a todos el AUC sube 0,004 (de 0,964 a 0,968).
+Con unos mil puntos, la curva tarda medio minuto.
+
 ## Variables repetidas (VIF o PCA)
 
 Muchas variables dicen casi lo mismo (los índices de verdor, por ejemplo). En **1 · Datos**,
@@ -77,8 +94,12 @@ Muchas variables dicen casi lo mismo (los índices de verdor, por ejemplo). En *
   variable: entre las muy ligadas a él (correlación de 0,65 o más), la que mejor separa las
   categorías por sí sola.
 
-En los dos, la altitud se queda siempre. Se calculan al leer los valores en **2 · Tabla**, que
-enseña qué variables se quedan; en **1 · Datos** sale cuántas.
+De entrada no se quita ninguna. En los dos, la altitud se queda siempre. Se calculan con los
+valores de las muestras, que se leen en **2 · Tabla**.
+
+El botón **✔ Aplicar el VIF** (o **✔ Aplicar el PCA**) enseña en **1 · Datos** qué variables se
+quedan y por qué, y deja **marcadas solo esas** en **Variables predictoras**. **↺ Volver a
+marcar las de antes** devuelve las que había, por ejemplo para entrenar con todas y comparar.
 
 El Random Forest no los necesita para acertar, pero con menos variables el modelo es más
 sencillo y su peso se lee mejor. En Sierra Nevada:

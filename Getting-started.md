@@ -21,7 +21,11 @@ for your system:
 - **Linux**: `tar -xzf Borreguil-linux.tar.gz`, `cd Borreguil` and `./Borreguil`.
 
 A console window opens (do not close it) and, a few seconds later, the app in the browser. If
-it does not open by itself, go to http://localhost:8501. The first start takes 30–60 seconds.
+it does not open by itself, go to the address shown in the console ("Abriendo el navegador
+en:"), usually http://localhost:8501. The first start takes 30–60 seconds.
+
+When it opens, the app fetches new or updated models from GitHub; the last line of the side
+panel says whether they are up to date.
 
 ## 2. Earth Engine or Planetary Computer
 

@@ -6,10 +6,11 @@
 |---|---|
 | Windows bloquea la app | **Más información → Ejecutar de todas formas**. |
 | macOS: «no se puede comprobar» | Clic derecho → **Abrir**. Si sigue, en Terminal: `xattr -dr com.apple.quarantine /ruta/a/Borreguil`. |
-| El navegador no se abre | Entra en http://localhost:8501. |
+| El navegador no se abre | Entra en la dirección que da la consola, normalmente http://localhost:8501. |
+| «Sin conexión con GitHub» al final del panel | La app sigue con los modelos que ya tiene. Para recibir los nuevos, la red tiene que dejar salir el puerto 443 (HTTPS) hacia `raw.githubusercontent.com`, el mismo que usa Earth Engine. |
 | Error de Earth Engine | Revisa el identificador del proyecto y vuelve a pulsar **🔑 Autenticar GEE** y **✓ Probar conexión**. |
 | Va muy lento | Usa Earth Engine en vez de Planetary Computer. |
-| El radar sale como «omitido» | Solo se lee con Earth Engine. Con Planetary Computer, la app usa sola la versión del modelo sin radar. |
+| El radar sale como «⚪ omitida (solo con Earth Engine)» | Solo se lee con Earth Engine. Con Planetary Computer, la app usa sola la versión del modelo sin radar. |
 | La pureza sale como «—» | Necesita Earth Engine. |
 | «Al Shapefile le falta .dbf y .shx» | Selecciona a la vez todos sus ficheros (`.shp`, `.dbf`, `.shx` y `.prj`) o súbelo en un `.zip`. |
 | Al subir los puntos de campo, todos salen como borreguil | El fichero no trae columna de etiqueta. Pon una columna `presence` (1 = borreguil, 0 = no). Ver [Puntos de campo](Puntos-de-campo). |
