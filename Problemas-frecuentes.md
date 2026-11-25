@@ -16,6 +16,8 @@
 | Al subir los puntos de campo, todos salen como borreguil | El fichero no trae columna de etiqueta. Pon una columna `presence` (1 = borreguil, 0 = no). Ver [Puntos de campo](Puntos-de-campo). |
 | «La tabla ha cambiado desde que se entrenó este modelo» | Has verificado, añadido o quitado puntos, o cambiado las variables. Lee las muestras nuevas en **2 · Tabla** y vuelve a entrenar en **3 · Modelo**. |
 | El modelo acierta poco en mi zona | Se entrenó solo en Sierra Nevada. Revisa puntos, márcalos como verificados y marca **Sumar mis puntos a los del modelo y reentrenarlo**. |
+| He cambiado solo el tipo de un punto y el modelo no se ha reentrenado | Es lo normal: el modelo solo aprende si hay borreguil. El tipo revisado lo aprende el mapa de tipos al hacer el mapa. Ver [Revisar puntos](Revisar-puntos#el-tipo). |
+| Fuera de Sierra Nevada casi todos los puntos salen húmedos (o secos) | La humedad usa un umbral fijo de NDMI (0,100), puesto para Sierra Nevada. Revisa la humedad de algunos puntos de los dos tipos. Ver [Revisar puntos](Revisar-puntos#fuera-de-sierra-nevada). |
 
 ¿Sigue sin funcionar? Usa el botón **💬 Sugerir un cambio o informar de un error** de la app: abre
 una [issue en GitHub](https://github.com/Bea-Cazorla/borreguil-detector/issues/new/choose) o, sin

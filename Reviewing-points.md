@@ -63,14 +63,35 @@ When you say **yes**, the type turns on, with what the app proposes already set:
 
 - **Environment**: stream, lake or slope, from the closeness to lakes and to the rivers and
   streams of OpenStreetMap.
-- **Moisture**: wet or dry, from the NDMI.
+- **Moisture**: **wet** if the mean NDMI of the point (the moisture of the vegetation) is
+  above **0.100**; otherwise **dry**. It is a fixed value, set for Sierra Nevada.
 - **Purity**: how much green there is in the 10 m pixel, from its early-summer NDVI. It is
   **pure** from 75 %; otherwise **mixed-water** if the pixel is or touches water, and
   **mixed-rock** if not. It needs Earth Engine.
 
 Keep it if it looks right on the orthophoto, correct it if not, or choose **I couldn't see
-it** (that level does not count as reviewed). Only reviewed types are used to train the type
-map.
+it** (that level does not count as reviewed). What you review is never overwritten, and it is
+used in two places:
+
+- **The type map** learns moisture only from the borreguiles with reviewed moisture. It is
+  trained when you make the map ([Borreguil map](Borreguil-map)), not each time you save a
+  review.
+- **The purity of the other points**: with 5 or more points reviewed as **pure**, the app takes
+  their greenness as "all green", so purity is proposed with your own judgement.
+
+### Outside Sierra Nevada
+
+The type comes from rules designed in Sierra Nevada. In other mountains it is worth reviewing:
+
+- **Moisture**: the 0.100 is fixed. In a wetter or drier area almost everything may come out
+  wet, or dry. Review the moisture of a few points of both kinds: the type map learns it from
+  what you review.
+- **Environment**: the app's layers of lakes and of rivers and streams only cover Sierra
+  Nevada. Elsewhere, a point is a lake one only if water is seen nearby, and the rivers are
+  downloaded from OpenStreetMap during the analysis; if they cannot be downloaded, "stream"
+  is decided by the slope alone.
+- **Purity**: it looks at the green and the water of the pixel itself, so it works better
+  elsewhere. With 5 or more points reviewed as **pure**, it adjusts to your area.
 
 ## Adding points by clicking on the map
 
@@ -87,5 +108,9 @@ The app retrains the model with the 769 Sierra Nevada points and all your labell
 right away and without running again. While it is ticked, it retrains every time you verify or
 add a point, and **🧭 Model used…** compares the accuracy on your points with and without them.
 To use it another day: **💾 Save the retrained model**, below the tabs.
+
+When you save a review, it only retrains if the **yes or no** changes. This model only learns
+whether there is a borreguil; the type is proposed by the rules in [The type](#the-type). If
+you only change the environment, the moisture or the purity, it has nothing new to learn.
 
 **Next step:** [Borreguil map](Borreguil-map).

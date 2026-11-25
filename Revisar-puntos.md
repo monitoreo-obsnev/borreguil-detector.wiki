@@ -63,14 +63,35 @@ Al decir que **sí**, se enciende el tipo, con lo que propone la app ya puesto:
 
 - **Ambiente**: arroyo, laguna o ladera, por la cercanía a lagunas y a los ríos y arroyos de
   OpenStreetMap.
-- **Humedad**: húmedo o seco, por el NDMI.
+- **Humedad**: **húmedo** si el NDMI medio del punto (la humedad de la vegetación) pasa de
+  **0,100**; si no, **seco**. Es un valor fijo, puesto para Sierra Nevada.
 - **Pureza**: cuánto verde hay en el píxel de 10 m, según su NDVI de inicio de verano. Es
   **puro** si llega al 75 %; si no, **mixto-agua** si el píxel es agua o toca agua, y
   **mixto-roca** si no. Necesita Earth Engine.
 
 Déjalo si lo ves bien mirando la ortofoto, corrígelo si no, o elige **No lo he podido ver**
-(ese nivel no cuenta como revisado). Solo los tipos revisados sirven para entrenar el mapa de
-tipos.
+(ese nivel no cuenta como revisado). Lo revisado no se pisa nunca y se aprovecha en dos
+sitios:
+
+- **El mapa de tipos** aprende la humedad solo de los borreguiles con la humedad revisada. Se
+  entrena al hacer el mapa ([Mapa de borreguil](Mapa-de-borreguil)), no al guardar cada
+  revisión.
+- **La pureza de los demás puntos**: con 5 o más puntos revisados como **puro**, la app toma
+  su verdor como «todo verde», y así la pureza se propone con tu criterio.
+
+### Fuera de Sierra Nevada
+
+El tipo sale de reglas pensadas en Sierra Nevada. En otras montañas conviene revisarlo:
+
+- **Humedad**: el 0,100 es fijo. En una zona más lluviosa o más seca puede salir húmedo, o
+  seco, casi todo. Revisa la humedad de algunos puntos de los dos tipos: el mapa de tipos la
+  aprende de lo que revises.
+- **Ambiente**: las capas de lagunas y de ríos y arroyos de la app solo cubren Sierra Nevada.
+  Fuera, un punto es de laguna solo si se ve agua cerca, y los ríos se descargan de
+  OpenStreetMap al analizar; si no se pueden descargar, «arroyo» se decide solo por la
+  pendiente.
+- **Pureza**: mira el verde y el agua del propio píxel, así que funciona mejor fuera. Con 5 o
+  más puntos revisados como **puro**, se ajusta a tu zona.
 
 ## Añadir puntos pinchando en el mapa
 
@@ -87,5 +108,9 @@ tus puntos con etiqueta, en el momento y sin volver a ejecutar. Mientras esté m
 reentrena cada vez que verificas o añades un punto, y **🧭 Modelo usado…** compara el acierto
 en tus puntos con y sin ellos. Para usarlo otro día: **💾 Guardar el modelo reentrenado**, debajo
 de las pestañas.
+
+Al guardar una revisión, solo se reentrena si cambia el **sí o el no**. Este modelo aprende
+únicamente si hay borreguil; el tipo lo proponen las reglas de [El tipo](#el-tipo). Si solo
+cambias el ambiente, la humedad o la pureza, no tiene nada nuevo que aprender.
 
 **Siguiente paso:** [Mapa de borreguil](Mapa-de-borreguil).
