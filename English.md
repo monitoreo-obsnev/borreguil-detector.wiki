@@ -48,5 +48,14 @@ you add them to the model.
 ## Suggestions and errors
 
 To suggest a change or report something that does not work, use the **💬 Suggest a change or
-report an error** button of the app (side panel, at the bottom), or open an
-[issue on GitHub](https://github.com/Bea-Cazorla/borreguil-detector/issues/new/choose).
+report an error** button of the app (side panel, at the bottom). There are two ways:
+
+- **[An issue on GitHub](https://github.com/Bea-Cazorla/borreguil-detector/issues/new/choose)**: public, with a GitHub account;
+  you can paste screenshots and follow the answer.
+- **[The anonymous form](https://docs.google.com/forms/d/e/1FAIpQLScq7UehnDlaNaYsq9DZNhXc-CxRo57KgdT9e98U0q1xGglRPg/viewform)**:
+  no account, no name and no email, so nobody can answer you. It asks what you want to do, in which
+  part of the app, the version, the computer and the description and, if you like, a link to
+  screenshots and the text of the console. If you open it from the app's button, the version is
+  already filled in.
+
+Do not paste the coordinates of borreguiles: they are a sensitive habitat.

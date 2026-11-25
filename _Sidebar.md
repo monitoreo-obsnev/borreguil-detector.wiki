@@ -20,4 +20,6 @@
 
 [Manual completo / Full manual](https://github.com/Bea-Cazorla/borreguil-detector/blob/main/MANUAL.md)
 
-[💬 Sugerencias y fallos / Suggestions and errors](https://github.com/Bea-Cazorla/borreguil-detector/issues/new/choose)
+💬 Sugerencias y fallos / Suggestions and errors:
+[GitHub](https://github.com/Bea-Cazorla/borreguil-detector/issues/new/choose) ·
+[formulario anónimo / anonymous form](https://docs.google.com/forms/d/e/1FAIpQLScq7UehnDlaNaYsq9DZNhXc-CxRo57KgdT9e98U0q1xGglRPg/viewform)

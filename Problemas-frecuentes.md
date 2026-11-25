@@ -17,6 +17,7 @@
 | «La tabla ha cambiado desde que se entrenó este modelo» | Has verificado, añadido o quitado puntos, o cambiado las variables. Lee las muestras nuevas en **2 · Tabla** y vuelve a entrenar en **3 · Modelo**. |
 | El modelo acierta poco en mi zona | Se entrenó solo en Sierra Nevada. Revisa puntos, márcalos como verificados y marca **Sumar mis puntos a los del modelo y reentrenarlo**. |
 
-¿Sigue sin funcionar? Usa el botón **💬 Sugerir un cambio o informar de un error** de la app, o
-abre una [issue en GitHub](https://github.com/Bea-Cazorla/borreguil-detector/issues/new/choose)
-con tu sistema operativo y el texto de la ventana de consola.
+¿Sigue sin funcionar? Usa el botón **💬 Sugerir un cambio o informar de un error** de la app: abre
+una [issue en GitHub](https://github.com/Bea-Cazorla/borreguil-detector/issues/new/choose) o, sin
+cuenta de GitHub, el [formulario anónimo](https://docs.google.com/forms/d/e/1FAIpQLScq7UehnDlaNaYsq9DZNhXc-CxRo57KgdT9e98U0q1xGglRPg/viewform).
+Indica tu sistema operativo y copia el texto de la ventana de consola.

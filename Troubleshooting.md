@@ -17,6 +17,7 @@
 | "The table has changed since this model was trained" | You verified, added or removed points, or changed the variables. Read the new samples under **2 · Table** and train again under **3 · Model**. |
 | The model does poorly in my area | It was trained only in Sierra Nevada. Review points, mark them as verified and tick **Add my points to the model's and retrain it**. |
 
-Still not working? Use the **💬 Suggest a change or report an error** button of the app, or
-open an [issue on GitHub](https://github.com/Bea-Cazorla/borreguil-detector/issues/new/choose)
-with your operating system and the text of the console window.
+Still not working? Use the **💬 Suggest a change or report an error** button of the app: open an
+[issue on GitHub](https://github.com/Bea-Cazorla/borreguil-detector/issues/new/choose) or, without a
+GitHub account, the [anonymous form](https://docs.google.com/forms/d/e/1FAIpQLScq7UehnDlaNaYsq9DZNhXc-CxRo57KgdT9e98U0q1xGglRPg/viewform).
+Give your operating system and copy the text of the console window.

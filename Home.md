@@ -47,5 +47,13 @@ te deja sumarlos al modelo.
 ## Sugerencias y fallos
 
 Para proponer un cambio o avisar de algo que no funciona, usa el botón **💬 Sugerir un cambio o
-informar de un error** de la app (panel lateral, abajo), o abre una
-[issue en GitHub](https://github.com/Bea-Cazorla/borreguil-detector/issues/new/choose).
+informar de un error** de la app (panel lateral, abajo). Tienes dos caminos:
+
+- **[Una issue en GitHub](https://github.com/Bea-Cazorla/borreguil-detector/issues/new/choose)**: pública y con cuenta de GitHub;
+  puedes pegar pantallazos y seguir la respuesta.
+- **[El formulario anónimo](https://docs.google.com/forms/d/e/1FAIpQLScq7UehnDlaNaYsq9DZNhXc-CxRo57KgdT9e98U0q1xGglRPg/viewform)**:
+  sin cuenta, nombre ni correo, así que no te podrán contestar. Pregunta qué quieres hacer, en qué
+  parte de la app, la versión, el ordenador y la descripción y, si quieres, un enlace a pantallazos
+  y el texto de la consola. Si lo abres desde el botón de la app, la versión ya va puesta.
+
+No pegues coordenadas de borreguiles: son un hábitat sensible.
