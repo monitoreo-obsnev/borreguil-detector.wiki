@@ -48,7 +48,8 @@ tabla anterior.
 **4 · Mapa** clasifica cada píxel de la zona y añade la pureza dentro del píxel. En «Borreguil
 sí o no» (casilla **Decir el ambiente de cada píxel de borreguil**, marcada de entrada) y en
 «Ambiente y humedad», el ambiente lo pone el mapa por la cercanía a lagunas y cauces. **5 · Peso** dice
-cuánto pesa cada variable en el modelo.
+cuánto pesa cada variable en el modelo y, debajo, cómo son las que más pesan en cada categoría que
+aprende el modelo (cajas, curvas, diferencia estandarizada de medianas o dos variables a la vez), cada una con su color del mapa.
 
 ## ¿Cuántos puntos necesito?
 

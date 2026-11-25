@@ -13,15 +13,14 @@ Encima de las pestañas de resultados puedes escribir **quién revisa** y elegir
 mapa, junto con la **certidumbre** que indiques al hacerlo. Todo es opcional y sale en las
 descargas (`observer`, `expertise`, `certainty`).
 
-## Las seis pestañas
+## Las cinco pestañas
 
 | Pestaña | Para qué |
 |---|---|
 | **Mapa de los puntos** | Todos los puntos, coloreados por decisión. Con **➕ Añadir puntos pinchando en el mapa** añades sitios que conoces. |
 | **Revisar puntos** | La tabla de puntos. Al seleccionar uno sale su ficha y puedes verificarlo, quitarlo o revisar su tipo. |
-| **Probabilidades** | El reparto de probabilidades: dos grupos separados quieren decir que el modelo distingue bien. |
-| **Peso de las variables** | Qué variables pesan más en el modelo. |
-| **Tipos y distribuciones** | Los tipos de borreguil (ambiente, humedad y pureza) y las variables que más pesan en el modelo, con su peso: en cajas, curvas de distribución, diferencias de un vistazo o dos a la vez, comparando borreguil con el resto o por humedad o ambiente. |
+| **Resumen de los puntos** | Lo que ha encontrado la app: cuántos puntos hay de cada decisión; el reparto de probabilidades (dos grupos separados quieren decir que el modelo distingue bien), y los tipos de borreguil (ambiente, humedad y pureza), cada categoría con su color, el mismo en toda la app: arroyo verde, laguna azul, ladera amarillo verdoso. |
+| **Variables del modelo** | En qué se fija el modelo: el peso de cada variable y, debajo, las que más pesan comparadas entre grupos, en cajas, curvas de distribución, diferencia estandarizada de medianas o dos a la vez: borreguil frente a no borreguil, o por humedad o ambiente. |
 | **Descargas** | Excel, CSV, `puntos.geojson` (para volver a cargar tu trabajo) y el mapa en HTML. |
 
 ## La ficha de un punto
@@ -31,7 +30,7 @@ Al seleccionar una fila en **Revisar puntos**:
 - **Lo que más pesa en el modelo**: el valor del punto en las variables que más pesan.
 - **📈 Este punto frente a los borreguiles verdaderos**: para cada variable, dónde cae el punto
   entre los borreguiles con los que aprendió el modelo (de 0 a 100). La franja verde es la
-  mitad central de ellos; el **rombo gris**, el no borreguil típico. Si el punto está más cerca
+  mitad central de ellos; el **rombo rojo**, el no borreguil típico. Si el punto está más cerca
   del rombo que de la franja, se parece más a un no borreguil.
 - La **ortofoto** con el píxel de 10 m del punto (recuadro amarillo).
 

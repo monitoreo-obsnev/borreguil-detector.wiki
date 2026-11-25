@@ -47,7 +47,9 @@ previous table.
 **4 · Map** classifies every pixel of the area and adds the purity within the pixel. Under
 "Borreguil yes or no" (box **Give the environment of each borreguil pixel**, ticked by default)
 and under "Environment and moisture", the map sets the environment from the closeness to lakes
-and streams. **5 · Weights** says how much each variable weighs in the model.
+and streams. **5 · Weights** says how much each variable weighs in the model and, below, what
+the ones that weigh most look like in each category the model learns (boxes, curves, standardized
+median difference or two variables at once), each with its map colour.
 
 ## How many points do I need?
 

@@ -13,15 +13,14 @@ Above the results tabs you can type **who is reviewing** and choose their **prof
 map, together with the **certainty** you give. It is all optional and goes into the downloads
 (`observer`, `expertise`, `certainty`).
 
-## The six tabs
+## The five tabs
 
 | Tab | What for |
 |---|---|
 | **Points map** | All the points, coloured by decision. With **➕ Add points by clicking on the map** you add places you know. |
 | **Review points** | The table of points. Selecting one shows its card, and you can verify it, remove it or review its type. |
-| **Probabilities** | How the probabilities are spread: two separate groups mean the model tells them apart well. |
-| **Variable weights** | Which variables weigh most in the model. |
-| **Types and distributions** | The borreguil types (environment, moisture and purity) and the variables that weigh most in the model, with their weight: as boxes, distribution curves, differences at a glance or two at once, comparing borreguil with the rest or by moisture or environment. |
+| **Points summary** | What the app has found: how many points there are of each decision; how the probabilities are spread (two separate groups mean the model tells them apart well), and the borreguil types (environment, moisture and purity), each category with its colour, the same throughout the app: stream green, lake blue, slope yellow-green. |
+| **Model variables** | What the model looks at: the weight of each variable and, below, the ones that weigh most compared between groups, as boxes, distribution curves, standardized median difference or two at once: borreguil versus not a borreguil, or by moisture or environment. |
 | **Downloads** | Excel, CSV, `puntos.geojson` (to load your work again) and the map as HTML. |
 
 ## The card of a point
@@ -31,7 +30,7 @@ When you select a row under **Review points**:
 - **What weighs most in the model**: the value of the point in the variables that weigh most.
 - **📈 This point vs the real borreguiles**: for each variable, where the point falls among
   the borreguiles the model learnt from (from 0 to 100). The green band is the middle half of
-  them; the **grey diamond**, the typical non-borreguil. If the point is closer to the diamond
+  them; the **red diamond**, the typical non-borreguil. If the point is closer to the diamond
   than to the band, it looks more like a non-borreguil.
 - The **orthophoto** with the 10 m pixel of the point (yellow square).
 
