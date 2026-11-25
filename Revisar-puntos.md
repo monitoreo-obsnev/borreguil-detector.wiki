@@ -35,24 +35,26 @@ Al seleccionar una fila en **Revisar puntos**:
   del rombo que de la franja, se parece más a un no borreguil.
 - La **ortofoto** con el píxel de 10 m del punto (recuadro amarillo).
 
-## Verificar
+## Revisar: sí o no, y el tipo
 
-Con uno o varios puntos seleccionados:
+Con uno o varios puntos seleccionados, junto al mapa del punto sale la revisión, en dos pasos:
 
-- **✓ Marcar como borreguil verificado** o **✗ Marcar como no borreguil verificado**. Al lado
-  puedes indicar la **certidumbre**: **alta** (no hay duda), **media** (hay alguna duda) o
-  **baja** (es lo más probable, pero hay bastante duda). Si no sabes decir si es borreguil, no
-  lo verifiques.
-- **🗑 Quitar del análisis**: lo quita del mapa, la tabla y las descargas.
+1. **¿Es borreguil?** **Sí**, **No** o **No estoy seguro** (queda como dudoso: no entrena).
+   Puedes indicar la **certidumbre**: **alta** (no hay duda), **media** (hay alguna duda) o
+   **baja** (es lo más probable, pero hay bastante duda).
+2. **Tipo**, solo si es sí (ver abajo).
+
+**💾 Guardar la revisión** guarda las dos cosas a la vez. **↩ Deshacer** deshace la última
+revisión y **🗑 Quitar del análisis** quita los puntos del mapa, la tabla y las descargas.
 
 Los verificados cuentan para medir cuánto acierta el modelo. En **🧭 Modelo usado…**, el
 desplegable **Acierto según la certidumbre y el perfil de quien revisa** separa los aciertos:
 si el modelo falla sobre todo en los puntos de certidumbre baja, puede que el error esté en la
 etiqueta y no en el modelo.
 
-## Revisar el tipo
+## El tipo
 
-Si el punto es borreguil, sale **🌿 Revisar el tipo de borreguil**. La app propone:
+Al decir que **sí**, se enciende el tipo, con lo que propone la app ya puesto:
 
 - **Ambiente**: arroyo, laguna o ladera, por la cercanía a lagunas y a los ríos y arroyos de
   OpenStreetMap.
@@ -61,8 +63,9 @@ Si el punto es borreguil, sale **🌿 Revisar el tipo de borreguil**. La app pro
   **puro** si llega al 75 %; si no, **mixto-agua** si el píxel es agua o toca agua, y
   **mixto-roca** si no. Necesita Earth Engine.
 
-Confírmalo o corrígelo mirando la ortofoto y pulsa **✓ Guardar tipo revisado**. Solo los tipos
-revisados sirven para entrenar el mapa de tipos.
+Déjalo si lo ves bien mirando la ortofoto, corrígelo si no, o elige **No lo he podido ver**
+(ese nivel no cuenta como revisado). Solo los tipos revisados sirven para entrenar el mapa de
+tipos.
 
 ## Añadir puntos pinchando en el mapa
 

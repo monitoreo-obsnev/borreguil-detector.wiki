@@ -35,23 +35,26 @@ When you select a row under **Review points**:
   than to the band, it looks more like a non-borreguil.
 - The **orthophoto** with the 10 m pixel of the point (yellow square).
 
-## Verifying
+## Reviewing: yes or no, and the type
 
-With one or more points selected:
+With one or more points selected, the review appears next to the map of the point, in two
+steps:
 
-- **✓ Mark as verified borreguil** or **✗ Mark as verified non-borreguil**. Next to them you
-  can give the **certainty**: **high** (no doubt), **medium** (some doubt) or **low** (the most
-  likely answer, but with quite a lot of doubt). If you cannot tell whether it is a borreguil,
-  do not verify it.
-- **🗑 Remove from the analysis**: removes it from the map, the table and the downloads.
+1. **Is it a borreguil?** **Yes**, **No** or **Not sure** (it stays as doubtful: it does not
+   train). You can give the **certainty**: **high** (no doubt), **medium** (some doubt) or
+   **low** (the most likely answer, but with quite a lot of doubt).
+2. **Type**, only if yes (see below).
+
+**💾 Save the review** saves both at once. **↩ Undo** undoes the last review and **🗑 Remove
+from the analysis** removes the points from the map, the table and the downloads.
 
 Verified points count to measure how well the model does. Under **🧭 Model used…**, the
 **Accuracy by the certainty and profile of the reviewer** section splits the hits: if the model
 fails mostly on low-certainty points, the error may be in the label rather than in the model.
 
-## Reviewing the type
+## The type
 
-If the point is a borreguil, **🌿 Review the borreguil type** appears. The app proposes:
+When you say **yes**, the type turns on, with what the app proposes already set:
 
 - **Environment**: stream, lake or slope, from the closeness to lakes and to the rivers and
   streams of OpenStreetMap.
@@ -60,8 +63,9 @@ If the point is a borreguil, **🌿 Review the borreguil type** appears. The app
   **pure** from 75 %; otherwise **mixed-water** if the pixel is or touches water, and
   **mixed-rock** if not. It needs Earth Engine.
 
-Confirm or correct it looking at the orthophoto and click **✓ Save reviewed type**. Only
-reviewed types are used to train the type map.
+Keep it if it looks right on the orthophoto, correct it if not, or choose **I couldn't see
+it** (that level does not count as reviewed). Only reviewed types are used to train the type
+map.
 
 ## Adding points by clicking on the map
 
