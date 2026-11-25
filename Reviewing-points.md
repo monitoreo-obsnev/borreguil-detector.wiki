@@ -21,7 +21,7 @@ map, together with the **certainty** you give. It is all optional and goes into 
 | **Review points** | The table of points. Selecting one shows its card, and you can verify it, remove it or review its type. |
 | **Probabilities** | How the probabilities are spread: two separate groups mean the model tells them apart well. |
 | **Variable weights** | Which variables weigh most in the model. |
-| **Types and distributions** | The borreguil types (environment, moisture and purity) and the distribution of each variable. |
+| **Types and distributions** | The borreguil types (environment, moisture and purity) and the variables that weigh most in the model, with their weight: as boxes, distribution curves, differences at a glance or two at once, comparing borreguil with the rest or by moisture or environment. |
 | **Downloads** | Excel, CSV, `puntos.geojson` (to load your work again) and the map as HTML. |
 
 ## The card of a point

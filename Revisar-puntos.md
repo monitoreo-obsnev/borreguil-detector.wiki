@@ -21,7 +21,7 @@ descargas (`observer`, `expertise`, `certainty`).
 | **Revisar puntos** | La tabla de puntos. Al seleccionar uno sale su ficha y puedes verificarlo, quitarlo o revisar su tipo. |
 | **Probabilidades** | El reparto de probabilidades: dos grupos separados quieren decir que el modelo distingue bien. |
 | **Peso de las variables** | Qué variables pesan más en el modelo. |
-| **Tipos y distribuciones** | Los tipos de borreguil (ambiente, humedad y pureza) y la distribución de cada variable. |
+| **Tipos y distribuciones** | Los tipos de borreguil (ambiente, humedad y pureza) y las variables que más pesan en el modelo, con su peso: en cajas, curvas de distribución, diferencias de un vistazo o dos a la vez, comparando borreguil con el resto o por humedad o ambiente. |
 | **Descargas** | Excel, CSV, `puntos.geojson` (para volver a cargar tu trabajo) y el mapa en HTML. |
 
 ## La ficha de un punto
