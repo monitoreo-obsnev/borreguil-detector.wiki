@@ -37,7 +37,8 @@ Es la misma para todos los socios. Una fila por punto; solo son obligatorios el 
 - Se guarda como CSV (columnas `lon` y `lat`) o como GeoJSON, Shapefile o KML con esos
   nombres de columna.
 - **El tipo cuenta por niveles**: un punto con solo `moisture` sirve para el modelo de humedad.
-  Los valores también valen en español (`arroyo`, `húmedo`, `puro`…).
+  En español, las columnas y sus valores son: `ambiente` (`arroyo` · `laguna` · `ladera`),
+  `humedad` (`húmedo` · `seco`) y `pureza` (`puro` · `mixto-agua` · `mixto-roca`).
 - La definición de cada valor está en `plantilla/definitions_EN.md`. Usa el mismo criterio en
   todos los puntos.
 

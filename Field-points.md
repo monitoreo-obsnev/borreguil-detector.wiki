@@ -36,7 +36,8 @@ same for all partners. One row per point; only the point and `presence` are requ
 - Save it as CSV (`lon` and `lat` columns) or as GeoJSON, Shapefile or KML with those column
   names.
 - **The type counts by level**: a point with only `moisture` is useful for the moisture model.
-  Spanish values also work (`arroyo`, `húmedo`, `puro`…).
+  Spanish column names and values also work: `ambiente` (`arroyo` · `laguna` · `ladera`),
+  `humedad` (`húmedo` · `seco`) and `pureza` (`puro` · `mixto-agua` · `mixto-roca`).
 - The definition of each value is in `plantilla/definitions_EN.md`. Use the same criterion for
   every point.
 
