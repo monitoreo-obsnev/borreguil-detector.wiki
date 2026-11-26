@@ -25,7 +25,11 @@ pestaña.
 - **¿Son bastantes puntos?** Dónde están tus muestras en la curva de Sierra Nevada (ver abajo) y
   cuántas te faltan para el mínimo.
 - **Variables predictoras**: las que existen como mapa continuo (34: Sentinel-2 y relieve).
-  Vienen todas marcadas.
+  Vienen todas marcadas. Las de Sentinel-2 son del inicio de verano (15 jun – 24 jul), del fin
+  de verano (1 ago – 29 sep) y estadísticas de junio a septiembre (1 jun – 29 sep) de cada año;
+  la «variabilidad» es la desviación típica. Antes se quitan de las imágenes las nubes: en inicio
+  y fin de verano, también sus sombras, los cirros y los píxeles oscuros o saturados (la nieve
+  no); en las de junio a septiembre, también la nieve (las sombras de nube no).
 - **Variables correlacionadas**: opción para quitar las variables que dicen casi lo mismo, con el
   VIF o con un PCA. Ver abajo.
 

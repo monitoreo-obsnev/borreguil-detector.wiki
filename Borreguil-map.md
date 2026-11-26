@@ -24,7 +24,11 @@ A status line says where each step stands. The steps go in order, each in its ow
 - **Are they enough points?** Where your samples are on the Sierra Nevada curve (see below) and
   how many you still need for the minimum.
 - **Predictor variables**: those that exist as a continuous map (34: Sentinel-2 and relief).
-  They all come selected.
+  They all come selected. The Sentinel-2 ones are from early summer (15 Jun – 24 Jul), late
+  summer (1 Aug – 29 Sep) and June–September statistics (1 Jun – 29 Sep) of each year; the
+  "variability" is the standard deviation. Clouds are removed from the images first: in early
+  and late summer, also their shadows, cirrus and dark or saturated pixels (not snow); in the
+  June–September ones, also snow (not cloud shadows).
 - **Correlated variables**: an option to remove the variables that say almost the same, with
   the VIF or with a PCA. See below.
 
