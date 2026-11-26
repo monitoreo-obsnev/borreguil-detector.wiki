@@ -4,9 +4,21 @@
 
 ## 1. Download and open the app
 
-There is nothing to install: download, unzip and run. On the
-[Releases](https://github.com/monitoreo-obsnev/borreguil-detector/releases) page, download the file
-for your system:
+There is nothing to install: download, unzip and run.
+
+**Where to get it:**
+
+- **If there is a published version** on the
+  [Releases](https://github.com/monitoreo-obsnev/borreguil-detector/releases) page, download it
+  from there. No account needed.
+- **If Releases is empty** (it still is for now), download it from the latest build. You need
+  a GitHub account (it is free) and to be signed in: open the
+  [list of builds](https://github.com/monitoreo-obsnev/borreguil-detector/actions/workflows/build-standalone.yml?query=is%3Asuccess),
+  open the first one (the most recent), scroll down to **Artifacts** and click the one for your
+  system. The `.zip` you get has **another one inside**: unzip both. Each build can be
+  downloaded for 30 days.
+
+The file for your system:
 
 | Your computer | File |
 |---|---|
