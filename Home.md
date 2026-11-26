@@ -32,7 +32,7 @@ cada resultado viene con su validación.
 | Hacer el mapa de borreguil de mi zona y saber cuántos puntos necesito | [Mapa de borreguil](Mapa-de-borreguil) |
 | Resolver un problema | [Problemas frecuentes](Problemas-frecuentes) |
 
-El [manual completo](https://github.com/Bea-Cazorla/borreguil-detector/blob/main/MANUAL.md)
+El [manual completo](https://github.com/monitoreo-obsnev/borreguil-detector/blob/main/MANUAL.md)
 (en español) explica cada opción con detalle.
 
 ## Cuánto acierta
@@ -51,7 +51,7 @@ te deja sumarlos al modelo.
 Para proponer un cambio o avisar de algo que no funciona, usa el botón **💬 Sugerir un cambio o
 informar de un error** de la app (panel lateral, abajo). Tienes dos caminos:
 
-- **[Una issue en GitHub](https://github.com/Bea-Cazorla/borreguil-detector/issues/new/choose)**: pública y con cuenta de GitHub;
+- **[Una issue en GitHub](https://github.com/monitoreo-obsnev/borreguil-detector/issues/new/choose)**: pública y con cuenta de GitHub;
   puedes pegar pantallazos y seguir la respuesta.
 - **[El formulario anónimo](https://docs.google.com/forms/d/e/1FAIpQLScq7UehnDlaNaYsq9DZNhXc-CxRo57KgdT9e98U0q1xGglRPg/viewform)**:
   sin cuenta, nombre ni correo, así que no te podrán contestar. Pregunta qué quieres hacer, en qué

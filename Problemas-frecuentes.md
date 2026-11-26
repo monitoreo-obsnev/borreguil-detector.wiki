@@ -21,6 +21,6 @@
 | Fuera de Sierra Nevada casi todos los puntos salen húmedos (o secos) | La humedad usa un umbral fijo de NDMI (0,100), puesto para Sierra Nevada. Revisa la humedad de algunos puntos de los dos tipos. Ver [Revisar puntos](Revisar-puntos#fuera-de-sierra-nevada). |
 
 ¿Sigue sin funcionar? Usa el botón **💬 Sugerir un cambio o informar de un error** de la app: abre
-una [issue en GitHub](https://github.com/Bea-Cazorla/borreguil-detector/issues/new/choose) o, sin
+una [issue en GitHub](https://github.com/monitoreo-obsnev/borreguil-detector/issues/new/choose) o, sin
 cuenta de GitHub, el [formulario anónimo](https://docs.google.com/forms/d/e/1FAIpQLScq7UehnDlaNaYsq9DZNhXc-CxRo57KgdT9e98U0q1xGglRPg/viewform).
 Indica tu sistema operativo y copia el texto de la ventana de consola.

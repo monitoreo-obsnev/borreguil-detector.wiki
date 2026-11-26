@@ -21,6 +21,6 @@
 | Outside Sierra Nevada almost all points come out wet (or dry) | Moisture uses a fixed NDMI threshold (0.100), set for Sierra Nevada. Review the moisture of a few points of both kinds. See [Reviewing points](Reviewing-points#outside-sierra-nevada). |
 
 Still not working? Use the **💬 Suggest a change or report an error** button of the app: open an
-[issue on GitHub](https://github.com/Bea-Cazorla/borreguil-detector/issues/new/choose) or, without a
+[issue on GitHub](https://github.com/monitoreo-obsnev/borreguil-detector/issues/new/choose) or, without a
 GitHub account, the [anonymous form](https://docs.google.com/forms/d/e/1FAIpQLScq7UehnDlaNaYsq9DZNhXc-CxRo57KgdT9e98U0q1xGglRPg/viewform).
 Give your operating system and copy the text of the console window.

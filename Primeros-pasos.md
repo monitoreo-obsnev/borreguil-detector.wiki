@@ -5,7 +5,7 @@
 ## 1. Descargar y abrir la app
 
 No hay que instalar nada: se descarga, se descomprime y se ejecuta. En la página de
-[Releases](https://github.com/Bea-Cazorla/borreguil-detector/releases) descarga el archivo de
+[Releases](https://github.com/monitoreo-obsnev/borreguil-detector/releases) descarga el archivo de
 tu sistema:
 
 | Tu ordenador | Archivo |

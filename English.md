@@ -33,7 +33,7 @@ No points? The app generates them at random in your area.
 | Map borreguiles in my area and know how many points I need | [Borreguil map](Borreguil-map) |
 | Solve a problem | [Troubleshooting](Troubleshooting) |
 
-The [full manual](https://github.com/Bea-Cazorla/borreguil-detector/blob/main/MANUAL.md) (in
+The [full manual](https://github.com/monitoreo-obsnev/borreguil-detector/blob/main/MANUAL.md) (in
 Spanish) explains every option in detail.
 
 ## How accurate it is
@@ -52,7 +52,7 @@ you add them to the model.
 To suggest a change or report something that does not work, use the **💬 Suggest a change or
 report an error** button of the app (side panel, at the bottom). There are two ways:
 
-- **[An issue on GitHub](https://github.com/Bea-Cazorla/borreguil-detector/issues/new/choose)**: public, with a GitHub account;
+- **[An issue on GitHub](https://github.com/monitoreo-obsnev/borreguil-detector/issues/new/choose)**: public, with a GitHub account;
   you can paste screenshots and follow the answer.
 - **[The anonymous form](https://docs.google.com/forms/d/e/1FAIpQLScq7UehnDlaNaYsq9DZNhXc-CxRo57KgdT9e98U0q1xGglRPg/viewform)**:
   no account, no name and no email, so nobody can answer you. It asks what you want to do, in which
