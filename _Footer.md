@@ -1,1 +1,1 @@
-[Borreguil · Wet Meadow Finder](https://github.com/monitoreo-obsnev/borreguil-detector) · Universidad de Granada · [GPL-3.0](https://github.com/monitoreo-obsnev/borreguil-detector/blob/main/LICENSE)
+[Borreguil · Wet Meadow Finder](https://github.com/monitoreo-obsnev/borreguil-detector) · Universidad de Granada · Proyectos EVEREST (PID2023-151939OB-I00) y PRESINMED (PCI2025-163175), [agradecimientos](https://github.com/monitoreo-obsnev/borreguil-detector#agradecimientos) · [GPL-3.0](https://github.com/monitoreo-obsnev/borreguil-detector/blob/main/LICENSE)
