@@ -11,8 +11,8 @@ tu sistema:
 | Tu ordenador | Archivo |
 |---|---|
 | Windows 10/11 | `Borreguil-windows.zip` |
-| macOS Apple Silicon (M1–M4) | `Borreguil-macos-arm64.zip` |
-| macOS Intel | `Borreguil-macos-intel.zip` |
+| macOS Apple Silicon (M1–M4), con macOS 15 o posterior | `Borreguil-macos-arm64.zip` |
+| macOS Intel | `Borreguil-macos-intel.zip` (solo si se ha compilado aparte) |
 | Linux | `Borreguil-linux.tar.gz` |
 
 - **Windows**: extrae el `.zip` y abre `Borreguil.exe`. Si sale «Windows protegió su PC»,
@@ -23,6 +23,10 @@ tu sistema:
 Se abre una ventana de consola (no la cierres) y, a los pocos segundos, la app en el
 navegador. Si no se abre sola, entra en la dirección que da la consola («Abriendo el
 navegador en:»), normalmente http://localhost:8501. El primer arranque tarda 30–60 segundos.
+
+**El programa se actualiza solo.** Al abrirse, mira en GitHub si hay una versión nueva de la
+app. Si la hay, la descarga, la comprueba y arranca con ella; la consola dice «App
+actualizada». Sin internet, abre con la que ya tenía. No hace falta volver a descargarlo.
 
 Al abrirse, la app trae de GitHub los modelos nuevos o actualizados; la última línea del panel
 lateral dice si están al día.

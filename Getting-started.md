@@ -11,8 +11,8 @@ for your system:
 | Your computer | File |
 |---|---|
 | Windows 10/11 | `Borreguil-windows.zip` |
-| macOS Apple Silicon (M1–M4) | `Borreguil-macos-arm64.zip` |
-| macOS Intel | `Borreguil-macos-intel.zip` |
+| macOS Apple Silicon (M1–M4), macOS 15 or later | `Borreguil-macos-arm64.zip` |
+| macOS Intel | `Borreguil-macos-intel.zip` (only if it has been built separately) |
 | Linux | `Borreguil-linux.tar.gz` |
 
 - **Windows**: unzip and open `Borreguil.exe`. If "Windows protected your PC" appears, click
@@ -23,6 +23,11 @@ for your system:
 A console window opens (do not close it) and, a few seconds later, the app in the browser. If
 it does not open by itself, go to the address shown in the console ("Abriendo el navegador
 en:"), usually http://localhost:8501. The first start takes 30–60 seconds.
+
+**The program updates itself.** When it opens, it checks GitHub for a new version of the
+app. If there is one, it downloads it, checks it and starts with it; the console says "App
+actualizada". Without internet, it opens with the one it already had. There is no need to
+download it again.
 
 When it opens, the app fetches new or updated models from GitHub; the last line of the side
 panel says whether they are up to date.
