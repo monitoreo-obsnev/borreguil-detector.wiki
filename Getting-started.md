@@ -39,20 +39,27 @@ panel, under **Satellite data source**.
 
 | | Google Earth Engine | Microsoft Planetary Computer |
 |---|---|---|
-| Account | Needed (free for academic and non-commercial use) | No |
+| Account | No: by default, the MonitorEO shared account; or yours | No |
 | Speed | Seconds: it computes on Google's servers | Slower: it downloads the images |
 | Radar (Sentinel-1) | Yes (AUC 0.847) | No: it uses a model without radar (AUC 0.833) |
 | Borreguil purity and the map of your area | Yes | No |
 
-**Connect Earth Engine** (once per computer):
+**With the MonitorEO shared account there is nothing to do.** With the **Google Cloud
+project** field empty, which is how it comes, the app computes like the MonitorEO tools: it
+asks their service for a one-hour permission, renewed by itself, with no sign-in. Each
+computer has some Earth Engine compute hours a month, for non-commercial use; below the
+field, the app says how many you have left.
+
+**With your own account** (for large maps, or if those hours run out), once per computer:
 
 1. Sign up at https://earthengine.google.com for non-commercial use and create or choose a
    Google Cloud project. Write down its identifier (for example, `ee-yourname`).
-2. In the app: **Satellite data source** → **🌍 Google Earth Engine**, type the project under
-   **Google Earth Engine project** and click **🔑 Authenticate GEE**.
+2. In the app, type the project under **Google Cloud project** and click
+   **🔑 Authenticate GEE**.
 3. Choose your Google account in the browser and accept. Then, **✓ Test connection**.
 
-The credentials stay on your computer.
+The credentials stay on your computer. To go back to the shared account, leave the field
+empty.
 
 ## 3. The first test: 20 example points
 

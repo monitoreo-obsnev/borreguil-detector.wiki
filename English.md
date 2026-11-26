@@ -1,6 +1,8 @@
 *[Versión en español](Home)*
 
-# Borreguil mapper
+# Borreguil · Wet Meadow Finder
+
+*Find and map borreguiles (mountain wet meadows)*
 
 **Borreguiles** are the wet meadows of high mountains (*mountain wet meadows*; in Spanish,
 *cervunales higroturbosos*). This app helps you **find them in an area** and **map them** with

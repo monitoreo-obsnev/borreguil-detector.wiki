@@ -8,7 +8,8 @@
 | macOS: «no se puede comprobar» | Clic derecho → **Abrir**. Si sigue, en Terminal: `xattr -dr com.apple.quarantine /ruta/a/Borreguil`. |
 | El navegador no se abre | Entra en la dirección que da la consola, normalmente http://localhost:8501. |
 | «Sin conexión con GitHub» al final del panel | La app sigue con los modelos que ya tiene. Para recibir los nuevos, la red tiene que dejar salir el puerto 443 (HTTPS) hacia `raw.githubusercontent.com`, el mismo que usa Earth Engine. |
-| Error de Earth Engine | Revisa el identificador del proyecto y vuelve a pulsar **🔑 Autenticar GEE** y **✓ Probar conexión**. |
+| Error de Earth Engine | Con tu proyecto: revisa su identificador y vuelve a pulsar **🔑 Autenticar GEE** y **✓ Probar conexión**. Con la cuenta compartida (campo vacío): prueba más tarde o usa tu proyecto. |
+| «Has gastado las horas de cálculo de este mes» | Se han acabado las de la cuenta compartida de MonitorEO. Usa tu propio proyecto (ver [Primeros pasos](Primeros-pasos)) o espera al día 1. |
 | Va muy lento | Usa Earth Engine en vez de Planetary Computer. |
 | El radar sale como «⚪ omitida (solo con Earth Engine)» | Solo se lee con Earth Engine. Con Planetary Computer, la app usa sola la versión del modelo sin radar. |
 | La pureza sale como «—» | Necesita Earth Engine. |

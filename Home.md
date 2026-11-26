@@ -1,6 +1,8 @@
 *[English version](English)*
 
-# Mapeador de borreguiles
+# Borreguil · Wet Meadow Finder
+
+*Buscador y mapa de borreguiles*
 
 Los **borreguiles** son los prados húmedos de alta montaña (cervunales higroturbosos; en
 inglés, *mountain wet meadows*). Esta app ayuda a **encontrarlos en una zona** y a **hacer su
