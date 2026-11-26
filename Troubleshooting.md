@@ -6,7 +6,7 @@
 |---|---|
 | Windows blocks the app | **More info → Run anyway**. |
 | macOS: "cannot be verified" | Right-click → **Open**. If it persists, in Terminal: `xattr -dr com.apple.quarantine /path/to/Borreguil`. |
-| The browser does not open | Go to the address shown in the console, usually http://localhost:8501. |
+| The app window does not open or is blank | The program then opens the browser; if not even that, go to the address shown in the console, usually http://localhost:8501. On Windows, the window needs the Edge engine (*WebView2 Runtime*, developer.microsoft.com/microsoft-edge/webview2). You can also open it with `Borreguil --navegador`. |
 | "No connection to GitHub" at the end of the panel | The app goes on with the models it already has. To receive new ones, the network has to let port 443 (HTTPS) out to `raw.githubusercontent.com`, the same one Earth Engine uses. |
 | Earth Engine error | With your project: check its identifier and click **🔑 Authenticate GEE** and **✓ Test connection** again. With the shared account (empty field): try again later or use your project. |
 | "Has gastado las horas de cálculo de este mes" (you have spent this month's compute hours) | The MonitorEO shared account hours have run out. Use your own project (see [Getting started](Getting-started)) or wait until the 1st. |

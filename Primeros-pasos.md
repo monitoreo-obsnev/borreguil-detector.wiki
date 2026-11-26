@@ -20,9 +20,12 @@ tu sistema:
 - **macOS**: la primera vez, clic derecho sobre `Borreguil` → **Abrir** → **Abrir**.
 - **Linux**: `tar -xzf Borreguil-linux.tar.gz`, `cd Borreguil` y `./Borreguil`.
 
-Se abre una ventana de consola (no la cierres) y, a los pocos segundos, la app en el
-navegador. Si no se abre sola, entra en la dirección que da la consola («Abriendo el
-navegador en:»), normalmente http://localhost:8501. El primer arranque tarda 30–60 segundos.
+Se abre una ventana de consola (no la cierres) y, a los pocos segundos, **la app en su propia
+ventana**. Para cerrar el programa, cierra esa ventana. El primer arranque tarda 30–60
+segundos. Si la ventana no se puede abrir (en Windows, si falta el motor de Edge, WebView2),
+la app se abre en el navegador; si tampoco, entra en la dirección que da la consola,
+normalmente http://localhost:8501. Para abrirla siempre en el navegador:
+`Borreguil --navegador`.
 
 **El programa se actualiza solo.** Al abrirse, mira en GitHub si hay una versión nueva de la
 app. Si la hay, la descarga, la comprueba y arranca con ella; la consola dice «App
