@@ -2,6 +2,8 @@
 
 # Borreguil · Wet Meadow Finder
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24571286.svg)](https://doi.org/10.5281/zenodo.24571286)
+
 *Buscador y mapa de borreguiles*
 
 Los **borreguiles** son los prados húmedos de alta montaña (cervunales higroturbosos; en

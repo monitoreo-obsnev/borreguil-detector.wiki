@@ -2,6 +2,8 @@
 
 # Borreguil · Wet Meadow Finder
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24571286.svg)](https://doi.org/10.5281/zenodo.24571286)
+
 *Find and map borreguiles (mountain wet meadows)*
 
 **Borreguiles** are the wet meadows of high mountains (*mountain wet meadows*; in Spanish,
