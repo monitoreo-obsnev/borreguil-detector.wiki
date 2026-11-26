@@ -26,7 +26,7 @@ pestaña.
   cuántas te faltan para el mínimo.
 - **Variables predictoras**: las que existen como mapa continuo (34: Sentinel-2 y relieve).
   Vienen todas marcadas.
-- **Variables repetidas**: opción para quitar las variables que dicen casi lo mismo, con el
+- **Variables correlacionadas**: opción para quitar las variables que dicen casi lo mismo, con el
   VIF o con un PCA. Ver abajo.
 
 ## 2 · Tabla de entrenamiento
@@ -84,10 +84,10 @@ Después mira lo que pasa de la mitad de los puntos a todos, es decir, con el do
 Con los 948 puntos de Sierra Nevada, de la mitad a todos el AUC sube 0,004 (de 0,964 a 0,968).
 Con unos mil puntos, la curva tarda medio minuto.
 
-## Variables repetidas (VIF o PCA)
+## Variables correlacionadas (VIF o PCA)
 
 Muchas variables dicen casi lo mismo (los índices de verdor, por ejemplo). En **1 · Datos**,
-**Quitar las variables repetidas** ofrece dos formas de quedarse con menos:
+**Quitar las variables correlacionadas** ofrece dos formas de quedarse con menos:
 
 - **Con el VIF**: quita una a una la variable que mejor se adivina con las demás, mientras
   alguna pase del umbral (10 por defecto).

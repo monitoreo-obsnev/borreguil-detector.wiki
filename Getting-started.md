@@ -68,8 +68,14 @@ In the side panel, **Inputs**:
   GeoJSON, Shapefile or CSV). A Shapefile is uploaded by selecting all its files at once
   (`.shp`, `.dbf`, `.shx` and `.prj`) or as a `.zip`.
 - **No points?** Choose **🎲 Generate randomly within the area**, give the area and the
-  strategy: **Spread across elevation** (five equal bands), **At random** or **At random, a
-  minimum distance apart**.
+  strategy: **Spread across elevation** (five equal bands), **At random**, **At random, a
+  minimum distance apart** or **By quartiles of a layer**.
+- **Have a layer of probable areas?** With **By quartiles of a layer** you upload a polygon
+  layer (GeoPackage or GeoJSON). If it has a `cuartil` column (1 to 4), the app uses it
+  without asking; if not, you choose the numeric field to compute the quartiles from (1 is the
+  25 % of the polygons with the highest values). 75 % of the points (adjustable) fall in the
+  polygons of quartile 1 and the rest in the others, at random by area. The points carry no
+  label: reviewing them gives borreguiles and absences, and each one keeps its quartile.
 - **Field data in a separate file?** Upload it under **Optional: field points to check the
   model**. See [Field points](Field-points).
 

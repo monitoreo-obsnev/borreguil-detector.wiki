@@ -25,7 +25,7 @@ A status line says where each step stands. The steps go in order, each in its ow
   how many you still need for the minimum.
 - **Predictor variables**: those that exist as a continuous map (34: Sentinel-2 and relief).
   They all come selected.
-- **Repeated variables**: an option to remove the variables that say almost the same, with
+- **Correlated variables**: an option to remove the variables that say almost the same, with
   the VIF or with a PCA. See below.
 
 ## 2 · Training table
@@ -86,10 +86,10 @@ many:
 With the 948 Sierra Nevada points, from half to all the AUC rises by 0.004 (from 0.964 to
 0.968). With about a thousand points, the curve takes half a minute.
 
-## Repeated variables (VIF or PCA)
+## Correlated variables (VIF or PCA)
 
 Many variables say almost the same (the greenness indices, for instance). Under **1 · Data**,
-**Remove repeated variables** offers two ways of keeping fewer:
+**Remove correlated variables** offers two ways of keeping fewer:
 
 - **With the VIF**: it removes one by one the variable best guessed from the others, while any
   is above the threshold (10 by default).

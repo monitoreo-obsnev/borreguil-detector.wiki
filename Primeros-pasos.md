@@ -67,8 +67,14 @@ En el panel lateral, **Datos de entrada**:
   Shapefile o CSV). Un Shapefile se sube seleccionando a la vez todos sus ficheros (`.shp`,
   `.dbf`, `.shx` y `.prj`) o en un `.zip`.
 - **¿No tienes puntos?** Elige **🎲 Generar aleatoriamente en el área**, indica el área y la
-  estrategia: **Repartidos por altitud** (cinco franjas iguales), **Al azar** o **Al azar,
-  separados una distancia mínima**.
+  estrategia: **Repartidos por altitud** (cinco franjas iguales), **Al azar**, **Al azar,
+  separados una distancia mínima** o **Por cuartiles de una capa**.
+- **¿Tienes una capa de áreas probables?** Con **Por cuartiles de una capa** subes una capa de
+  polígonos (GeoPackage o GeoJSON). Si trae una columna `cuartil` (1 a 4), la app la usa sin
+  preguntar; si no, eliges el campo numérico con el que calcular los cuartiles (el 1, el 25 %
+  de los polígonos con los valores más altos). El 75 % de los puntos (ajustable) cae en
+  los polígonos del cuartil 1 y el resto en los demás, al azar según la superficie. Los puntos
+  van sin etiqueta: al revisarlos salen borreguiles y ausencias, y cada uno lleva su cuartil.
 - **¿Tienes datos de campo en un fichero aparte?** Súbelos en **Opcional: puntos de campo para
   comprobar el modelo**. Ver [Puntos de campo](Puntos-de-campo).
 
