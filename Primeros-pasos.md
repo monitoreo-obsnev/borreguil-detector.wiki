@@ -29,7 +29,17 @@ El archivo de tu sistema:
 
 - **Windows**: extrae el `.zip` y abre `Borreguil.exe`. Si sale «Windows protegió su PC»,
   pulsa **Más información → Ejecutar de todas formas**.
-- **macOS**: la primera vez, clic derecho sobre `Borreguil` → **Abrir** → **Abrir**.
+- **macOS**: descomprime el `.zip` (si dentro hay otro, también). La primera vez macOS
+  bloquea el programa porque no está firmado, y desde macOS 15 ya no sirve «clic derecho →
+  Abrir». Desbloquéalo de una de estas dos formas:
+  - **En Terminal** (la más segura: desbloquea toda la carpeta de una vez): escribe
+    `xattr -dr com.apple.quarantine ` **con un espacio al final**, arrastra la carpeta
+    `Borreguil` a la ventana de Terminal y pulsa **Intro**. Después, doble clic en
+    `Borreguil`.
+  - **Sin Terminal**: doble clic en `Borreguil`; cuando diga que no se puede abrir, pulsa
+    **OK**. Ve a **Ajustes del Sistema → Privacidad y seguridad**, baja hasta el final,
+    pulsa **«Abrir igualmente»** y pon tu contraseña. Si al seguir sale otro aviso
+    parecido, usa la forma de Terminal.
 - **Linux**: `tar -xzf Borreguil-linux.tar.gz`, `cd Borreguil` y `./Borreguil`.
 
 Se abre una ventana de consola (no la cierres) y, a los pocos segundos, **la app en su propia

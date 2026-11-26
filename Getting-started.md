@@ -29,7 +29,16 @@ The file for your system:
 
 - **Windows**: unzip and open `Borreguil.exe`. If "Windows protected your PC" appears, click
   **More info → Run anyway**.
-- **macOS**: the first time, right-click `Borreguil` → **Open** → **Open**.
+- **macOS**: unzip the `.zip` (if there is another one inside, that one too). The first time,
+  macOS blocks the program because it is not signed, and since macOS 15 "right-click → Open"
+  no longer works. Unblock it in one of these two ways:
+  - **In Terminal** (the most reliable: it unblocks the whole folder at once): type
+    `xattr -dr com.apple.quarantine ` **with a space at the end**, drag the `Borreguil`
+    folder onto the Terminal window and press **Return**. Then double-click `Borreguil`.
+  - **Without Terminal**: double-click `Borreguil`; when it says it cannot be opened, click
+    **OK**. Go to **System Settings → Privacy & Security**, scroll to the bottom, click
+    **"Open Anyway"** and enter your password. If another similar warning appears when you
+    continue, use the Terminal way.
 - **Linux**: `tar -xzf Borreguil-linux.tar.gz`, `cd Borreguil` and `./Borreguil`.
 
 A console window opens (do not close it) and, a few seconds later, **the app in its own
