@@ -23,4 +23,7 @@
 Still not working? Use the **💬 Suggest a change or report an error** button of the app: open an
 [issue on GitHub](https://github.com/monitoreo-obsnev/borreguil-detector/issues/new/choose) or, without a
 GitHub account, the [anonymous form](https://docs.google.com/forms/d/e/1FAIpQLScq7UehnDlaNaYsq9DZNhXc-CxRo57KgdT9e98U0q1xGglRPg/viewform).
-Give your operating system and copy the text of the console window.
+For the team to see what happened, press there **→ Send the logs of this computer** (or **Send
+the logs**, under the error): it shows the newest lines of what the app did, without your name,
+email or folders, and sends them with the anonymous form. See
+[Suggestions and errors](English#suggestions-and-errors).

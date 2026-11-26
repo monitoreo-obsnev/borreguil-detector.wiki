@@ -23,4 +23,7 @@
 ¿Sigue sin funcionar? Usa el botón **💬 Sugerir un cambio o informar de un error** de la app: abre
 una [issue en GitHub](https://github.com/monitoreo-obsnev/borreguil-detector/issues/new/choose) o, sin
 cuenta de GitHub, el [formulario anónimo](https://docs.google.com/forms/d/e/1FAIpQLScq7UehnDlaNaYsq9DZNhXc-CxRo57KgdT9e98U0q1xGglRPg/viewform).
-Indica tu sistema operativo y copia el texto de la ventana de consola.
+Para que el equipo vea qué pasó, pulsa ahí **→ Enviar los registros de este ordenador** (o
+**Enviar los registros**, debajo del error): enseña las últimas líneas de lo que hizo la app, sin tu
+nombre, correo ni carpetas, y las envía con el formulario anónimo. Ver
+[Sugerencias y fallos](Home#sugerencias-y-fallos).

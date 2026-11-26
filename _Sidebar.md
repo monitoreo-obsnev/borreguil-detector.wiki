@@ -22,4 +22,5 @@
 
 💬 Sugerencias y fallos / Suggestions and errors:
 [GitHub](https://github.com/monitoreo-obsnev/borreguil-detector/issues/new/choose) ·
-[formulario anónimo / anonymous form](https://docs.google.com/forms/d/e/1FAIpQLScq7UehnDlaNaYsq9DZNhXc-CxRo57KgdT9e98U0q1xGglRPg/viewform)
+[formulario anónimo / anonymous form](https://docs.google.com/forms/d/e/1FAIpQLScq7UehnDlaNaYsq9DZNhXc-CxRo57KgdT9e98U0q1xGglRPg/viewform) ·
+en la app / in the app: → Enviar los registros / Send the logs

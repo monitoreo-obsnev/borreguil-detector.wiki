@@ -60,4 +60,13 @@ report an error** button of the app (side panel, at the bottom). There are two w
   screenshots and the text of the console. If you open it from the app's button, the version is
   already filled in.
 
+**Send the logs** (since version 1.0.4, as in the MonitorEO assistant). The app writes what it does
+and the errors it has in `registro.log`, in the **Borreguil** folder of your user (it keeps only the
+newest part). If something fails, press **→ Send the logs of this computer**, inside **💬 Suggest a
+change or report an error**, or **Send the logs**, under the error. A window opens with the newest
+lines, **without your folders, user name, computer name, email addresses, keys or your Earth Engine
+project**: read them, delete or change anything you prefer not to send, say if you like what you
+were doing and in which part of the app, and press **Send** (or **Cancel**). They reach the team
+with the anonymous form, in "Console text".
+
 Do not paste the coordinates of borreguiles: they are a sensitive habitat.

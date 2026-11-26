@@ -58,4 +58,13 @@ informar de un error** de la app (panel lateral, abajo). Tienes dos caminos:
   parte de la app, la versión, el ordenador y la descripción y, si quieres, un enlace a pantallazos
   y el texto de la consola. Si lo abres desde el botón de la app, la versión ya va puesta.
 
+**Enviar los registros** (desde la versión 1.0.4, como en el asistente de MonitorEO). La app apunta
+lo que hace y los errores que tiene en `registro.log`, en la carpeta **Borreguil** de tu usuario
+(guarda solo lo más reciente). Si algo falla, pulsa **→ Enviar los registros de este ordenador**,
+dentro de **💬 Sugerir un cambio o informar de un error**, o **Enviar los registros**, debajo del
+error. Se abre una ventana con las últimas líneas, **sin tus carpetas, tu nombre de usuario, el del
+ordenador, correos, claves ni tu proyecto de Earth Engine**: léelas, borra o cambia lo que prefieras
+no enviar, di si quieres qué estabas haciendo y en qué parte de la app, y pulsa **Enviar** (o
+**Cancelar**). Van al equipo con el formulario anónimo, en «Texto de la consola».
+
 No pegues coordenadas de borreguiles: son un hábitat sensible.
