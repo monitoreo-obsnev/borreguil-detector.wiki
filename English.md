@@ -38,16 +38,26 @@ No points? The app generates them at random in your area.
 The [full manual](https://github.com/monitoreo-obsnev/borreguil-detector/blob/main/MANUAL.md) (in
 Spanish) explains every option in detail.
 
-## How accurate it is
+## Which model to choose
 
-| Starting model | Variables | AUC (validation by basins) | Where it can be used |
-|---|---|---|---|
-| `rf_sierra_nevada` | 27 | 0.847 (0.833 without radar) | Anywhere |
-| `rf_sierra_nevada_cir` | 32 (adds the PNOA infrared orthophoto) | 0.945 (0.937 without radar) | Andalusia, Catalonia and the Canary Islands |
+| Model | | Variables | AUC (performance) | Trained in | Usable in |
+|---|---|---|---|---|---|
+| **General** | With radar | 27 | 0.847 | Sierra Nevada (Spain) | Anywhere |
+| | Without radar | 22 | 0.833 | | |
+| **With infrared** | With radar | 32 | 0.945 | Sierra Nevada (Spain) | Andalusia, Catalonia and the Canary Islands |
+| | Without radar | 27 | 0.937 | | |
+
+- **With infrared** adds the 0.25 m infrared orthophoto, which the app can only read in
+  Andalusia, Catalonia and the Canary Islands; elsewhere, use **General**.
+- **Without radar**: with Microsoft Planetary Computer the Radar Sentinel-1 is not read and
+  the app uses the version of each model trained without it on its own.
+- The **AUC** tells how well the model separates an alpine wet meadow from what is not one
+  (0.5 is like tossing a coin and 1 is always right), measured on areas the model had not seen
+  while training.
 
 Both were trained with 769 points from Sierra Nevada. **In other mountains, review the results
-before trusting them**: the app tells you how many of your field points it gets right and lets
-you add them to the model.
+before trusting them**: the app tells you how many of your already verified points it gets
+right and lets you add them to the model.
 
 ## Suggestions and errors
 

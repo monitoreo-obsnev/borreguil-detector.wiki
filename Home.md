@@ -37,16 +37,26 @@ cada resultado viene con su validación.
 El [manual completo](https://github.com/monitoreo-obsnev/borreguil-detector/blob/main/MANUAL.md)
 (en español) explica cada opción con detalle.
 
-## Cuánto acierta
+## Qué modelo elegir
 
-| Modelo de partida | Variables | AUC (validación por cuencas) | Dónde se puede usar |
-|---|---|---|---|
-| `rf_sierra_nevada` | 27 | 0,847 (0,833 sin radar) | En cualquier zona |
-| `rf_sierra_nevada_cir` | 32 (añade la ortofoto infrarroja del PNOA) | 0,945 (0,937 sin radar) | Andalucía, Cataluña y Canarias |
+| Modelo | | Variables | AUC (acierto) | Entrenado en | Se puede usar en |
+|---|---|---|---|---|---|
+| **General** | Con radar | 27 | 0,847 | Sierra Nevada (España) | En cualquier sitio |
+| | Sin radar | 22 | 0,833 | | |
+| **Con infrarrojo** | Con radar | 32 | 0,945 | Sierra Nevada (España) | Andalucía, Cataluña y Canarias |
+| | Sin radar | 27 | 0,937 | | |
+
+- **Con infrarrojo** añade la ortofoto infrarroja de 0,25 m, que la app solo puede leer en
+  Andalucía, Cataluña y Canarias; en el resto, usa el **General**.
+- **Sin radar**: con Microsoft Planetary Computer no se lee el Radar Sentinel-1 y la app usa
+  sola la versión de cada modelo entrenada sin él.
+- El **AUC** dice lo bien que el modelo distingue un borreguil de lo que no lo es (0,5 es
+  como echarlo a cara o cruz y 1 es acertar siempre), medido en zonas que el modelo no había
+  visto al entrenar.
 
 Los dos se entrenaron con 769 puntos de Sierra Nevada. **En otras montañas, revisa los
-resultados antes de fiarte de ellos**: la app te dice cuánto acierta con tus puntos de campo y
-te deja sumarlos al modelo.
+resultados antes de fiarte de ellos**: la app te dice cuánto acierta con tus puntos ya
+verificados y te deja sumarlos al modelo.
 
 ## Sugerencias y fallos
 
