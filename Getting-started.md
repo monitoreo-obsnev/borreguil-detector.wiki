@@ -4,9 +4,11 @@
 
 ## 1. Download and open the app
 
-There is nothing to install: download, unzip and run.
+On **Windows and Linux** there is nothing to install: download, unzip and run. On **Mac**,
+an installer sets the app up in your account with one line in Terminal (see
+[On Mac](#on-mac), below).
 
-**Where to get it:**
+**Where to get it** (Windows and Linux):
 
 - **If there is a published version** on the
   [Releases](https://github.com/monitoreo-obsnev/borreguil-detector/releases) page, download it
@@ -23,25 +25,48 @@ The file for your system:
 | Your computer | File |
 |---|---|
 | Windows 10/11 | `Borreguil-windows.zip` |
-| macOS Apple Silicon (M1–M4), macOS 15 or later | `Borreguil-macos-arm64.zip` |
-| macOS Intel | `Borreguil-macos-intel.zip` (only if it has been built separately) |
+| macOS (Apple Silicon or Intel) | Nothing: it is installed with one line in Terminal ([On Mac](#on-mac)) |
 | Linux | `Borreguil-linux.tar.gz` |
 
 - **Windows**: unzip and open `Borreguil.exe`. If "Windows protected your PC" appears, click
   **More info → Run anyway**.
-- **macOS**: unzip the `.zip` (if there is another one inside, that one too). The first time,
-  macOS blocks the program because it is not signed, and since macOS 15 "right-click → Open"
-  no longer works. Unblock it in one of these two ways:
-  - **In Terminal** (the most reliable: it unblocks the whole folder at once): type
-    `xattr -dr com.apple.quarantine ` **with a space at the end**, drag the `Borreguil`
-    folder onto the Terminal window and press **Return**. Then double-click `Borreguil`.
-  - **Without Terminal**: double-click `Borreguil`; when it says it cannot be opened, click
-    **OK**. Go to **System Settings → Privacy & Security**, scroll to the bottom, click
-    **"Open Anyway"** and enter your password. If another similar warning appears when you
-    continue, use the Terminal way.
 - **Linux**: `tar -xzf Borreguil-linux.tar.gz`, `cd Borreguil` and `./Borreguil`.
 
-A console window opens (do not close it) and, a few seconds later, **the app in its own
+### On Mac
+
+Like the installers of MonitorEO and eHabitat+. It works on Apple Silicon (M1–M4) and Intel.
+
+1. Open the **Terminal** app (in *Applications → Utilities*; or press **Cmd + Space** and
+   type "Terminal").
+2. Copy this line, paste it into Terminal and press **Return**:
+
+   ```bash
+   /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/monitoreo-obsnev/borreguil-detector/main/instalador/macos/instalar.command)"
+   ```
+
+3. Wait until it finishes. The first time it takes a few minutes: it downloads about 0.3 GB
+   (Python and the scientific libraries) and takes 1.4 GB. If macOS asks whether Terminal may
+   access the Desktop, click **Allow**.
+4. When it ends, the app opens by itself and **Borreguil** stays on the Desktop. To open it
+   another day: double-click it. There is no security warning, because your own Mac creates
+   the app.
+
+Everything goes into the `Borreguil` folder of your account (the one with your data), with no
+administrator rights. To reinstall or repair it, paste the same line again: if Python and the
+libraries are fine, it only updates the app (a few seconds). If you had the previous Mac
+version (the `Borreguil` folder unzipped from `Borreguil-macos-arm64.zip`), you can delete that
+folder: your saved models stay in the `Borreguil` folder of your account.
+
+**Without Terminal**: the Releases (from the next version) have `Borreguil-macos.zip`. Unzip it
+and double-click **`Instalar Borreguil.command`**. As it is not signed, the first time macOS
+will not open it: click **OK**, go to **System Settings → Privacy & Security**, scroll to the
+bottom, click **"Open Anyway"** and double-click it again. Terminal opens and it goes on as
+above, from step 3.
+
+### When it opens
+
+A console window opens (do not close it; on Mac there is none: what it would show goes to the
+file `salida.log` in the `Borreguil` folder) and, a few seconds later, **the app in its own
 window**. To close the program, close that window. The first start takes 30–60 seconds. If the
 window cannot open (on Windows, if the Edge engine, WebView2, is missing), the app opens in the
 browser; if not even that, go to the address shown in the console, usually

@@ -5,7 +5,9 @@
 | What happens | What to do |
 |---|---|
 | Windows blocks the app | **More info → Run anyway**. |
-| macOS will not open it ("cannot be verified", "cannot be opened") | In Terminal: `xattr -dr com.apple.quarantine ` (with a space at the end), drag the `Borreguil` folder onto the window and press Return. Or **System Settings → Privacy & Security → "Open Anyway"**. "Right-click → Open" no longer works since macOS 15. See [Getting started](Getting-started). |
+| macOS will not open `Instalar Borreguil.command` ("cannot be verified", "cannot be opened") | Install it with the Terminal line ([Getting started, On Mac](Getting-started#on-mac)), which does not ask, or **System Settings → Privacy & Security → "Open Anyway"**. "Right-click → Open" no longer works since macOS 15. |
+| The Mac installer says "ERROR" | Read what it says above. It is almost always the connection: paste the line again. If it says Terminal may not access the Desktop: **System Settings → Privacy & Security → Files and Folders → Terminal**, turn on **Desktop** and paste it again. |
+| On Mac, the Desktop app does not open | Look at the last lines of `Borreguil/salida.log` in your home folder. Paste the installer line again ([Getting started](Getting-started#on-mac)): it repairs what is missing. |
 | The app window does not open or is blank | The program then opens the browser; if not even that, go to the address shown in the console, usually http://localhost:8501. On Windows, the window needs the Edge engine (*WebView2 Runtime*, developer.microsoft.com/microsoft-edge/webview2). You can also open it with `Borreguil --navegador`. |
 | "No connection to GitHub" at the end of the panel | The app goes on with the models it already has. To receive new ones, the network has to let port 443 (HTTPS) out to `raw.githubusercontent.com`, the same one Earth Engine uses. |
 | Earth Engine error | With your project: check its identifier and click **🔑 Authenticate GEE** and **✓ Test connection** again. With the shared account (empty field): try again later or use your project. |

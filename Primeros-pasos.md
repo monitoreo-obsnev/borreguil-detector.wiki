@@ -4,9 +4,11 @@
 
 ## 1. Descargar y abrir la app
 
-No hay que instalar nada: se descarga, se descomprime y se ejecuta.
+En **Windows y Linux** no hay que instalar nada: se descarga, se descomprime y se ejecuta.
+En **Mac**, un instalador prepara la app en tu cuenta con una línea en la Terminal (ver
+[En Mac](#en-mac), más abajo).
 
-**Dónde está:**
+**Dónde está** (Windows y Linux):
 
 - **Si hay una versión publicada** en la página de
   [Releases](https://github.com/monitoreo-obsnev/borreguil-detector/releases), descárgala de
@@ -23,26 +25,48 @@ El archivo de tu sistema:
 | Tu ordenador | Archivo |
 |---|---|
 | Windows 10/11 | `Borreguil-windows.zip` |
-| macOS Apple Silicon (M1–M4), con macOS 15 o posterior | `Borreguil-macos-arm64.zip` |
-| macOS Intel | `Borreguil-macos-intel.zip` (solo si se ha compilado aparte) |
+| macOS (Apple Silicon o Intel) | Nada: se instala con una línea en la Terminal ([En Mac](#en-mac)) |
 | Linux | `Borreguil-linux.tar.gz` |
 
 - **Windows**: extrae el `.zip` y abre `Borreguil.exe`. Si sale «Windows protegió su PC»,
   pulsa **Más información → Ejecutar de todas formas**.
-- **macOS**: descomprime el `.zip` (si dentro hay otro, también). La primera vez macOS
-  bloquea el programa porque no está firmado, y desde macOS 15 ya no sirve «clic derecho →
-  Abrir». Desbloquéalo de una de estas dos formas:
-  - **En Terminal** (la más segura: desbloquea toda la carpeta de una vez): escribe
-    `xattr -dr com.apple.quarantine ` **con un espacio al final**, arrastra la carpeta
-    `Borreguil` a la ventana de Terminal y pulsa **Intro**. Después, doble clic en
-    `Borreguil`.
-  - **Sin Terminal**: doble clic en `Borreguil`; cuando diga que no se puede abrir, pulsa
-    **OK**. Ve a **Ajustes del Sistema → Privacidad y seguridad**, baja hasta el final,
-    pulsa **«Abrir igualmente»** y pon tu contraseña. Si al seguir sale otro aviso
-    parecido, usa la forma de Terminal.
 - **Linux**: `tar -xzf Borreguil-linux.tar.gz`, `cd Borreguil` y `./Borreguil`.
 
-Se abre una ventana de consola (no la cierres) y, a los pocos segundos, **la app en su propia
+### En Mac
+
+Como los instaladores de MonitorEO y eHabitat+. Sirve para Apple Silicon (M1–M4) e Intel.
+
+1. Abre la app **Terminal** (en *Aplicaciones → Utilidades*; o pulsa **Cmd + Espacio** y
+   escribe «Terminal»).
+2. Copia esta línea, pégala en la Terminal y pulsa **Intro**:
+
+   ```bash
+   /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/monitoreo-obsnev/borreguil-detector/main/instalador/macos/instalar.command)"
+   ```
+
+3. Espera a que termine. La primera vez tarda unos minutos: descarga unos 0,3 GB (Python y
+   las librerías científicas) y ocupa 1,4 GB. Si macOS pregunta si la Terminal puede acceder
+   al Escritorio, pulsa **Permitir**.
+4. Al acabar, la app se abre sola y queda **Borreguil** en el Escritorio. Para abrirla otro
+   día: doble clic en ella. No sale ningún aviso de seguridad, porque la app la crea tu
+   propio Mac.
+
+Todo va a la carpeta `Borreguil` de tu cuenta (la de tus datos), sin permisos de
+administrador. Para reinstalar o reparar, vuelve a pegar la misma línea: si Python y las
+librerías ya están bien, solo pone al día la app (unos segundos). Si tenías la versión
+anterior de Mac (la carpeta `Borreguil` descomprimida de `Borreguil-macos-arm64.zip`), puedes
+borrar esa carpeta: tus modelos guardados siguen en la carpeta `Borreguil` de tu cuenta.
+
+**Sin Terminal**: en las Releases (desde la próxima versión) hay `Borreguil-macos.zip`.
+Descomprímelo y haz doble clic en **`Instalar Borreguil.command`**. Como no está firmado, la
+primera vez macOS no lo deja abrir: pulsa **OK**, ve a **Ajustes del Sistema → Privacidad y
+seguridad**, baja hasta el final, pulsa **«Abrir igualmente»** y vuelve a hacer doble clic.
+Se abre la Terminal y sigue como arriba, desde el paso 3.
+
+### Al abrirse
+
+Se abre una ventana de consola (no la cierres; en Mac no hay: lo que escribiría va al
+fichero `salida.log` de la carpeta `Borreguil`) y, a los pocos segundos, **la app en su propia
 ventana**. Para cerrar el programa, cierra esa ventana. El primer arranque tarda 30–60
 segundos. Si la ventana no se puede abrir (en Windows, si falta el motor de Edge, WebView2),
 la app se abre en el navegador; si tampoco, entra en la dirección que da la consola,
