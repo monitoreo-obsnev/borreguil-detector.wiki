@@ -70,5 +70,3 @@ lines, **without your folders, user name, computer name, email addresses, keys o
 project**: read them, delete or change anything you prefer not to send, say if you like what you
 were doing and in which part of the app, and press **Send** (or **Cancel**). They reach the team
 with the anonymous form, in "Console text".
-
-Do not paste the coordinates of borreguiles: they are a sensitive habitat.

@@ -14,12 +14,12 @@ They can go in two places of the side panel:
 
 ## The template
 
-Download it on the start screen (**⬇ Download the field data template (Excel)**). It is the
+Download it on the start screen (**⬇ Download the point data template (Excel)**). It is the
 same for all partners. One row per point; only the point and `presence` are required:
 
 | Column | Values | Required? |
 |---|---|---|
-| `lon`, `lat` | decimal degrees, WGS84 | yes |
+| `lon`, `lat` | decimal degrees (in a CSV; a layer, in its own projection) | yes |
 | `presence` | `1` borreguil · `0` not a borreguil | yes |
 | `id` | anything (if missing, the app sets one) | no |
 | `doubtful` | `1` if you cannot tell: it does not count | no |
@@ -32,6 +32,8 @@ same for all partners. One row per point; only the point and `presence` are requ
 | `expertise` | `student` · `manager` · `researcher` | no |
 | `certainty` | `high` · `medium` · `low`: how sure the answer is | no |
 | `notes` | text | no |
+
+> **Projection.** Layers (Shapefile, GeoPackage, GeoJSON, KML) can be in any projection, for instance ETRS89 / UTM zone 30N, but they must have one: a Shapefile, with its `.prj`; a GeoPackage, with its coordinate reference system. The app converts them to WGS84 on its own when reading them; a layer without a projection cannot be used. In a CSV, `lon` and `lat` go in decimal degrees.
 
 - Save it as CSV (`lon` and `lat` columns) or as GeoJSON, Shapefile or KML with those column
   names.

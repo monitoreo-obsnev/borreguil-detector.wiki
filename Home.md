@@ -68,5 +68,3 @@ error. Se abre una ventana con las últimas líneas, **sin tus carpetas, tu nomb
 ordenador, correos, claves ni tu proyecto de Earth Engine**: léelas, borra o cambia lo que prefieras
 no enviar, di si quieres qué estabas haciendo y en qué parte de la app, y pulsa **Enviar** (o
 **Cancelar**). Van al equipo con el formulario anónimo, en «Texto de la consola».
-
-No pegues coordenadas de borreguiles: son un hábitat sensible.

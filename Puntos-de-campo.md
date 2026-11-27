@@ -14,13 +14,13 @@ Pueden ir en dos sitios del panel lateral:
 
 ## La plantilla
 
-Descárgala en la pantalla de inicio (**⬇ Descargar la plantilla de datos de campo (Excel)**).
+Descárgala en la pantalla de inicio (**⬇ Descargar la plantilla de datos de puntos (Excel)**).
 Es la misma para todos los socios. Una fila por punto; solo son obligatorios el punto y
 `presence`:
 
 | Columna | Valores | ¿Obligatoria? |
 |---|---|---|
-| `lon`, `lat` | grados decimales, WGS84 | sí |
+| `lon`, `lat` | grados decimales (en un CSV; una capa, en su proyección) | sí |
 | `presence` | `1` borreguil · `0` no borreguil | sí |
 | `id` | cualquiera (si falta, la app pone uno) | no |
 | `doubtful` | `1` si no sabes decirlo: no cuenta | no |
@@ -33,6 +33,8 @@ Es la misma para todos los socios. Una fila por punto; solo son obligatorios el 
 | `expertise` | `student` · `manager` · `researcher` | no |
 | `certainty` | `high` · `medium` · `low`: lo segura que es la respuesta | no |
 | `notes` | texto | no |
+
+> **Proyección.** Las capas (Shapefile, GeoPackage, GeoJSON, KML) pueden venir en cualquier proyección, por ejemplo ETRS89 / UTM 30N, pero tienen que tenerla: un Shapefile, con su `.prj`; un GeoPackage, con su sistema de referencia. La app las pasa sola a WGS84 al leerlas; si una capa no tiene proyección, no deja usarla. En un CSV, `lon` y `lat` van en grados decimales.
 
 - Se guarda como CSV (columnas `lon` y `lat`) o como GeoJSON, Shapefile o KML con esos
   nombres de columna.
