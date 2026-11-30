@@ -44,7 +44,7 @@ La app trae **seis modelos**, numerados de mayor a menor acierto. Todos usan el 
 la foto (**ESRI**, de todo el mundo, o el **PNOA**, solo España), si usan la **ortofoto
 infrarroja** y si usan el **Radar Sentinel-1**.
 
-| Modelo | Usa | AUC (acierto) | Tiempo por 100 puntos | Se puede usar en |
+| Modelo | Usa | AUC (acierto) | Tiempo de procesamiento (100 puntos) | Se puede usar en |
 |---|---|---|---|---|
 | **Modelo 1** | radar, óptico, relieve, foto del PNOA e infrarrojo | 0,948 | unos 2,0 min | Andalucía, Cataluña y Canarias |
 | **Modelo 2** | radar, óptico, relieve, foto de ESRI e infrarrojo | 0,945 | unos 2,0 min | Andalucía, Cataluña, Canarias y Portugal |

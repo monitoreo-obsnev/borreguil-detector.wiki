@@ -45,7 +45,7 @@ terrain, Optical Sentinel-2 and an aerial photo of each point; they differ in th
 which orthophoto the photo comes from (**ESRI**, worldwide, or **PNOA**, Spain only), whether
 they use the **infrared orthophoto** and whether they use **Radar Sentinel-1**.
 
-| Model | Uses | AUC (performance) | Time per 100 points | Usable in |
+| Model | Uses | AUC (performance) | Processing time (100 points) | Usable in |
 |---|---|---|---|---|
 | **Model-1** | radar, optical, terrain, PNOA photo and infrared | 0.948 | about 2.0 min | Andalusia, Catalonia and the Canary Islands |
 | **Model-2** | radar, optical, terrain, ESRI photo and infrared | 0.945 | about 2.0 min | Andalusia, Catalonia, the Canary Islands and Portugal |
