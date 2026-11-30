@@ -19,7 +19,7 @@
 | "The Shapefile is missing .dbf and .shx" | Select all its files at once (`.shp`, `.dbf`, `.shx` and `.prj`) or upload it as a `.zip`. |
 | When uploading the field points, all of them come out as borreguil | The file has no label column. Add a `presence` column (1 = borreguil, 0 = no). See [Field points](Field-points). |
 | "The table has changed since this model was trained" | You verified, added or removed points, or changed the variables. Read the new samples under **2 · Table** and train again under **3 · Model**. |
-| The model does poorly in my area | It was trained only in Sierra Nevada. Review points, mark them as verified and tick **Add my points to the model's and retrain it**. |
+| The model does poorly in my area | It was trained only in Sierra Nevada. Review points, mark them as verified and, under **Use your points to train the model?**, choose **Yes, add my points to the model's (fine-tune)** (or, with many points, **Yes, make a new model with only my points**). Also check that you use the model recommended for your area (**Compare the models and which one to use**). |
 | I only changed the type of a point and the model did not retrain | That is expected: the model only learns whether there is a borreguil. The reviewed type is learnt by the type map when you make the map. See [Reviewing points](Reviewing-points#the-type). |
 | Outside Sierra Nevada almost all points come out wet (or dry) | Moisture uses a fixed NDMI threshold (0.100), set for Sierra Nevada. Review the moisture of a few points of both kinds. See [Reviewing points](Reviewing-points#outside-sierra-nevada). |
 

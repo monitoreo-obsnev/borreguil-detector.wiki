@@ -39,24 +39,38 @@ El [manual completo](https://github.com/monitoreo-obsnev/borreguil-detector/blob
 
 ## Qué modelo elegir
 
-| Modelo | | Variables | AUC (acierto) | Entrenado en | Se puede usar en |
-|---|---|---|---|---|---|
-| **General** | Con radar | 27 | 0,847 | Sierra Nevada (España) | En cualquier sitio |
-| | Sin radar | 22 | 0,833 | | |
-| **Con infrarrojo** | Con radar | 32 | 0,945 | Sierra Nevada (España) | Andalucía, Cataluña y Canarias |
-| | Sin radar | 27 | 0,937 | | |
+La app trae **seis modelos**, numerados de mayor a menor acierto. Todos usan el relieve, el
+Óptico Sentinel-2 y una foto aérea de cada punto; cambian en tres cosas: de qué ortofoto sale
+la foto (**ESRI**, de todo el mundo, o el **PNOA**, solo España), si usan la **ortofoto
+infrarroja** y si usan el **Radar Sentinel-1**.
 
-- **Con infrarrojo** añade la ortofoto infrarroja de 0,25 m, que la app solo puede leer en
-  Andalucía, Cataluña y Canarias; en el resto, usa el **General**.
-- **Sin radar**: con Microsoft Planetary Computer no se lee el Radar Sentinel-1 y la app usa
-  sola la versión de cada modelo entrenada sin él.
-- El **AUC** dice lo bien que el modelo distingue un borreguil de lo que no lo es (0,5 es
-  como echarlo a cara o cruz y 1 es acertar siempre), medido en zonas que el modelo no había
-  visto al entrenar.
+| Modelo | Usa | AUC (acierto) | Tiempo por 100 puntos | Se puede usar en |
+|---|---|---|---|---|
+| **Modelo 1** | radar, óptico, relieve, foto del PNOA e infrarrojo | 0,948 | unos 2,0 min | Andalucía, Cataluña y Canarias |
+| **Modelo 2** | radar, óptico, relieve, foto de ESRI e infrarrojo | 0,945 | unos 2,0 min | Andalucía, Cataluña, Canarias y Portugal |
+| **Modelo 3** | óptico, relieve, foto de ESRI e infrarrojo | 0,937 | unos 1,3 min | Andalucía, Cataluña, Canarias y Portugal |
+| **Modelo 4** | radar, óptico, relieve y foto del PNOA | 0,858 | unos 1,6 min | España |
+| **Modelo 5** | radar, óptico, relieve y foto de ESRI | 0,847 | unos 1,6 min | En cualquier sitio |
+| **Modelo 6** | óptico, relieve y foto de ESRI | 0,833 | unos 0,9 min | En cualquier sitio |
 
-Los dos se entrenaron con 769 puntos de Sierra Nevada. **En otras montañas, revisa los
+**Cuál usar:** en Andalucía, Cataluña y Canarias, el **Modelo 1**; en el resto de España, el
+**Modelo 4**; en Portugal, el **Modelo 2**; en el resto del mundo, el **Modelo 5** (el que
+viene elegido). Al analizar, la app comprueba que el modelo vale en tu zona y te dice cuál se
+recomienda. La misma tabla sale en la app con **Comparar los modelos y cuál usar**.
+
+- El **AUC** dice lo bien que el modelo distingue un pasto húmedo de alta montaña de lo que
+  no lo es (0,5 es como echarlo a cara o cruz y 1 es acertar siempre), **medido en Sierra
+  Nevada**, en zonas que el modelo no había visto al entrenar.
+- **Sin radar**: con Microsoft Planetary Computer no se lee el Radar Sentinel-1 y, con los
+  modelos de ESRI, la app usa sola su versión entrenada sin él (la del Modelo 3 y la del
+  Modelo 6). Los del PNOA no tienen versión sin radar: úsalos con Earth Engine.
+- **El tiempo** se midió con Earth Engine; depende de la red y de lo repartidos que estén los
+  puntos.
+
+Todos se entrenaron con 769 puntos de Sierra Nevada. **En otras montañas, revisa los
 resultados antes de fiarte de ellos**: la app te dice cuánto acierta con tus puntos ya
-verificados y te deja sumarlos al modelo.
+verificados, y con ellos puedes **reentrenar** el modelo o **hacer uno nuevo desde cero**
+(ver [Revisar puntos](Revisar-puntos#entrenar-el-modelo-con-tus-puntos)).
 
 ## Sugerencias y fallos
 

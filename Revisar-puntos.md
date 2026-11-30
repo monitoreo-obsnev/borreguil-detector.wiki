@@ -100,17 +100,27 @@ si hay borreguil y contesta **✓ Aquí hay borreguil**, **✗ Aquí no hay** o 
 (con la certidumbre, si quieres). La app lee solo ese punto y dice qué opinaba el modelo antes
 de saber tu respuesta. Es útil en un taller con quien conoce el terreno.
 
-## Reentrenar el modelo con tus puntos
+## Entrenar el modelo con tus puntos
 
-En el panel lateral, **Modelo de partida**, marca **Sumar mis puntos a los del modelo y
-reentrenarlo**. La app vuelve a entrenar el modelo con los 769 puntos de Sierra Nevada y todos
-tus puntos con etiqueta, en el momento y sin volver a ejecutar. Mientras esté marcada, se
-reentrena cada vez que verificas o añades un punto, y **🧭 Modelo usado…** compara el acierto
-en tus puntos con y sin ellos. Para usarlo otro día: **💾 Guardar el modelo reentrenado**, debajo
-de las pestañas.
+En el panel de **1 · Analizar**, debajo del modelo, **¿Usar tus puntos para entrenar el
+modelo?** tiene tres respuestas:
+
+- **No, usar el modelo como está** (de entrada): tus puntos solo sirven para ver cuánto acierta.
+- **Sí, sumar mis puntos a los del modelo (reentrenar)**: el modelo vuelve a aprender con sus
+  769 puntos de Sierra Nevada y todos tus puntos con etiqueta. Va bien aunque tengas pocos.
+- **Sí, hacer un modelo nuevo solo con mis puntos (desde cero)**: un modelo nuevo que aprende
+  solo de tus puntos, con las variables del modelo elegido (así eliges su tipo). Necesita al
+  menos 15 de pasto húmedo y 15 sin él; mejor 100 o más.
+
+Con una respuesta «Sí», el modelo se vuelve a entrenar en el momento, sin volver a analizar, y
+cada vez que verificas o añades un punto; la tarjeta **Modelo usado** de Resultados compara el
+acierto en tus puntos. Para usarlo otro día: Resultados → **Descargas** → **Guardar el modelo
+reentrenado** (o **nuevo**). El modelo guardado guarda también tus puntos: si otro día lo eliges
+y lo vuelves a reentrenar, se suman a los nuevos.
 
 Al guardar una revisión, solo se reentrena si cambia el **sí o el no**. Este modelo aprende
-únicamente si hay borreguil; el tipo lo proponen las reglas de [El tipo](#el-tipo). Si solo
-cambias el ambiente, la humedad o la pureza, no tiene nada nuevo que aprender.
+únicamente si hay pasto húmedo de alta montaña; el tipo lo proponen las reglas de
+[El tipo](#el-tipo). Si solo cambias la topografía, la humedad o la pureza, no tiene nada nuevo
+que aprender.
 
 **Siguiente paso:** [Mapa de borreguil](Mapa-de-borreguil).

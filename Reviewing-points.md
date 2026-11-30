@@ -101,16 +101,27 @@ whether there is a borreguil and answer **✓ There is a borreguil**, **✗ Ther
 the model thought before knowing your answer. It is useful in a workshop with people who know
 the ground.
 
-## Retraining the model with your points
+## Training the model with your points
 
-In the side panel, **Starting model**, tick **Add my points to the model's and retrain it**.
-The app retrains the model with the 769 Sierra Nevada points and all your labelled points,
-right away and without running again. While it is ticked, it retrains every time you verify or
-add a point, and **🧭 Model used…** compares the accuracy on your points with and without them.
-To use it another day: **💾 Save the retrained model**, below the tabs.
+In the **1 · Analyse** panel, below the model, **Use your points to train the model?** has
+three answers:
 
-When you save a review, it only retrains if the **yes or no** changes. This model only learns
-whether there is a borreguil; the type is proposed by the rules in [The type](#the-type). If
-you only change the environment, the moisture or the purity, it has nothing new to learn.
+- **No, use the model as it is** (default): your points are only used to see how accurate it is.
+- **Yes, add my points to the model's (fine-tune)**: the model learns again with its 769
+  Sierra Nevada points and all your labelled points. It works even if you have few.
+- **Yes, make a new model with only my points (from scratch)**: a new model that learns only
+  from your points, with the variables of the chosen model (this is how you choose its type).
+  It needs at least 15 alpine wet meadow and 15 without one; 100 or more is better.
+
+With a "Yes" answer, the model is trained again right away, without analysing again, and every
+time you verify or add a point; the **Model used** card in Results compares the accuracy on
+your points. To use it another day: Results → **Downloads** → **Save the fine-tuned model** (or
+**the new model**). The saved model also keeps your points: if you choose it another day and
+fine-tune it again, they are added to the new ones.
+
+When you save a review, it only trains again if the **yes or no** changes. This model only
+learns whether there is an alpine wet meadow; the type is proposed by the rules in
+[The type](#the-type). If you only change the topography, the moisture or the purity, it has
+nothing new to learn.
 
 **Next step:** [Borreguil map](Borreguil-map).
