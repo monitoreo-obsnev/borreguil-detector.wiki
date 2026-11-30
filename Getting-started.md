@@ -40,6 +40,17 @@ date), because the app window uses its web engine. Your version: Safari → Abou
 is older, update macOS first (System Settings → General → Software Update); the installer
 checks it and, if needed, tells you before downloading anything.
 
+If you cannot update it and will use the app in Chrome or Firefox, install it anyway with the
+Terminal line, putting `BORREGUIL_SAFARI_ANTIGUO=1` and a space in front (it cannot be done
+with the double click):
+
+```bash
+BORREGUIL_SAFARI_ANTIGUO=1 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/monitoreo-obsnev/borreguil-detector/main/instalador/macos/instalar.command)"
+```
+
+When you open it, its window says at which address to see it in Chrome or Firefox (usually
+http://localhost:8501); keep that window open while you use it.
+
 1. Open the **Terminal** app (in *Applications → Utilities*; or press **Cmd + Space** and
    type "Terminal").
 2. Copy this line, paste it into Terminal and press **Return**:

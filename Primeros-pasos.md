@@ -40,6 +40,17 @@ porque la ventana de la app usa su motor web. Tu versión: Safari → Acerca de 
 anterior, actualiza macOS antes (Ajustes del Sistema → General → Actualización de software);
 el instalador lo comprueba y, si hace falta, te lo dice antes de descargar nada.
 
+Si no puedes actualizarlo y vas a usar la app en Chrome o Firefox, instálala igual con la
+línea de la Terminal, poniendo `BORREGUIL_SAFARI_ANTIGUO=1` y un espacio delante (con el
+doble clic no se puede):
+
+```bash
+BORREGUIL_SAFARI_ANTIGUO=1 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/monitoreo-obsnev/borreguil-detector/main/instalador/macos/instalar.command)"
+```
+
+Al abrirla, su ventana dice en qué dirección verla con Chrome o Firefox (normalmente
+http://localhost:8501); deja esa ventana abierta mientras la usas.
+
 1. Abre la app **Terminal** (en *Aplicaciones → Utilidades*; o pulsa **Cmd + Espacio** y
    escribe «Terminal»).
 2. Copia esta línea, pégala en la Terminal y pulsa **Intro**:
