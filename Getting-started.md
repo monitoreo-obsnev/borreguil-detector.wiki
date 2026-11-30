@@ -34,7 +34,11 @@ The file for your system:
 
 ### On Mac
 
-Like the installers of MonitorEO and eHabitat+. It works on Apple Silicon (M1–M4) and Intel.
+Like the installers of MonitorEO and eHabitat+. It works on Apple Silicon (M1–M4) and Intel,
+with **Safari 16.4 or later** (macOS 13.3 or later, or macOS 11 and 12 with Safari up to
+date), because the app window uses its web engine. Your version: Safari → About Safari. If it
+is older, update macOS first (System Settings → General → Software Update); the installer
+checks it and, if needed, tells you before downloading anything.
 
 1. Open the **Terminal** app (in *Applications → Utilities*; or press **Cmd + Space** and
    type "Terminal").
