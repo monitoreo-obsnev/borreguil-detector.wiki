@@ -92,13 +92,14 @@ app. If there is one, it downloads it, checks it and starts with it; the console
 actualizada". Without internet, it opens with the one it already had. There is no need to
 download it again.
 
-When it opens, the app fetches new or updated models from GitHub; the last line of the side
-panel says whether they are up to date.
+When it opens, the app fetches new or updated models from GitHub. In **Help**, the
+**This installation** card says whether they are up to date.
 
 ## 2. Earth Engine or Planetary Computer
 
-The app computes the variables with one of these two free services. You choose it in the side
-panel, under **Satellite data source**.
+The app computes the variables with one of these two free services. You choose it in
+**1 · Analyse**, under **Satellite data**: **Shared account** and **My account** are Earth Engine;
+the third option is **Microsoft Planetary Computer**.
 
 | | Google Earth Engine | Microsoft Planetary Computer |
 |---|---|---|
@@ -107,49 +108,58 @@ panel, under **Satellite data source**.
 | Radar (Sentinel-1) | Yes (AUC 0.847) | No: it uses a model without radar (AUC 0.833) |
 | Pixel homogeneity and the map of your area | Yes | No |
 
-**With the MonitorEO shared account there is nothing to do.** With the **Google Cloud
-project** field empty, which is how it comes, the app computes like the MonitorEO tools: it
-asks their service for a one-hour permission, renewed by itself, with no sign-in. Each
-computer has some Earth Engine compute hours a month, for non-commercial use; below the
-field, the app says how many you have left.
+**With the MonitorEO shared account there is nothing to do.** **Shared account** is the one
+chosen by default: the app computes like the MonitorEO tools, it asks their service for a one-hour
+permission, renewed by itself, with no sign-in. Each computer has some Earth Engine compute hours
+a month, for non-commercial use; how many you have left is shown in **Help**, on the
+**This installation** card.
 
 **With your own account** (for large maps, or if those hours run out), once per computer:
 
 1. Sign up at https://earthengine.google.com for non-commercial use and create or choose a
    Google Cloud project. Write down its identifier (for example, `ee-yourname`).
-2. In the app, type the project under **Google Cloud project** and click
-   **🔑 Authenticate GEE**.
-3. Choose your Google account in the browser and accept. Then, **✓ Test connection**.
+2. In the app, under **Satellite data**, choose **My account**, type the project under **Your
+   Google Cloud project** and click **Sign in with Google**.
+3. Choose your Google account in the browser and accept. Then, if you want, check that it works
+   with **Test connection**.
 
-The credentials stay on your computer. To go back to the shared account, leave the field
-empty.
+The credentials stay on your computer and the app remembers the project. To go back to the shared
+account, choose **Shared account**.
 
 ## 3. The first test: 20 example points
 
-On the start screen, click **▶ Try with 20 example points from Sierra Nevada**. The app
-analyses 12 alpine wet meadows and 8 places without alpine wet meadow (with Earth Engine, about a minute) and
-shows the results. It is the quickest way to see what it does.
+On the start screen, click **Try an example** (20 points from Sierra Nevada · one minute). The
+app analyses 12 alpine wet meadows and 8 places without alpine wet meadow (with Earth Engine, about
+a minute) and shows the results. It is the quickest way to see what it does. Below the button you
+can download the table of those 20 points.
 
 ## 4. With your points
 
-In the side panel, **Inputs**:
+On the start screen, click **Analyse my points**: **1 · Analyse** opens. On the left there is
+the panel with the options, from top to bottom; on the right, the **Your points and your area**
+map, to check that everything falls where you expect.
 
-- **Have points?** Choose **📁 Upload file** and upload them under **Your points** (KML,
-  GeoJSON, Shapefile or CSV). A Shapefile is uploaded by selecting all its files at once
-  (`.shp`, `.dbf`, `.shx` and `.prj`) or as a `.zip`.
-- **No points?** Choose **🎲 Generate randomly within the area**, give the area and the
-  strategy: **Spread across elevation** (five equal bands), **At random**, **At random, a
-  minimum distance apart** or **By quartiles of a layer**.
-- **Have a layer of probable areas?** With **By quartiles of a layer** you upload a polygon
-  layer (GeoPackage or GeoJSON). If it has a `cuartil` column (1 to 4), the app uses it
-  without asking; if not, you choose the numeric field to compute the quartiles from (1 is the
-  25 % of the polygons with the highest values). 75 % of the points (adjustable) fall in the
-  polygons of quartile 1 and the rest in the others, at random by area. The points carry no
-  label: reviewing them gives alpine wet meadows and absences, and each one keeps its quartile.
-- **Field data in a separate file?** Upload it under **Optional: field points to check the
-  model**. See [Field points](Field-points).
+- **Your area**: a protected area (by its OpenStreetMap name or by its WDPA code), a polygon you
+  upload or draw, or the rectangle **around the points**.
+- **Your points**, under **Point source**:
+  - **Have points?** Choose **Upload a file** and upload them under **Points to be verified**
+    (KML, GeoJSON, Shapefile or CSV). A Shapefile is uploaded by selecting all its files at once
+    (`.shp`, `.dbf`, `.shx` and `.prj`) or as a `.zip`.
+  - **No points?** Choose **Generate random points**, how many (**How many points**, from 30 to
+    1000) and the **Sampling strategy**: **Random points**, **Random but separated by a minimum
+    distance**, **Random but stratified by altitude** or, in 14 protected areas, **Random by
+    probability class** (it appears if your area is one of them).
+  - **Field data in a separate file?** Upload it under **Points already verified for external
+    validation (optional)**. See [Field points](Field-points).
+- **Models to get candidate training points**: the model (see
+  [Which model to choose](English#which-model-to-choose)), whether you want to **use your points
+  to train it** and the presence **threshold**.
+- **Satellite data**: the account (see above) and the **years** of the images.
+- **Aerial images**: which orthophoto the photo of each point comes from, **Worldwide** (ESRI) or
+  **By country**.
 
-Then click **▶ Run pipeline**, at the very bottom of the side panel. With 20 points it takes
-about a minute.
+Then click **Analyse the N points** (the button says how many), at the end of the panel. With 20
+points it takes about a minute. The results come in five views: **Map**, **Table**, **Types**,
+**The model** and **Downloads** (see [Reviewing points](Reviewing-points#the-results)).
 
 **Next step:** [Reviewing points](Reviewing-points).

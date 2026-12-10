@@ -53,7 +53,10 @@ tabla anterior.
 ## 4 · Mapa y 5 · Peso
 
 **4 · Mapa** clasifica cada píxel de la zona y añade la homogeneidad del píxel. En «Por topografía» y en
-«Por topografía y humedad», la topografía la pone el mapa por la cercanía a lagunas y cauces. **5 · Peso** dice
+«Por topografía y humedad», la topografía la pone el mapa por la cercanía a lagunas y cauces. Pincha
+en un píxel del mapa: se abre un globo con su categoría, su probabilidad, su homogeneidad y su
+topografía. Las capas se eligen en el recuadro **▤** de arriba a la derecha, que sale plegado (pasa
+el ratón por encima o púlsalo para abrirlo); debajo está la opacidad de las capas. **5 · Peso** dice
 cuánto pesa cada variable en el modelo y, debajo, cómo son las que más pesan en cada categoría que
 aprende el modelo (cajas, curvas, diferencia estandarizada de medianas o dos variables a la vez), cada una con su color del mapa.
 

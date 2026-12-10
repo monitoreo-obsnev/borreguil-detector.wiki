@@ -53,7 +53,10 @@ previous table.
 
 **4 · Map** classifies every pixel of the area and adds the pixel homogeneity. Under
 "By topography" and "By topography and moisture", the map sets the topography from the closeness
-to lakes and streams. **5 · Weights** says how much each variable weighs in the model and, below, what
+to lakes and streams. Click a pixel of the map: a pop-up opens with its category, its
+probability, its homogeneity and its topography. The layers are chosen in the **▤** box at the
+top right, which comes folded (hover over it or click it to open it); below it is the opacity of
+the layers. **5 · Weights** says how much each variable weighs in the model and, below, what
 the ones that weigh most look like in each category the model learns (boxes, curves, standardized
 median difference or two variables at once), each with its map colour.
 

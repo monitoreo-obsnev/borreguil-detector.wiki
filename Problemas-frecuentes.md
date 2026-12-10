@@ -10,11 +10,11 @@
 | En Mac, la ventana sale en blanco o dice «Este Mac necesita una actualización» | Tu Safari es anterior a la 16.4 (macOS 13.0-13.2 sin actualizar, por ejemplo). Actualiza macOS en **Ajustes del Sistema → General → Actualización de software**: basta con la última versión del tuyo. Mientras, con la app abierta, entra con Chrome o Firefox en la dirección que da la ventana, normalmente http://localhost:8501, (en Safari tampoco se ve). Si no puedes actualizarlo y vas a usar la app en Chrome o Firefox, instálala igual con la línea de la Terminal, poniendo `BORREGUIL_SAFARI_ANTIGUO=1` y un espacio delante (con el doble clic no se puede): `BORREGUIL_SAFARI_ANTIGUO=1 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/monitoreo-obsnev/borreguil-detector/main/instalador/macos/instalar.command)"` (ver [Primeros pasos](Primeros-pasos#en-mac)). |
 | En Mac, la app del Escritorio no se abre | Mira las últimas líneas de `Borreguil/salida.log` en tu carpeta personal. Vuelve a pegar la línea del instalador ([Primeros pasos](Primeros-pasos#en-mac)): repara lo que falte. |
 | La ventana de la app no se abre o sale en blanco | El programa abre entonces el navegador; si tampoco, entra en la dirección que da la consola, normalmente http://localhost:8501. En Windows, la ventana necesita el motor de Edge (*WebView2 Runtime*, developer.microsoft.com/microsoft-edge/webview2). También se puede abrir con `Borreguil --navegador`. |
-| «Sin conexión con GitHub» al final del panel | La app sigue con los modelos que ya tiene. Para recibir los nuevos, la red tiene que dejar salir el puerto 443 (HTTPS) hacia `raw.githubusercontent.com`, el mismo que usa Earth Engine. |
-| Error de Earth Engine | Con tu proyecto: revisa su identificador y vuelve a pulsar **🔑 Autenticar GEE** y **✓ Probar conexión**. Con la cuenta compartida (campo vacío): prueba más tarde o usa tu proyecto. |
+| «Sin conexión con GitHub» en **Ayuda**, en la tarjeta **Esta instalación** | La app sigue con los modelos que ya tiene. Para recibir los nuevos, la red tiene que dejar salir el puerto 443 (HTTPS) hacia `raw.githubusercontent.com`, el mismo que usa Earth Engine. |
+| Error de Earth Engine | Con **Mi cuenta** (en **1 · Analizar → Datos de satélite**): revisa el identificador de **Tu proyecto de Google Cloud** y vuelve a pulsar **Entrar con Google** y **Probar conexión**. Con la **Cuenta compartida**: prueba más tarde o usa tu proyecto. |
 | «Has gastado las horas de cálculo de este mes» | Se han acabado las de la cuenta compartida de MonitorEO. Usa tu propio proyecto (ver [Primeros pasos](Primeros-pasos)) o espera al día 1. |
 | Va muy lento | Usa Earth Engine en vez de Planetary Computer. |
-| El radar sale como «⚪ omitida (solo con Earth Engine)» | Solo se lee con Earth Engine. Con Planetary Computer, la app usa sola la versión del modelo sin radar. |
+| En Resultados, el radar sale como «no se ha leído» | Solo se lee con Earth Engine. Con Planetary Computer, la app usa sola la versión del modelo sin radar. |
 | La homogeneidad sale como «—» | Necesita Earth Engine. |
 | «Al Shapefile le falta .dbf y .shx» | Selecciona a la vez todos sus ficheros (`.shp`, `.dbf`, `.shx` y `.prj`) o súbelo en un `.zip`. |
 | Al subir los puntos de campo, todos salen como pasto húmedo de alta montaña | El fichero no trae columna de etiqueta. Pon una columna `presence` (1 = pasto húmedo de alta montaña, 0 = no). Ver [Puntos de campo](Puntos-de-campo). |
@@ -23,8 +23,8 @@
 | He cambiado solo el tipo de un punto y el modelo no se ha reentrenado | Es lo normal: el modelo solo aprende si hay pasto húmedo de alta montaña. El tipo revisado lo aprende el mapa de tipos al hacer el mapa. Ver [Revisar puntos](Revisar-puntos#el-tipo). |
 | Fuera de Sierra Nevada casi todos los puntos salen húmedos (o secos) | La humedad usa un umbral fijo de NDMI (0,100), puesto para Sierra Nevada. Revisa la humedad de algunos puntos de los dos tipos. Ver [Revisar puntos](Revisar-puntos#fuera-de-sierra-nevada). |
 
-¿Sigue sin funcionar? Usa el botón **💬 Sugerir un cambio o informar de un error** de la app: abre
-una [issue en GitHub](https://github.com/monitoreo-obsnev/borreguil-detector/issues/new/choose) o, sin
+¿Sigue sin funcionar? Pulsa **Sugerencias y errores**, arriba a la derecha de la app: desde ahí
+puedes abrir una [issue en GitHub](https://github.com/monitoreo-obsnev/borreguil-detector/issues/new/choose) o, sin
 cuenta de GitHub, el [formulario anónimo](https://docs.google.com/forms/d/e/1FAIpQLScq7UehnDlaNaYsq9DZNhXc-CxRo57KgdT9e98U0q1xGglRPg/viewform).
 Para que el equipo vea qué pasó, pulsa ahí **→ Enviar los registros de este ordenador** (o
 **Enviar los registros**, debajo del error): enseña las últimas líneas de lo que hizo la app, sin tu

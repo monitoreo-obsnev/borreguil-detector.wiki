@@ -76,8 +76,10 @@ verificados, y con ellos puedes **reentrenar** el modelo o **hacer uno nuevo des
 
 ## Sugerencias y fallos
 
-Para proponer un cambio o avisar de algo que no funciona, usa el botón **💬 Sugerir un cambio o
-informar de un error** de la app (panel lateral, abajo). Tienes dos caminos:
+Para proponer un cambio o avisar de algo que no funciona, pulsa **Sugerencias y errores**, arriba
+a la derecha de la app: lleva a **Ayuda → Sugerir un cambio o informar de un error**. También está
+el desplegable **💬 Sugerir un cambio o informar de un error**, al final del panel de
+**1 · Analizar**. Tienes dos caminos:
 
 - **[Una issue en GitHub](https://github.com/monitoreo-obsnev/borreguil-detector/issues/new/choose)**: pública y con cuenta de GitHub;
   puedes pegar pantallazos y seguir la respuesta.
@@ -89,8 +91,8 @@ informar de un error** de la app (panel lateral, abajo). Tienes dos caminos:
 **Enviar los registros** (desde la versión 1.0.4, como en el asistente de MonitorEO). La app apunta
 lo que hace y los errores que tiene en `registro.log`, en la carpeta **Borreguil** de tu usuario
 (guarda solo lo más reciente). Si algo falla, pulsa **→ Enviar los registros de este ordenador**,
-dentro de **💬 Sugerir un cambio o informar de un error**, o **Enviar los registros**, debajo del
-error. Se abre una ventana con las últimas líneas, **sin tus carpetas, tu nombre de usuario, el del
+en **Ayuda → Sugerir un cambio o informar de un error** (o en el desplegable del panel), o
+**Enviar los registros**, debajo del error. Se abre una ventana con las últimas líneas, **sin tus carpetas, tu nombre de usuario, el del
 ordenador, correos, claves ni tu proyecto de Earth Engine**: léelas, borra o cambia lo que prefieras
 no enviar, di si quieres qué estabas haciendo y en qué parte de la app, y pulsa **Enviar** (o
 **Cancelar**). Van al equipo con el formulario anónimo, en «Texto de la consola».

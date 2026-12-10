@@ -78,8 +78,10 @@ and with them you can **fine-tune** the model or **make a new one from scratch**
 
 ## Suggestions and errors
 
-To suggest a change or report something that does not work, use the **💬 Suggest a change or
-report an error** button of the app (side panel, at the bottom). There are two ways:
+To suggest a change or report something that does not work, click **Suggestions and errors**,
+at the top right of the app: it takes you to **Help → Suggest a change or report an error**. There
+is also the **💬 Suggest a change or report an error** section at the end of the **1 · Analyse**
+panel. There are two ways:
 
 - **[An issue on GitHub](https://github.com/monitoreo-obsnev/borreguil-detector/issues/new/choose)**: public, with a GitHub account;
   you can paste screenshots and follow the answer.
@@ -91,8 +93,9 @@ report an error** button of the app (side panel, at the bottom). There are two w
 
 **Send the logs** (since version 1.0.4, as in the MonitorEO assistant). The app writes what it does
 and the errors it has in `registro.log`, in the **Borreguil** folder of your user (it keeps only the
-newest part). If something fails, press **→ Send the logs of this computer**, inside **💬 Suggest a
-change or report an error**, or **Send the logs**, under the error. A window opens with the newest
+newest part). If something fails, press **→ Send the logs of this computer**, in **Help → Suggest
+a change or report an error** (or in the section of the panel), or **Send the logs**, under the
+error. A window opens with the newest
 lines, **without your folders, user name, computer name, email addresses, keys or your Earth Engine
 project**: read them, delete or change anything you prefer not to send, say if you like what you
 were doing and in which part of the app, and press **Send** (or **Cancel**). They reach the team

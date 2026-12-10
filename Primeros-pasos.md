@@ -92,13 +92,14 @@ normalmente http://localhost:8501. Para abrirla siempre en el navegador:
 app. Si la hay, la descarga, la comprueba y arranca con ella; la consola dice «App
 actualizada». Sin internet, abre con la que ya tenía. No hace falta volver a descargarlo.
 
-Al abrirse, la app trae de GitHub los modelos nuevos o actualizados; la última línea del panel
-lateral dice si están al día.
+Al abrirse, la app trae de GitHub los modelos nuevos o actualizados. En **Ayuda**, la tarjeta
+**Esta instalación** dice si están al día.
 
 ## 2. Earth Engine o Planetary Computer
 
-La app calcula las variables con uno de estos dos servicios gratuitos. Se elige en el panel
-lateral, en **Fuente de datos satelitales**.
+La app calcula las variables con uno de estos dos servicios gratuitos. Se elige en
+**1 · Analizar**, en **Datos de satélite**: **Cuenta compartida** y **Mi cuenta** son Earth Engine;
+la tercera opción es **Microsoft Planetary Computer**.
 
 | | Google Earth Engine | Microsoft Planetary Computer |
 |---|---|---|
@@ -107,50 +108,59 @@ lateral, en **Fuente de datos satelitales**.
 | Radar (Sentinel-1) | Sí (AUC 0,847) | No: usa un modelo sin radar (AUC 0,833) |
 | Homogeneidad del píxel y mapa de tu zona | Sí | No |
 
-**Con la cuenta compartida de MonitorEO no hay que hacer nada.** Con el campo **Proyecto
-de Google Cloud** vacío, que es lo que viene de entrada, la app calcula como las
-herramientas de MonitorEO: pide a su servicio un permiso de una hora, que se renueva solo,
-sin iniciar sesión. Cada ordenador tiene unas horas de cálculo de Earth Engine al mes, para
-uso no comercial; debajo del campo, la app dice cuántas te quedan.
+**Con la cuenta compartida de MonitorEO no hay que hacer nada.** **Cuenta compartida** es la que
+viene elegida: la app calcula como las herramientas de MonitorEO, pide a su servicio un permiso
+de una hora, que se renueva solo, sin iniciar sesión. Cada ordenador tiene unas horas de cálculo
+de Earth Engine al mes, para uso no comercial; cuántas te quedan lo dice **Ayuda**, en la tarjeta
+**Esta instalación**.
 
 **Con tu propia cuenta** (para mapas grandes, o si se acaban esas horas), una sola vez por
 ordenador:
 
 1. Regístrate en https://earthengine.google.com con uso no comercial y crea o elige un
    proyecto de Google Cloud. Anota su identificador (por ejemplo, `ee-tunombre`).
-2. En la app, escribe el proyecto en **Proyecto de Google Cloud** y pulsa
-   **🔑 Autenticar GEE**.
-3. Elige tu cuenta de Google en el navegador y acepta. Después, **✓ Probar conexión**.
+2. En la app, en **Datos de satélite**, elige **Mi cuenta**, escribe el proyecto en **Tu proyecto
+   de Google Cloud** y pulsa **Entrar con Google**.
+3. Elige tu cuenta de Google en el navegador y acepta. Después, si quieres, comprueba que funciona
+   con **Probar conexión**.
 
-Las credenciales se quedan en tu ordenador. Para volver a la cuenta compartida, deja el
-campo vacío.
+Las credenciales se quedan en tu ordenador y la app recuerda el proyecto. Para volver a la cuenta
+compartida, elige **Cuenta compartida**.
 
 ## 3. La primera prueba: 20 puntos de ejemplo
 
-En la pantalla de inicio, pulsa **▶ Probar con 20 puntos de ejemplo de Sierra Nevada**. La app
-analiza 12 pastos húmedos de alta montaña y 8 sitios sin pasto húmedo de alta montaña (con Earth Engine, alrededor de un minuto) y
-enseña los resultados. Es la forma más rápida de ver qué hace.
+En la pantalla de inicio, pulsa **Prueba un ejemplo** (20 puntos de Sierra Nevada · 1 minuto). La
+app analiza 12 pastos húmedos de alta montaña y 8 sitios sin pasto húmedo de alta montaña (con
+Earth Engine, alrededor de un minuto) y enseña los resultados. Es la forma más rápida de ver qué
+hace. Debajo del botón se puede descargar la tabla de esos 20 puntos.
 
 ## 4. Con tus puntos
 
-En el panel lateral, **Datos de entrada**:
+En la pantalla de inicio, pulsa **Analiza mis puntos**: se abre **1 · Analizar**. A la izquierda
+está el panel con las opciones, de arriba abajo; a la derecha, el mapa **Tus puntos y tu zona**,
+para comprobar que todo cae donde esperas.
 
-- **¿Tienes puntos?** Elige **📁 Subir archivo** y súbelos en **Tus puntos** (KML, GeoJSON,
-  Shapefile o CSV). Un Shapefile se sube seleccionando a la vez todos sus ficheros (`.shp`,
-  `.dbf`, `.shx` y `.prj`) o en un `.zip`.
-- **¿No tienes puntos?** Elige **🎲 Generar aleatoriamente en el área**, indica el área y la
-  estrategia: **Repartidos por altitud** (cinco franjas iguales), **Al azar**, **Al azar,
-  separados una distancia mínima** o **Por cuartiles de una capa**.
-- **¿Tienes una capa de áreas probables?** Con **Por cuartiles de una capa** subes una capa de
-  polígonos (GeoPackage o GeoJSON). Si trae una columna `cuartil` (1 a 4), la app la usa sin
-  preguntar; si no, eliges el campo numérico con el que calcular los cuartiles (el 1, el 25 %
-  de los polígonos con los valores más altos). El 75 % de los puntos (ajustable) cae en
-  los polígonos del cuartil 1 y el resto en los demás, al azar según la superficie. Los puntos
-  van sin etiqueta: al revisarlos salen pastos húmedos de alta montaña y ausencias, y cada uno lleva su cuartil.
-- **¿Tienes datos de campo en un fichero aparte?** Súbelos en **Opcional: puntos de campo para
-  comprobar el modelo**. Ver [Puntos de campo](Puntos-de-campo).
+- **Tu zona de estudio**: un área protegida (por su nombre en OpenStreetMap o por su código WDPA),
+  un polígono que subes o dibujas, o el rectángulo **alrededor de los puntos**.
+- **Tus puntos**, en **Origen de los puntos**:
+  - **¿Tienes puntos?** Elige **Subir un archivo** y súbelos en **Puntos pendientes de verificar**
+    (KML, GeoJSON, Shapefile o CSV). Un Shapefile se sube seleccionando a la vez todos sus
+    ficheros (`.shp`, `.dbf`, `.shx` y `.prj`) o en un `.zip`.
+  - **¿No tienes puntos?** Elige **Generar puntos aleatorios**, cuántos (**Cuántos puntos**, de 30
+    a 1000) y **Cómo se reparten**: **Puntos al azar**, **Al azar, separados una distancia
+    mínima**, **Al azar, estratificados por altitud** o, en 14 espacios protegidos, **Al azar, por
+    clase de probabilidad** (sale si tu zona es uno de ellos).
+  - **¿Tienes datos de campo en un fichero aparte?** Súbelos en **Puntos ya verificados para
+    validación externa (opcional)**. Ver [Puntos de campo](Puntos-de-campo).
+- **Modelos para obtener puntos de entrenamiento candidatos**: el modelo (ver
+  [Qué modelo elegir](Home#qué-modelo-elegir)), si quieres **usar tus puntos para entrenarlo** y el
+  **umbral** de presencia.
+- **Datos de satélite**: la cuenta (ver arriba) y los **años** de las imágenes.
+- **Imágenes aéreas**: de qué ortofoto sale la foto de cada punto, **Mundial** (ESRI) o
+  **Por país**.
 
-Después pulsa **▶ Ejecutar pipeline**, abajo del todo en el panel lateral. Con 20 puntos tarda
-alrededor de un minuto.
+Después pulsa **Analizar y ver los resultados**, al final del panel. Con 20 puntos tarda alrededor
+de un minuto. Los resultados salen en cinco vistas: **Mapa**, **Tabla**, **Tipos**, **El modelo** y
+**Descargas** (ver [Revisar puntos](Revisar-puntos#los-resultados)).
 
 **Siguiente paso:** [Revisar puntos](Revisar-puntos).

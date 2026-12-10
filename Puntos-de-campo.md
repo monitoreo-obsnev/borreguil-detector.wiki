@@ -6,15 +6,21 @@ Son los sitios donde ya sabes si hay pasto húmedo de alta montaña, por haberlo
 para **medir cuánto acierta el modelo**, para **reentrenarlo** y para **hacer el mapa de tu
 zona**.
 
-Pueden ir en dos sitios del panel lateral:
+Pueden ir en dos sitios de **Tus puntos**, en el panel de **1 · Analizar**:
 
-- **Dentro de «Tus puntos»**, en una columna `presence`. La app los lee directamente.
-- **En un fichero aparte**, en **Opcional: puntos de campo para comprobar el modelo**. Si un
-  punto de campo está a menos de 20 m de uno de tus puntos, lo etiqueta; si no, lo añade.
+- **En tu fichero de puntos** (**Puntos pendientes de verificar**), en una columna `presence`. La
+  app los lee directamente.
+- **En un fichero aparte**, en **Puntos ya verificados para validación externa (opcional)**. Si
+  un punto de campo está a menos de 20 m de uno de tus puntos, lo etiqueta; si no, lo añade. Con
+  la casilla **No mostrar estos puntos en el mapa, en la tabla ni en los archivos de descarga.**
+  siguen sirviendo para medir cuánto acierta el modelo y, si lo pides, para entrenarlo, pero no
+  se ven: así no tapan los puntos que estás revisando.
 
 ## La plantilla
 
-Descárgala en la pantalla de inicio (**⬇ Descargar la plantilla de datos de puntos (Excel)**).
+Es un Excel. Descárgala en la pantalla de inicio (**Descarga la plantilla de datos de los
+puntos**, debajo de **Analiza mis puntos**) o en **Tus puntos** (**Plantilla de datos de
+puntos**).
 Es la misma para todos los socios. Una fila por punto; solo son obligatorios el punto y
 `presence`:
 
@@ -65,6 +71,6 @@ ausencias.
 
 ## Guardar tu trabajo
 
-En la pestaña **Descargas**, `puntos.geojson` lleva tus puntos con las columnas de la
+En Resultados → **Descargas**, `puntos.geojson` lleva tus puntos con las columnas de la
 plantilla: lo que verificaste, el tipo revisado, quién revisó y con qué certidumbre. La próxima
-vez, súbelo en **Tus puntos** y sigues donde lo dejaste.
+vez, súbelo en **Tus puntos** (**Puntos pendientes de verificar**) y sigues donde lo dejaste.

@@ -39,7 +39,8 @@
 <details><summary><a href="Revisar-puntos">Revisar puntos</a></summary>
 
 - [Quién revisa](Revisar-puntos#quién-revisa)
-- [Las cinco pestañas](Revisar-puntos#las-cinco-pestañas)
+- [Los resultados](Revisar-puntos#los-resultados)
+- [La pantalla 2 · Revisar](Revisar-puntos#la-pantalla-2--revisar)
 - [La ficha de un punto](Revisar-puntos#la-ficha-de-un-punto)
 - [Revisar: sí o no, y el tipo](Revisar-puntos#revisar-sí-o-no-y-el-tipo)
 - [El tipo](Revisar-puntos#el-tipo)
@@ -112,7 +113,8 @@
 <details><summary><a href="Reviewing-points">Reviewing points</a></summary>
 
 - [Who is reviewing](Reviewing-points#who-is-reviewing)
-- [The five tabs](Reviewing-points#the-five-tabs)
+- [The results](Reviewing-points#the-results)
+- [The 2 · Review screen](Reviewing-points#the-2--review-screen)
 - [The card of a point](Reviewing-points#the-card-of-a-point)
 - [Reviewing: yes or no, and the type](Reviewing-points#reviewing-yes-or-no-and-the-type)
 - [The type](Reviewing-points#the-type)

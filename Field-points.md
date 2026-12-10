@@ -6,16 +6,21 @@ They are the places where you already know whether there is an alpine wet meadow
 them or from the orthophoto. They are used to **measure how well the model does**, to
 **retrain it** and to **map your area**.
 
-They can go in two places of the side panel:
+They can go in two places of **Your points**, in the **1 · Analyse** panel:
 
-- **Inside "Your points"**, in a `presence` column. The app reads them directly.
-- **In a separate file**, under **Optional: field points to check the model**. If a field
-  point is less than 20 m from one of your points, it labels it; otherwise, it adds it.
+- **In your points file** (**Points to be verified**), in a `presence` column. The app reads
+  them directly.
+- **In a separate file**, under **Points already verified for external validation (optional)**.
+  If a field point is less than 20 m from one of your points, it labels it; otherwise, it adds
+  it. With the **Do not show them on the map, table or downloads** box ticked they are still used
+  to measure how well the model does and, if you ask for it, to train it, but they are not shown:
+  this way they do not hide the points you are reviewing.
 
 ## The template
 
-Download it on the start screen (**⬇ Download the point data template (Excel)**). It is the
-same for all partners. One row per point; only the point and `presence` are required:
+It is an Excel file. Download it on the start screen (**Download the point data template**,
+below **Analyse my points**) or in **Your points** (**Point data template**). It is the same for
+all partners. One row per point; only the point and `presence` are required:
 
 | Column | Values | Required? |
 |---|---|---|
@@ -63,6 +68,6 @@ alpine wet meadow. It shows how many alpine wet meadows the model gets right, bu
 
 ## Saving your work
 
-Under **Downloads**, `puntos.geojson` carries your points with the template columns: what you
+In Results → **Downloads**, `puntos.geojson` carries your points with the template columns: what you
 verified, the reviewed type, who reviewed and with what certainty. Next time, upload it under
-**Your points** and carry on where you left off.
+**Your points** (**Points to be verified**) and carry on where you left off.
