@@ -2,7 +2,7 @@
 
 # Puntos de campo
 
-Son los sitios donde ya sabes si hay borreguil, por haberlos visitado o por la ortofoto. Sirven
+Son los sitios donde ya sabes si hay pasto húmedo de alta montaña, por haberlos visitado o por la ortofoto. Sirven
 para **medir cuánto acierta el modelo**, para **reentrenarlo** y para **hacer el mapa de tu
 zona**.
 
@@ -21,7 +21,7 @@ Es la misma para todos los socios. Una fila por punto; solo son obligatorios el 
 | Columna | Valores | ¿Obligatoria? |
 |---|---|---|
 | `lon`, `lat` | grados decimales (en un CSV; una capa, en su proyección) | sí |
-| `presence` | `1` borreguil · `0` no borreguil | sí |
+| `presence` | `1` pasto húmedo de alta montaña · `0` no es pasto húmedo de alta montaña | sí |
 | `id` | cualquiera (si falta, la app pone uno) | no |
 | `doubtful` | `1` si no sabes decirlo: no cuenta | no |
 | `environment` | `stream` · `lake` · `slope` | no (solo si `presence` = 1) |
@@ -47,20 +47,20 @@ Es la misma para todos los socios. Una fila por punto; solo son obligatorios el 
 
 ## Incluye ausencias
 
-Los sitios donde has comprobado que **no** hay borreguil (`presence` = 0) valen tanto como los
-borreguiles. Sin ellos no se mide bien cuánto acierta el modelo ni se puede hacer el mapa de
-borreguil sí o no: **la app no se inventa ausencias**.
+Los sitios donde has comprobado que **no** hay pasto húmedo de alta montaña (`presence` = 0) valen tanto como los
+pastos húmedos de alta montaña. Sin ellos no se mide bien cuánto acierta el modelo ni se puede hacer el mapa de
+pasto húmedo de alta montaña sí o no: **la app no se inventa ausencias**.
 
 ## Otros nombres de columna
 
 Si tu fichero ya trae la etiqueta con otro nombre (`Borreguil`, `presencia`, `label`, `clase`…,
 sin distinguir mayúsculas) y valores sí/no, 1/0 (también 1.0/0.0), yes/no o true/false, la app
-la reconoce. Al subir el fichero dice qué columna ha leído y cuántos borreguiles y no
-borreguiles hay. Si la columna existe pero sus valores no se entienden, no se usa ningún punto,
-para no tomar ausencias por borreguiles.
+la reconoce. Al subir el fichero dice qué columna ha leído y cuántos pastos húmedos de alta montaña y
+cuántas ausencias hay. Si la columna existe pero sus valores no se entienden, no se usa ningún punto,
+para no tomar ausencias por pastos húmedos de alta montaña.
 
 **Sin ninguna columna de etiqueta** (solo en el fichero de puntos de campo), cada punto se toma
-como borreguil. Sirve para ver cuántos borreguiles acierta el modelo, pero no aporta
+como pasto húmedo de alta montaña. Sirve para ver cuántos pastos húmedos de alta montaña acierta el modelo, pero no aporta
 ausencias.
 
 ## Guardar tu trabajo

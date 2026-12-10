@@ -4,7 +4,7 @@
 
 Al terminar el análisis, los resultados salen en la pestaña **📍 Verdad terreno**. El
 desplegable **🧭 Modelo usado y acierto con tus puntos de campo** dice qué modelo ha dado la
-probabilidad y, si hay puntos de campo, cuántos borreguiles y ausencias acierta.
+probabilidad y, si hay puntos de campo, cuántos pastos húmedos de alta montaña y ausencias acierta.
 
 ## Quién revisa
 
@@ -19,8 +19,8 @@ descargas (`observer`, `expertise`, `certainty`).
 |---|---|
 | **Mapa de los puntos** | Todos los puntos, coloreados por su resultado. Con **➕ Añadir puntos pinchando en el mapa** añades sitios que conoces. |
 | **Revisar puntos** | La tabla de puntos. Al seleccionar uno sale su ficha y puedes verificarlo, quitarlo o revisar su tipo. |
-| **Resumen de los puntos** | Lo que ha encontrado la app: el reparto de probabilidades (dos grupos separados quieren decir que el modelo distingue bien); cuántos puntos hay de cada resultado, y los tipos de borreguil (ambiente, humedad y homogeneidad), cada categoría con su color, el mismo en toda la app: arroyo verde, laguna azul, ladera amarillo verdoso. |
-| **Variables del modelo** | En qué se fija el modelo: el peso de cada variable y, debajo, las que más pesan comparadas entre grupos, en cajas, curvas de distribución, diferencia estandarizada de medianas o dos a la vez: borreguil frente a no borreguil, o por humedad o ambiente. |
+| **Resumen de los puntos** | Lo que ha encontrado la app: el reparto de probabilidades (dos grupos separados quieren decir que el modelo distingue bien); cuántos puntos hay de cada resultado, y los tipos de pasto húmedo de alta montaña (ambiente, humedad y homogeneidad), cada categoría con su color, el mismo en toda la app: arroyo verde, laguna azul, ladera amarillo verdoso. |
+| **Variables del modelo** | En qué se fija el modelo: el peso de cada variable y, debajo, las que más pesan comparadas entre grupos, en cajas, curvas de distribución, diferencia estandarizada de medianas o dos a la vez: pasto húmedo de alta montaña frente a lo que no lo es, o por humedad o topografía. |
 | **Descargas** | Excel, CSV, `puntos.geojson` (para volver a cargar tu trabajo) y el mapa en HTML. |
 
 ## La ficha de un punto
@@ -28,17 +28,17 @@ descargas (`observer`, `expertise`, `certainty`).
 Al seleccionar una fila en **Revisar puntos**:
 
 - **Lo que más pesa en el modelo**: el valor del punto en las variables que más pesan.
-- **📈 Este punto frente a los borreguiles verdaderos**: para cada variable, dónde cae el punto
-  entre los borreguiles con los que aprendió el modelo (de 0 a 100). La franja verde es la
-  mitad central de ellos; el **rombo rojo**, el no borreguil típico. Si el punto está más cerca
-  del rombo que de la franja, se parece más a un no borreguil.
+- **📈 Este punto frente a los pastos húmedos de alta montaña verdaderos**: para cada variable, dónde cae el punto
+  entre los pastos húmedos de alta montaña con los que aprendió el modelo (de 0 a 100). La franja verde es la
+  mitad central de ellos; el **rombo rojo**, el punto típico que no es pasto húmedo de alta montaña. Si el punto
+  está más cerca del rombo que de la franja, se parece más a lo que no es pasto húmedo de alta montaña.
 - La **ortofoto** con el píxel de 10 m del punto (recuadro amarillo).
 
 ## Revisar: sí o no, y el tipo
 
 Con uno o varios puntos seleccionados, junto al mapa del punto sale la revisión, en dos pasos:
 
-1. **¿Es borreguil?** **Sí**, **No** o **No estoy seguro** (queda como dudoso: no entrena).
+1. **¿Es pasto húmedo de alta montaña?** **Sí**, **No** o **No estoy seguro** (queda como dudoso: no entrena).
    Puedes indicar la **certidumbre**: **alta** (no hay duda), **media** (hay alguna duda) o
    **baja** (es lo más probable, pero hay bastante duda).
 2. **Tipo**, solo si es sí (ver abajo).
@@ -65,7 +65,7 @@ etiqueta y no en el modelo.
 
 Al decir que **sí**, se enciende el tipo, con lo que propone la app ya puesto:
 
-- **Ambiente**: arroyo, laguna o ladera, por la cercanía a lagunas y a los ríos y arroyos de
+- **Topografía**: arroyo, laguna o ladera, por la cercanía a lagunas y a los ríos y arroyos de
   OpenStreetMap.
 - **Humedad**: **húmedo** si el NDMI medio del punto (la humedad de la vegetación) pasa de
   **0,100**; si no, **seco**. Es un valor fijo, puesto para Sierra Nevada.
@@ -77,8 +77,8 @@ Déjalo si lo ves bien mirando la ortofoto, corrígelo si no, o elige **No lo he
 (ese nivel no cuenta como revisado). Lo revisado no se pisa nunca y se aprovecha en dos
 sitios:
 
-- **El mapa de tipos** aprende la humedad solo de los borreguiles con la humedad revisada. Se
-  entrena al hacer el mapa ([Mapa de borreguil](Mapa-de-borreguil)), no al guardar cada
+- **El mapa de tipos** aprende la humedad solo de los pastos húmedos de alta montaña con la humedad revisada. Se
+  entrena al hacer el mapa ([Hacer el mapa](Hacer-el-mapa)), no al guardar cada
   revisión.
 - **La homogeneidad de los demás puntos**: con 5 o más puntos revisados como **homogéneo**, la app toma
   su verdor como «todo verde», y así la homogeneidad se propone con tu criterio.
@@ -90,7 +90,7 @@ El tipo sale de reglas pensadas en Sierra Nevada. En otras montañas conviene re
 - **Humedad**: el 0,100 es fijo. En una zona más lluviosa o más seca puede salir húmedo, o
   seco, casi todo. Revisa la humedad de algunos puntos de los dos tipos: el mapa de tipos la
   aprende de lo que revises.
-- **Ambiente**: las capas de lagunas y de ríos y arroyos de la app solo cubren Sierra Nevada.
+- **Topografía**: las capas de lagunas y de ríos y arroyos de la app solo cubren Sierra Nevada.
   Fuera, un punto es de laguna solo si se ve agua cerca, y los ríos se descargan de
   OpenStreetMap al analizar; si no se pueden descargar, «arroyo» se decide solo por la
   pendiente.
@@ -100,7 +100,7 @@ El tipo sale de reglas pensadas en Sierra Nevada. En otras montañas conviene re
 ## Añadir puntos pinchando en el mapa
 
 En **Mapa de los puntos**, activa **➕ Añadir puntos pinchando en el mapa**, pincha donde sepas
-si hay borreguil y contesta **✓ Aquí hay borreguil**, **✗ Aquí no hay** o **? No estoy seguro**
+si hay pasto húmedo de alta montaña y contesta **Aquí hay pasto húmedo de alta montaña**, **Aquí no hay** o **No estoy seguro/a**
 (con la certidumbre, si quieres). La app lee solo ese punto y dice qué opinaba el modelo antes
 de saber tu respuesta. Es útil en un taller con quien conoce el terreno.
 
@@ -127,4 +127,4 @@ Al guardar una revisión, solo se reentrena si cambia el **sí o el no**. Este m
 [El tipo](#el-tipo). Si solo cambias la topografía, la humedad o la homogeneidad, no tiene nada nuevo
 que aprender.
 
-**Siguiente paso:** [Mapa de borreguil](Mapa-de-borreguil).
+**Siguiente paso:** [Hacer el mapa](Hacer-el-mapa).

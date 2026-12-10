@@ -128,7 +128,7 @@ campo vacío.
 ## 3. La primera prueba: 20 puntos de ejemplo
 
 En la pantalla de inicio, pulsa **▶ Probar con 20 puntos de ejemplo de Sierra Nevada**. La app
-analiza 12 borreguiles y 8 sitios sin borreguil (con Earth Engine, alrededor de un minuto) y
+analiza 12 pastos húmedos de alta montaña y 8 sitios sin pasto húmedo de alta montaña (con Earth Engine, alrededor de un minuto) y
 enseña los resultados. Es la forma más rápida de ver qué hace.
 
 ## 4. Con tus puntos
@@ -146,7 +146,7 @@ En el panel lateral, **Datos de entrada**:
   preguntar; si no, eliges el campo numérico con el que calcular los cuartiles (el 1, el 25 %
   de los polígonos con los valores más altos). El 75 % de los puntos (ajustable) cae en
   los polígonos del cuartil 1 y el resto en los demás, al azar según la superficie. Los puntos
-  van sin etiqueta: al revisarlos salen borreguiles y ausencias, y cada uno lleva su cuartil.
+  van sin etiqueta: al revisarlos salen pastos húmedos de alta montaña y ausencias, y cada uno lleva su cuartil.
 - **¿Tienes datos de campo en un fichero aparte?** Súbelos en **Opcional: puntos de campo para
   comprobar el modelo**. Ver [Puntos de campo](Puntos-de-campo).
 

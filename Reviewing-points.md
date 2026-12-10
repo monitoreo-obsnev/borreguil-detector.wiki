@@ -4,7 +4,7 @@
 
 When the analysis finishes, the results appear under the **📍 Ground truth** tab. The
 **🧭 Model used and accuracy on your field points** section says which model gave the
-probability and, if there are field points, how many borreguiles and absences it gets right.
+probability and, if there are field points, how many alpine wet meadows and absences it gets right.
 
 ## Who is reviewing
 
@@ -19,8 +19,8 @@ map, together with the **certainty** you give. It is all optional and goes into 
 |---|---|
 | **Points map** | All the points, coloured by their result. With **➕ Add points by clicking on the map** you add places you know. |
 | **Review points** | The table of points. Selecting one shows its card, and you can verify it, remove it or review its type. |
-| **Points summary** | What the app has found: how the probabilities are spread (two separate groups mean the model tells them apart well); how many points there are of each result, and the borreguil types (topography, moisture and pixel homogeneity), each category with its colour, the same throughout the app: stream green, lake blue, slope yellow-green. |
-| **Model variables** | What the model looks at: the weight of each variable and, below, the ones that weigh most compared between groups, as boxes, distribution curves, standardized median difference or two at once: borreguil versus not a borreguil, or by moisture or environment. |
+| **Points summary** | What the app has found: how the probabilities are spread (two separate groups mean the model tells them apart well); how many points there are of each result, and the alpine wet meadow types (topography, moisture and pixel homogeneity), each category with its colour, the same throughout the app: stream green, lake blue, slope yellow-green. |
+| **Model variables** | What the model looks at: the weight of each variable and, below, the ones that weigh most compared between groups, as boxes, distribution curves, standardized median difference or two at once: alpine wet meadow versus not, or by moisture or topography. |
 | **Downloads** | Excel, CSV, `puntos.geojson` (to load your work again) and the map as HTML. |
 
 ## The card of a point
@@ -28,10 +28,10 @@ map, together with the **certainty** you give. It is all optional and goes into 
 When you select a row under **Review points**:
 
 - **What weighs most in the model**: the value of the point in the variables that weigh most.
-- **📈 This point vs the real borreguiles**: for each variable, where the point falls among
-  the borreguiles the model learnt from (from 0 to 100). The green band is the middle half of
-  them; the **red diamond**, the typical non-borreguil. If the point is closer to the diamond
-  than to the band, it looks more like a non-borreguil.
+- **📈 This point vs the real alpine wet meadows**: for each variable, where the point falls among
+  the alpine wet meadows the model learnt from (from 0 to 100). The green band is the middle half of
+  them; the **red diamond**, the typical point that is not one. If the point is closer to the diamond
+  than to the band, it looks more like a point that is not an alpine wet meadow.
 - The **orthophoto** with the 10 m pixel of the point (yellow square).
 
 ## Reviewing: yes or no, and the type
@@ -39,7 +39,7 @@ When you select a row under **Review points**:
 With one or more points selected, the review appears next to the map of the point, in two
 steps:
 
-1. **Is it a borreguil?** **Yes**, **No** or **Not sure** (it stays as doubtful: it does not
+1. **Is it an alpine wet meadow?** **Yes**, **No** or **Not sure** (it stays as doubtful: it does not
    train). You can give the **certainty**: **high** (no doubt), **medium** (some doubt) or
    **low** (the most likely answer, but with quite a lot of doubt).
 2. **Type**, only if yes (see below).
@@ -65,7 +65,7 @@ fails mostly on low-certainty points, the error may be in the label rather than 
 
 When you say **yes**, the type turns on, with what the app proposes already set:
 
-- **Environment**: stream, lake or slope, from the closeness to lakes and to the rivers and
+- **Topography**: stream, lake or slope, from the closeness to lakes and to the rivers and
   streams of OpenStreetMap.
 - **Moisture**: **wet** if the mean NDMI of the point (the moisture of the vegetation) is
   above **0.100**; otherwise **dry**. It is a fixed value, set for Sierra Nevada.
@@ -77,8 +77,8 @@ Keep it if it looks right on the orthophoto, correct it if not, or choose **I co
 it** (that level does not count as reviewed). What you review is never overwritten, and it is
 used in two places:
 
-- **The type map** learns moisture only from the borreguiles with reviewed moisture. It is
-  trained when you make the map ([Borreguil map](Borreguil-map)), not each time you save a
+- **The type map** learns moisture only from the alpine wet meadows with reviewed moisture. It is
+  trained when you make the map ([Create the map](Create-the-map)), not each time you save a
   review.
 - **The homogeneity of the other points**: with 5 or more points reviewed as **homogeneous**, the app takes
   their greenness as "all green", so homogeneity is proposed with your own judgement.
@@ -90,7 +90,7 @@ The type comes from rules designed in Sierra Nevada. In other mountains it is wo
 - **Moisture**: the 0.100 is fixed. In a wetter or drier area almost everything may come out
   wet, or dry. Review the moisture of a few points of both kinds: the type map learns it from
   what you review.
-- **Environment**: the app's layers of lakes and of rivers and streams only cover Sierra
+- **Topography**: the app's layers of lakes and of rivers and streams only cover Sierra
   Nevada. Elsewhere, a point is a lake one only if water is seen nearby, and the rivers are
   downloaded from OpenStreetMap during the analysis; if they cannot be downloaded, "stream"
   is decided by the slope alone.
@@ -100,8 +100,8 @@ The type comes from rules designed in Sierra Nevada. In other mountains it is wo
 ## Adding points by clicking on the map
 
 Under **Points map**, turn on **➕ Add points by clicking on the map**, click where you know
-whether there is a borreguil and answer **✓ There is a borreguil**, **✗ There is none** or
-**? Not sure** (with the certainty, if you want). The app reads only that point and says what
+whether there is an alpine wet meadow and answer **There is an alpine wet meadow here**, **There is none here** or
+**Not sure** (with the certainty, if you want). The app reads only that point and says what
 the model thought before knowing your answer. It is useful in a workshop with people who know
 the ground.
 
@@ -128,4 +128,4 @@ learns whether there is an alpine wet meadow; the type is proposed by the rules 
 [The type](#the-type). If you only change the topography, the moisture or the homogeneity, it has
 nothing new to learn.
 
-**Next step:** [Borreguil map](Borreguil-map).
+**Next step:** [Create the map](Create-the-map).

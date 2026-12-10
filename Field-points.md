@@ -2,7 +2,7 @@
 
 # Field points
 
-They are the places where you already know whether there is a borreguil, because you visited
+They are the places where you already know whether there is an alpine wet meadow, because you visited
 them or from the orthophoto. They are used to **measure how well the model does**, to
 **retrain it** and to **map your area**.
 
@@ -20,7 +20,7 @@ same for all partners. One row per point; only the point and `presence` are requ
 | Column | Values | Required? |
 |---|---|---|
 | `lon`, `lat` | decimal degrees (in a CSV; a layer, in its own projection) | yes |
-| `presence` | `1` borreguil · `0` not a borreguil | yes |
+| `presence` | `1` alpine wet meadow · `0` not an alpine wet meadow | yes |
 | `id` | anything (if missing, the app sets one) | no |
 | `doubtful` | `1` if you cannot tell: it does not count | no |
 | `environment` | `stream` · `lake` · `slope` | no (only if `presence` = 1) |
@@ -46,20 +46,20 @@ same for all partners. One row per point; only the point and `presence` are requ
 
 ## Include absences
 
-The places where you have checked there is **no** borreguil (`presence` = 0) are worth as much
-as the borreguiles. Without them, how well the model does cannot be measured properly and the
-borreguil yes-or-no map cannot be made: **the app never invents absences**.
+The places where you have checked there is **no** alpine wet meadow (`presence` = 0) are worth as much
+as the alpine wet meadows. Without them, how well the model does cannot be measured properly and the
+alpine wet meadow yes-or-no map cannot be made: **the app never invents absences**.
 
 ## Other column names
 
 If your file carries the label under another name (`Borreguil`, `presencia`, `label`,
 `clase`…, case-insensitive) with yes/no, 1/0 (also 1.0/0.0), sí/no or true/false values, the
 app recognises it. When you upload the file it says which column it has read and how many
-borreguiles and non-borreguiles there are. If the column exists but its values cannot be
-understood, no point is used, so that absences are never taken as borreguiles.
+alpine wet meadows and absences there are. If the column exists but its values cannot be
+understood, no point is used, so that absences are never taken as alpine wet meadows.
 
 **With no label column at all** (only in the field-points file), every point is taken as a
-borreguil. It shows how many borreguiles the model gets right, but it brings no absences.
+alpine wet meadow. It shows how many alpine wet meadows the model gets right, but it brings no absences.
 
 ## Saving your work
 

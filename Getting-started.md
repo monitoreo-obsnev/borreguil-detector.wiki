@@ -127,7 +127,7 @@ empty.
 ## 3. The first test: 20 example points
 
 On the start screen, click **▶ Try with 20 example points from Sierra Nevada**. The app
-analyses 12 borreguiles and 8 places without borreguil (with Earth Engine, about a minute) and
+analyses 12 alpine wet meadows and 8 places without alpine wet meadow (with Earth Engine, about a minute) and
 shows the results. It is the quickest way to see what it does.
 
 ## 4. With your points
@@ -145,7 +145,7 @@ In the side panel, **Inputs**:
   without asking; if not, you choose the numeric field to compute the quartiles from (1 is the
   25 % of the polygons with the highest values). 75 % of the points (adjustable) fall in the
   polygons of quartile 1 and the rest in the others, at random by area. The points carry no
-  label: reviewing them gives borreguiles and absences, and each one keeps its quartile.
+  label: reviewing them gives alpine wet meadows and absences, and each one keeps its quartile.
 - **Field data in a separate file?** Upload it under **Optional: field points to check the
   model**. See [Field points](Field-points).
 

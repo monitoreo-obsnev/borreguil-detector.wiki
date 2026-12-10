@@ -1,30 +1,33 @@
-*[English version](Borreguil-map)*
+*[English version](Create-the-map)*
 
-# Mapa de borreguil
+# Hacer el mapa
 
-En la pestaña **🌿 Mapa Modelo RF** se entrena un modelo con **tus puntos revisados** y se hace
+En **3 · Hacer el mapa** se entrena un modelo con **tus puntos revisados** y se hace
 el **mapa de tu zona**, píxel a píxel (10 m). Necesita Earth Engine.
 
-Arriba eliges **qué quieres cartografiar**:
+Arriba eliges **Qué quieres cartografiar:**
 
 | Opción | Categorías |
 |---|---|
-| **Borreguil sí o no** (la que viene elegida) | borreguil · no borreguil |
-| Humedad | húmedo · seco |
-| Ambiente y humedad | arroyo, laguna o ladera, y dentro de cada uno húmedo o seco |
+| **Pasto húmedo de alta montaña sí o no** (la que viene elegida) | pasto húmedo de alta montaña · no es pasto húmedo de alta montaña |
+| **Por topografía** | arroyo · laguna · ladera, con el modelo de sí o no: la topografía de cada píxel sale de su cercanía a lagunas y cauces |
+| **Por humedad** | húmedo · seco |
+| **Por topografía y humedad** | arroyo, laguna o ladera y, dentro de cada una, húmedo o seco |
 
 Una línea de estado dice por dónde va cada paso. Los pasos van en orden, cada uno en su
 pestaña.
 
 ## 1 · Datos
 
-- **Muestras**: qué puntos sirven y con qué categoría. En **borreguil sí o no** cuenta cada punto
-  verificado como borreguil o no borreguil (de campo, verificado en la app o añadido en el
-  mapa). En los niveles del tipo, solo los borreguiles con ese nivel revisado. Los dudosos y lo
+- **Muestras**: qué puntos sirven y con qué categoría. En **pasto húmedo de alta montaña sí o no** cuenta cada punto
+  verificado como pasto húmedo de alta montaña o como no (de campo, verificado en la app o añadido en el
+  mapa). En los niveles del tipo, solo los pastos húmedos de alta montaña con ese nivel revisado. Los dudosos y lo
   que solo propone la app no cuentan.
+- **¿Está todo listo para hacer mi mapa?** La respuesta (sí, sí pero poco fiable o todavía
+  no) y un resumen de tus puntos.
 - **¿Son bastantes puntos?** Dónde están tus muestras en la curva de Sierra Nevada (ver abajo) y
   cuántas te faltan para el mínimo.
-- **Variables predictoras**: las que existen como mapa continuo (34: Sentinel-2 y relieve).
+- **Elige las variables predictoras del mapa**: las que existen como mapa continuo (34: Sentinel-2 y relieve).
   Vienen todas marcadas. Las de Sentinel-2 son del inicio de verano (15 jun – 24 jul), del fin
   de verano (1 ago – 29 sep) y estadísticas de junio a septiembre (1 jun – 29 sep) de cada año;
   la «variabilidad» es la desviación típica. Antes se quitan de las imágenes las nubes: en inicio
@@ -35,13 +38,13 @@ pestaña.
 
 ## 2 · Tabla de entrenamiento
 
-**📥 Leer las variables… en Earth Engine** lee el valor de cada variable en el píxel de 10 m de
+**Leer las variables de N muestras en Earth Engine** lee el valor de cada variable en el píxel de 10 m de
 cada muestra: el mismo píxel que después se clasifica. Si verificas o añades puntos después,
 la app avisa de las muestras que faltan por leer.
 
 ## 3 · Modelo
 
-**🌲 Entrenar y validar** valida el Random Forest **por zonas** (cada cuenca, o celda de unos
+**Entrenar y validar** valida el Random Forest **por zonas** (cada cuenca, o celda de unos
 5 km, se predice con un modelo que no ha visto ningún punto de ella) y después entrena el modelo
 final con todas las muestras. El umbral es, de entrada, el de mayor F1 en la validación;
 también se puede usar el de mayor TSS o fijarlo a mano. Si cambian las muestras o las variables, la app avisa de que el modelo es de una
@@ -49,19 +52,18 @@ tabla anterior.
 
 ## 4 · Mapa y 5 · Peso
 
-**4 · Mapa** clasifica cada píxel de la zona y añade la homogeneidad del píxel. En «Borreguil
-sí o no» (casilla **Decir el ambiente de cada píxel de borreguil**, marcada de entrada) y en
-«Ambiente y humedad», el ambiente lo pone el mapa por la cercanía a lagunas y cauces. **5 · Peso** dice
+**4 · Mapa** clasifica cada píxel de la zona y añade la homogeneidad del píxel. En «Por topografía» y en
+«Por topografía y humedad», la topografía la pone el mapa por la cercanía a lagunas y cauces. **5 · Peso** dice
 cuánto pesa cada variable en el modelo y, debajo, cómo son las que más pesan en cada categoría que
 aprende el modelo (cajas, curvas, diferencia estandarizada de medianas o dos variables a la vez), cada una con su color del mapa.
 
 ## ¿Cuántos puntos necesito?
 
 Se repitió este mismo procedimiento, con el VIF (umbral 10), con los 948 puntos revisados de Sierra Nevada (315
-borreguiles), entrenando con 20, 30… hasta 682 puntos al azar y midiendo el acierto en zonas que
+pastos húmedos de alta montaña), entrenando con 20, 30… hasta 682 puntos al azar y midiendo el acierto en zonas que
 el modelo no había visto (10 repeticiones):
 
-| Puntos revisados | Borreguiles | AUC en zonas nuevas | |
+| Puntos revisados | Pastos húmedos de alta montaña | AUC en zonas nuevas | |
 |---|---|---|---|
 | 20 | 7 | 0,896 | por debajo de 50, cambia mucho según qué puntos sean |
 | 50 | 17 | 0,930 | |
@@ -75,7 +77,7 @@ por toda la zona enseñan más que los concentrados en pocos valles.
 ### La curva con tus puntos
 
 En tu zona, lo que vale es la curva con **tus** puntos. En **3 · Modelo**, después de entrenar,
-**📈 Calcular la curva con mis puntos** repite la validación por zonas del modelo, con las mismas
+**¿Mejoraría con más puntos?** → **Calcular la curva de rendimiento** repite la validación por zonas del modelo, con las mismas
 partes. En cada parte, el modelo aprende solo con el 25, el 50 o el 75 % de los puntos de las
 otras zonas, con 3 sorteos de cada fracción; el 100 % es la validación del propio modelo.
 
@@ -102,14 +104,14 @@ Muchas variables dicen casi lo mismo (los índices de verdor, por ejemplo). En *
 De entrada no se quita ninguna. En los dos, la altitud se queda siempre. Se calculan con los
 valores de las muestras, que se leen en **2 · Tabla de entrenamiento**.
 
-El botón **✔ Aplicar el VIF** (o **✔ Aplicar el PCA**) enseña en **1 · Datos** qué variables se
-quedan y por qué, y deja **marcadas solo esas** en **Variables predictoras**. **↺ Volver a
-marcar las de antes** devuelve las que había, por ejemplo para entrenar con todas y comparar.
+El botón **Aplicar el VIF** (o **Aplicar el PCA**) enseña en **1 · Datos** qué variables se
+quedan y por qué, y deja **marcadas solo esas** en **Elige las variables predictoras del mapa**.
+**Volver a marcar las de antes** devuelve las que había, por ejemplo para entrenar con todas y comparar.
 
 El Random Forest no los necesita para acertar, pero con menos variables el modelo es más
 sencillo y su peso se lee mejor. En Sierra Nevada:
 
-| Variables | Cuántas | F1 | Superficie de borreguil |
+| Variables | Cuántas | F1 | Superficie de pasto húmedo de alta montaña |
 |---|---|---|---|
 | Todas | 34 | 0,858 | 1226 ha |
 | VIF ≤ 10 | 14 | 0,865 | 1014 ha |

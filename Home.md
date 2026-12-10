@@ -1,28 +1,30 @@
 *[English version](English)*
 
-# Borreguil · Wet Meadow Finder
+<p align="center"><img src="images/logos.png" alt="Observatorio de Cambio Global de Sierra Nevada, Universidad de Granada, Ministerio de Ciencia, Innovación y Universidades, Cofinanciado por la Unión Europea, Agencia Estatal de Investigación y Biodiversa+" width="850"></p>
+
+<img src="images/logo_app.png" width="120" align="right" alt="Logo de Alpine Wet Meadow Mapper">
+
+**Alpine Wet Meadow Mapper** es una herramienta abierta para encontrar los **pastos húmedos de alta
+montaña** de una zona (cervunales higroturbosos; en inglés, *alpine wet meadows*) y hacer su mapa.
+Combina ortofotos, topografía, Óptico Sentinel-2 y Radar Sentinel-1 con modelos Random Forest
+entrenados en Sierra Nevada. La pueden usar gestores sin experiencia previa, pero el método es
+científico: cada resultado viene con su validación.
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24571286.svg)](https://doi.org/10.5281/zenodo.24571286)
 
-*Buscador y mapa de borreguiles*
-
-Los **borreguiles** son los prados húmedos de alta montaña (cervunales higroturbosos; en
-inglés, *mountain wet meadows*). Esta app ayuda a **encontrarlos en una zona** y a **hacer su
-mapa** con imágenes de satélite, relieve e imagen aérea, y modelos Random Forest entrenados en
-Sierra Nevada. La pueden usar gestores sin experiencia previa, pero el método es científico:
-cada resultado viene con su validación.
-
 ## Qué hace
 
-1. **Mira tus puntos.** Para cada punto calcula variables de Sentinel-1 (radar), Sentinel-2,
-   relieve y textura de la imagen aérea, y un Random Forest entrenado en Sierra Nevada estima
-   la probabilidad de que sea borreguil, y de qué tipo (ambiente, humedad y homogeneidad).
-2. **Te deja revisarlos.** Ves cada punto sobre la ortofoto, lo verificas como borreguil o no
-   borreguil (con quién revisa, su perfil y su certidumbre) y corriges su tipo.
-3. **Hace el mapa de tu zona.** Con los puntos revisados entrena un modelo para tu zona, lo
-   valida por zonas y clasifica cada píxel de 10 m.
+La aplicación tiene tres pasos, como sus pantallas:
 
-¿No tienes puntos? La app los genera al azar en tu zona.
+1. **1 · Analizar.** A partir de datos topográficos, imágenes de satélite y ortofotos, el modelo
+   estima la probabilidad de presencia de pastos húmedos de alta montaña en cada punto, y de qué
+   tipo (topografía, humedad y homogeneidad del píxel).
+2. **2 · Revisar.** Sobre la ortofoto, indicas si cada punto es pasto húmedo de alta montaña (sí,
+   no o no estoy seguro/a), de qué tipo es, con qué certidumbre y, si quieres, un comentario.
+3. **3 · Hacer el mapa.** Con los puntos verificados, un modelo nuevo estima, para cada píxel de
+   10 m de tu zona, la probabilidad de presencia de pastos húmedos de alta montaña y su tipo.
+
+¿No tienes puntos? La aplicación los genera al azar en tu zona.
 
 ## Por dónde empezar
 
@@ -31,7 +33,7 @@ cada resultado viene con su validación.
 | Instalar la app, conectar Earth Engine y hacer la primera prueba | [Primeros pasos](Primeros-pasos) |
 | Preparar mis datos de campo (plantilla, columnas, ausencias) | [Puntos de campo](Puntos-de-campo) |
 | Entender los resultados y revisar los puntos | [Revisar puntos](Revisar-puntos) |
-| Hacer el mapa de borreguil de mi zona y saber cuántos puntos necesito | [Mapa de borreguil](Mapa-de-borreguil) |
+| Hacer el mapa de los pastos húmedos de alta montaña de mi zona y saber cuántos puntos necesito | [Hacer el mapa](Hacer-el-mapa) |
 | Resolver un problema | [Problemas frecuentes](Problemas-frecuentes) |
 
 El [manual completo](https://github.com/monitoreo-obsnev/borreguil-detector/blob/main/MANUAL.md)
@@ -92,3 +94,37 @@ error. Se abre una ventana con las últimas líneas, **sin tus carpetas, tu nomb
 ordenador, correos, claves ni tu proyecto de Earth Engine**: léelas, borra o cambia lo que prefieras
 no enviar, di si quieres qué estabas haciendo y en qué parte de la app, y pulsa **Enviar** (o
 **Cancelar**). Van al equipo con el formulario anónimo, en «Texto de la consola».
+
+## ¿Cómo se cita?
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24571286.svg)](https://doi.org/10.5281/zenodo.24571286)
+
+Si usas Alpine Wet Meadow Mapper en un trabajo, cítalo con su DOI de Zenodo, que lleva siempre a
+la última versión:
+
+> Cazorla, B. P., Alcaraz-Segura, D., & Martínez-López, J. (2026). *Alpine Wet Meadow Mapper: remote
+> sensing and model-assisted ground-truth generation for mapping high-mountain wet meadows* [Computer
+> software]. Zenodo. https://doi.org/10.5281/zenodo.24571286
+
+Cada versión tiene además su propio DOI, en su página de [Zenodo](https://doi.org/10.5281/zenodo.24571286),
+para citar exactamente la que usaste. El [repositorio](https://github.com/monitoreo-obsnev/borreguil-detector)
+da la cita en APA y BibTeX en «Cite this repository».
+
+## Agradecimientos
+
+Alpine Wet Meadow Mapper es un resultado del Proyecto PRESINMED (Preserving the singularity of
+Mediterranean high-mountain biodiversity hotspots: a NBS approach, PCI 2025-163175) de la
+convocatoria Biodiversa+ NBS 2023, financiado por el Programa Plurirregional de España a través
+del Ministerio de Ciencia, Innovación y Universidades (investigador principal: Regino Zamora,
+Universidad de Granada), y del Proyecto EVEREST (PID2023-151939OB-I00), financiado por
+MICIU/AEI/10.13039/501100011033 y por FEDER/UE (investigadores principales: Javier
+Martínez-López y Domingo Alcaraz-Segura, Universidad de Granada).
+
+Los logotipos de las entidades están al principio y al pie de cada página.
+
+## Licencia
+
+Copyright (C) 2026 los autores de este programa.
+[GNU General Public License v3.0 o posterior](https://github.com/monitoreo-obsnev/borreguil-detector/blob/main/LICENSE):
+se puede usar, estudiar y modificar libremente; si se distribuye una versión modificada, hay que
+publicarla también bajo GPL-3.0 y con su código fuente.
