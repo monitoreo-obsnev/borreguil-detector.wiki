@@ -118,8 +118,7 @@ modelo?** tiene tres respuestas:
 
 Con una respuesta «Sí», el modelo se vuelve a entrenar en el momento, sin volver a analizar, y
 cada vez que verificas o añades un punto; la tarjeta **Modelo usado** de Resultados compara el
-acierto en tus puntos. Para usarlo otro día: Resultados → **Descargas** → **Guardar el modelo
-reentrenado** (o **nuevo**). El modelo guardado guarda también tus puntos: si otro día lo eliges
+acierto en tus puntos. Para usarlo otro día: Resultados → **Descargas** → **Guardar modelo entrenado**. El modelo guardado guarda también tus puntos: si otro día lo eliges
 y lo vuelves a reentrenar, se suman a los nuevos.
 
 Al guardar una revisión, solo se reentrena si cambia el **sí o el no**. Este modelo aprende

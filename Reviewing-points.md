@@ -119,8 +119,7 @@ three answers:
 
 With a "Yes" answer, the model is trained again right away, without analysing again, and every
 time you verify or add a point; the **Model used** card in Results compares the accuracy on
-your points. To use it another day: Results → **Downloads** → **Save the fine-tuned model** (or
-**the new model**). The saved model also keeps your points: if you choose it another day and
+your points. To use it another day: Results → **Downloads** → **Save trained model**. The saved model also keeps your points: if you choose it another day and
 fine-tune it again, they are added to the new ones.
 
 When you save a review, it only trains again if the **yes or no** changes. This model only
