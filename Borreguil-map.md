@@ -48,7 +48,7 @@ previous table.
 
 ## 4 · Map and 5 · Weights
 
-**4 · Map** classifies every pixel of the area and adds the purity within the pixel. Under
+**4 · Map** classifies every pixel of the area and adds the pixel homogeneity. Under
 "Borreguil yes or no" (box **Give the environment of each borreguil pixel**, ticked by default)
 and under "Environment and moisture", the map sets the environment from the closeness to lakes
 and streams. **5 · Weights** says how much each variable weighs in the model and, below, what
@@ -102,7 +102,7 @@ Many variables say almost the same (the greenness indices, for instance). Under 
   separates the categories on its own.
 
 By default none is removed. In both, elevation always stays. They are computed from the
-values of the samples, which are read under **2 · Table**.
+values of the samples, which are read under **2 · Training table**.
 
 The **✔ Apply the VIF** (or **✔ Apply the PCA**) button shows under **1 · Data** which variables
 stay and why, and leaves **only those selected** under **Predictor variables**. **↺ Select the

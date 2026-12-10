@@ -105,7 +105,7 @@ lateral, en **Fuente de datos satelitales**.
 | Cuenta | No: de entrada, la cuenta compartida de MonitorEO; o la tuya | No |
 | Velocidad | Segundos: calcula en los servidores de Google | Más lento: descarga las imágenes |
 | Radar (Sentinel-1) | Sí (AUC 0,847) | No: usa un modelo sin radar (AUC 0,833) |
-| Pureza del borreguil y mapa de tu zona | Sí | No |
+| Homogeneidad del píxel y mapa de tu zona | Sí | No |
 
 **Con la cuenta compartida de MonitorEO no hay que hacer nada.** Con el campo **Proyecto
 de Google Cloud** vacío, que es lo que viene de entrada, la app calcula como las

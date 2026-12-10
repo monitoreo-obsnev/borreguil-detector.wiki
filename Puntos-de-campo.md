@@ -26,7 +26,7 @@ Es la misma para todos los socios. Una fila por punto; solo son obligatorios el 
 | `doubtful` | `1` si no sabes decirlo: no cuenta | no |
 | `environment` | `stream` · `lake` · `slope` | no (solo si `presence` = 1) |
 | `moisture` | `wet` · `dry` | no (solo si `presence` = 1) |
-| `purity` | `pure` · `mixed-water` · `mixed-rock` | no (solo si `presence` = 1) |
+| `purity` (homogeneidad del píxel) | `pure` (homogéneo) · `mixed-water` (heterogéneo con agua) · `mixed-rock` (heterogéneo con roca) | no (solo si `presence` = 1) |
 | `method` | `field` · `orthophoto` (la app pone `local knowledge` en los puntos añadidos en el mapa) | recomendada |
 | `date` | `AAAA-MM-DD` | recomendada |
 | `observer` | quién observó o revisó el punto | no |
@@ -40,7 +40,7 @@ Es la misma para todos los socios. Una fila por punto; solo son obligatorios el 
   nombres de columna.
 - **El tipo cuenta por niveles**: un punto con solo `moisture` sirve para el modelo de humedad.
   En español, las columnas y sus valores son: `ambiente` (`arroyo` · `laguna` · `ladera`),
-  `humedad` (`húmedo` · `seco`) y `pureza` (`puro` · `mixto-agua` · `mixto-roca`).
+  `humedad` (`húmedo` · `seco`) y `homogeneidad` (`homogéneo` · `heterogéneo-agua` · `heterogéneo-roca`; también vale `pureza`, con `puro` · `mixto-agua` · `mixto-roca`).
 - La definición de cada valor está en `plantilla/definitions_EN.md` (**borrador**, pendiente de
   acordar con los socios). Usa el mismo criterio en
   todos los puntos.

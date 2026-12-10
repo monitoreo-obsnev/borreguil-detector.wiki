@@ -19,7 +19,7 @@ descargas (`observer`, `expertise`, `certainty`).
 |---|---|
 | **Mapa de los puntos** | Todos los puntos, coloreados por su resultado. Con **➕ Añadir puntos pinchando en el mapa** añades sitios que conoces. |
 | **Revisar puntos** | La tabla de puntos. Al seleccionar uno sale su ficha y puedes verificarlo, quitarlo o revisar su tipo. |
-| **Resumen de los puntos** | Lo que ha encontrado la app: el reparto de probabilidades (dos grupos separados quieren decir que el modelo distingue bien); cuántos puntos hay de cada resultado, y los tipos de borreguil (ambiente, humedad y pureza), cada categoría con su color, el mismo en toda la app: arroyo verde, laguna azul, ladera amarillo verdoso. |
+| **Resumen de los puntos** | Lo que ha encontrado la app: el reparto de probabilidades (dos grupos separados quieren decir que el modelo distingue bien); cuántos puntos hay de cada resultado, y los tipos de borreguil (ambiente, humedad y homogeneidad), cada categoría con su color, el mismo en toda la app: arroyo verde, laguna azul, ladera amarillo verdoso. |
 | **Variables del modelo** | En qué se fija el modelo: el peso de cada variable y, debajo, las que más pesan comparadas entre grupos, en cajas, curvas de distribución, diferencia estandarizada de medianas o dos a la vez: borreguil frente a no borreguil, o por humedad o ambiente. |
 | **Descargas** | Excel, CSV, `puntos.geojson` (para volver a cargar tu trabajo) y el mapa en HTML. |
 
@@ -45,12 +45,16 @@ Con uno o varios puntos seleccionados, junto al mapa del punto sale la revisión
 
 **Mira el píxel, no solo el punto.** Decide por lo que hay dentro del recuadro amarillo (el
 píxel de 10 m del que aprende el mapa); el detector de puntos promedia además unos 50 m
-alrededor. Si el píxel es casi todo roca o agua, dilo en la pureza o marca **No estoy seguro**.
+alrededor. Si el píxel es casi todo roca o agua, márcalo como heterogéneo o marca **No estoy seguro**.
 En el mapa del punto van en azul los ríos y arroyos de OpenStreetMap, y debajo, a cuántos
 metros está el más cercano (para «arroyo», 30 m o menos).
 
-**💾 Guardar la revisión** guarda las dos cosas a la vez. **↩ Deshacer** deshace la última
+**Guardar y siguiente punto** guarda las dos cosas a la vez y pasa al siguiente. **↩ Deshacer** deshace la última
 revisión y **🗑 Quitar del análisis** quita los puntos del mapa, la tabla y las descargas.
+
+**Comentario.** Debajo del tipo hay un cuadro **Comentario (opcional)** para apuntar lo que quieras del punto (qué se ve en la ortofoto, por qué hay dudas). Se guarda con la revisión y sale en las descargas: columna `notes` del GeoJSON y «Comentario» del Excel. Con varios puntos seleccionados se aplica a todos; si se deja vacío, cada punto conserva el suyo.
+
+**Ordenar y seleccionar.** Encima de la lista de puntos se elige qué puntos salen y en qué orden: *Sin revisar*, *Dudosos primero*, *Todos*, *Probabilidad, de menos a más* y *Probabilidad, de más a menos*. Con puntos marcados en la tabla, al pinchar en el mapa en uno de ellos se quita de la selección, y al pinchar en otro se añade (los seleccionados llevan un aro blanco). **Deseleccionar puntos**, junto a «N puntos seleccionados», los quita todos y deja abierto el punto que se estaba mirando.
 
 Los verificados cuentan para medir cuánto acierta el modelo. En **🧭 Modelo usado…**, el
 desplegable **Acierto según la certidumbre y el perfil de quien revisa** separa los aciertos:
@@ -65,9 +69,9 @@ Al decir que **sí**, se enciende el tipo, con lo que propone la app ya puesto:
   OpenStreetMap.
 - **Humedad**: **húmedo** si el NDMI medio del punto (la humedad de la vegetación) pasa de
   **0,100**; si no, **seco**. Es un valor fijo, puesto para Sierra Nevada.
-- **Pureza**: cuánto verde hay en el píxel de 10 m, según su NDVI de inicio de verano. Es
-  **puro** si llega al 75 %; si no, **mixto-agua** si el píxel es agua o toca agua, y
-  **mixto-roca** si no. Necesita Earth Engine.
+- **Homogeneidad del píxel**: cuánto verde hay en el píxel de 10 m, según su NDVI de inicio de verano. Es
+  **homogéneo** si llega al 75 %; si no, **heterogéneo con agua** si el píxel es agua o toca agua, y
+  **heterogéneo con roca** si no. Necesita Earth Engine.
 
 Déjalo si lo ves bien mirando la ortofoto, corrígelo si no, o elige **No lo he podido ver**
 (ese nivel no cuenta como revisado). Lo revisado no se pisa nunca y se aprovecha en dos
@@ -76,8 +80,8 @@ sitios:
 - **El mapa de tipos** aprende la humedad solo de los borreguiles con la humedad revisada. Se
   entrena al hacer el mapa ([Mapa de borreguil](Mapa-de-borreguil)), no al guardar cada
   revisión.
-- **La pureza de los demás puntos**: con 5 o más puntos revisados como **puro**, la app toma
-  su verdor como «todo verde», y así la pureza se propone con tu criterio.
+- **La homogeneidad de los demás puntos**: con 5 o más puntos revisados como **homogéneo**, la app toma
+  su verdor como «todo verde», y así la homogeneidad se propone con tu criterio.
 
 ### Fuera de Sierra Nevada
 
@@ -90,8 +94,8 @@ El tipo sale de reglas pensadas en Sierra Nevada. En otras montañas conviene re
   Fuera, un punto es de laguna solo si se ve agua cerca, y los ríos se descargan de
   OpenStreetMap al analizar; si no se pueden descargar, «arroyo» se decide solo por la
   pendiente.
-- **Pureza**: mira el verde y el agua del propio píxel, así que funciona mejor fuera. Con 5 o
-  más puntos revisados como **puro**, se ajusta a tu zona.
+- **Homogeneidad del píxel**: mira el verde y el agua del propio píxel, así que funciona mejor fuera. Con 5 o
+  más puntos revisados como **homogéneo**, se ajusta a tu zona.
 
 ## Añadir puntos pinchando en el mapa
 
@@ -120,7 +124,7 @@ y lo vuelves a reentrenar, se suman a los nuevos.
 
 Al guardar una revisión, solo se reentrena si cambia el **sí o el no**. Este modelo aprende
 únicamente si hay pasto húmedo de alta montaña; el tipo lo proponen las reglas de
-[El tipo](#el-tipo). Si solo cambias la topografía, la humedad o la pureza, no tiene nada nuevo
+[El tipo](#el-tipo). Si solo cambias la topografía, la humedad o la homogeneidad, no tiene nada nuevo
 que aprender.
 
 **Siguiente paso:** [Mapa de borreguil](Mapa-de-borreguil).

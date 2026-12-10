@@ -17,7 +17,7 @@ result comes with its validation.
 1. **It looks at your points.** For each point it computes variables from Sentinel-1 (radar),
    Sentinel-2, relief and the texture of the aerial image, and a Random Forest trained in
    Sierra Nevada estimates the probability that it is a borreguil, and of which type
-   (environment, moisture and purity).
+   (topography, moisture and pixel homogeneity).
 2. **It lets you review them.** You see each point on the orthophoto, verify it as borreguil or
    not (with who reviews, their profile and their certainty) and correct its type.
 3. **It maps your area.** With the reviewed points it trains a model for your area, validates

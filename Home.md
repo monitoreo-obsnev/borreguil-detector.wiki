@@ -16,7 +16,7 @@ cada resultado viene con su validación.
 
 1. **Mira tus puntos.** Para cada punto calcula variables de Sentinel-1 (radar), Sentinel-2,
    relieve y textura de la imagen aérea, y un Random Forest entrenado en Sierra Nevada estima
-   la probabilidad de que sea borreguil, y de qué tipo (ambiente, humedad y pureza).
+   la probabilidad de que sea borreguil, y de qué tipo (ambiente, humedad y homogeneidad).
 2. **Te deja revisarlos.** Ves cada punto sobre la ortofoto, lo verificas como borreguil o no
    borreguil (con quién revisa, su perfil y su certidumbre) y corriges su tipo.
 3. **Hace el mapa de tu zona.** Con los puntos revisados entrena un modelo para tu zona, lo

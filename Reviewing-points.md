@@ -19,7 +19,7 @@ map, together with the **certainty** you give. It is all optional and goes into 
 |---|---|
 | **Points map** | All the points, coloured by their result. With **➕ Add points by clicking on the map** you add places you know. |
 | **Review points** | The table of points. Selecting one shows its card, and you can verify it, remove it or review its type. |
-| **Points summary** | What the app has found: how the probabilities are spread (two separate groups mean the model tells them apart well); how many points there are of each result, and the borreguil types (environment, moisture and purity), each category with its colour, the same throughout the app: stream green, lake blue, slope yellow-green. |
+| **Points summary** | What the app has found: how the probabilities are spread (two separate groups mean the model tells them apart well); how many points there are of each result, and the borreguil types (topography, moisture and pixel homogeneity), each category with its colour, the same throughout the app: stream green, lake blue, slope yellow-green. |
 | **Model variables** | What the model looks at: the weight of each variable and, below, the ones that weigh most compared between groups, as boxes, distribution curves, standardized median difference or two at once: borreguil versus not a borreguil, or by moisture or environment. |
 | **Downloads** | Excel, CSV, `puntos.geojson` (to load your work again) and the map as HTML. |
 
@@ -46,12 +46,16 @@ steps:
 
 **Look at the pixel, not only the point.** Decide by what is inside the yellow square (the
 10 m pixel the map learns from); the point detector also averages about 50 m around it. If the
-pixel is almost all rock or water, say so in the purity or choose **Not sure**. The map of the
+pixel is almost all rock or water, mark it as heterogeneous or choose **Not sure**. The map of the
 point shows the OpenStreetMap rivers and streams in blue and, below, how many metres away the
 nearest one is (for "stream", 30 m or less).
 
-**💾 Save the review** saves both at once. **↩ Undo** undoes the last review and **🗑 Remove
+**Save and next point** saves both at once and moves to the next one. **↩ Undo** undoes the last review and **🗑 Remove
 from the analysis** removes the points from the map, the table and the downloads.
+
+**Comment.** Below the type there is a **Comment (optional)** box to note anything about the point (what the orthophoto shows, why there is doubt). It is saved with the review and appears in the downloads: `notes` column of the GeoJSON and “Comment” in the Excel. With several points selected it applies to all of them; if left empty, each point keeps its own.
+
+**Sorting and selecting.** Above the list of points you choose which points are shown and in what order: *Not reviewed*, *Doubtful first*, *All*, *Probability, low to high* and *Probability, high to low*. With points ticked in the table, clicking one of them on the map removes it from the selection, and clicking another adds it (selected points have a white ring). **Deselect points**, next to “N points selected”, clears them all and keeps open the point you were looking at.
 
 Verified points count to measure how well the model does. Under **🧭 Model used…**, the
 **Accuracy by the certainty and profile of the reviewer** section splits the hits: if the model
@@ -65,9 +69,9 @@ When you say **yes**, the type turns on, with what the app proposes already set:
   streams of OpenStreetMap.
 - **Moisture**: **wet** if the mean NDMI of the point (the moisture of the vegetation) is
   above **0.100**; otherwise **dry**. It is a fixed value, set for Sierra Nevada.
-- **Purity**: how much green there is in the 10 m pixel, from its early-summer NDVI. It is
-  **pure** from 75 %; otherwise **mixed-water** if the pixel is or touches water, and
-  **mixed-rock** if not. It needs Earth Engine.
+- **Pixel homogeneity**: how much green there is in the 10 m pixel, from its early-summer NDVI. It is
+  **homogeneous** from 75 %; otherwise **heterogeneous with water** if the pixel is or touches water, and
+  **heterogeneous with rock** if not. It needs Earth Engine.
 
 Keep it if it looks right on the orthophoto, correct it if not, or choose **I couldn't see
 it** (that level does not count as reviewed). What you review is never overwritten, and it is
@@ -76,8 +80,8 @@ used in two places:
 - **The type map** learns moisture only from the borreguiles with reviewed moisture. It is
   trained when you make the map ([Borreguil map](Borreguil-map)), not each time you save a
   review.
-- **The purity of the other points**: with 5 or more points reviewed as **pure**, the app takes
-  their greenness as "all green", so purity is proposed with your own judgement.
+- **The homogeneity of the other points**: with 5 or more points reviewed as **homogeneous**, the app takes
+  their greenness as "all green", so homogeneity is proposed with your own judgement.
 
 ### Outside Sierra Nevada
 
@@ -90,8 +94,8 @@ The type comes from rules designed in Sierra Nevada. In other mountains it is wo
   Nevada. Elsewhere, a point is a lake one only if water is seen nearby, and the rivers are
   downloaded from OpenStreetMap during the analysis; if they cannot be downloaded, "stream"
   is decided by the slope alone.
-- **Purity**: it looks at the green and the water of the pixel itself, so it works better
-  elsewhere. With 5 or more points reviewed as **pure**, it adjusts to your area.
+- **Pixel homogeneity**: it looks at the green and the water of the pixel itself, so it works better
+  elsewhere. With 5 or more points reviewed as **homogeneous**, it adjusts to your area.
 
 ## Adding points by clicking on the map
 
@@ -121,7 +125,7 @@ fine-tune it again, they are added to the new ones.
 
 When you save a review, it only trains again if the **yes or no** changes. This model only
 learns whether there is an alpine wet meadow; the type is proposed by the rules in
-[The type](#the-type). If you only change the topography, the moisture or the purity, it has
+[The type](#the-type). If you only change the topography, the moisture or the homogeneity, it has
 nothing new to learn.
 
 **Next step:** [Borreguil map](Borreguil-map).

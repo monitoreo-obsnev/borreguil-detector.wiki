@@ -105,7 +105,7 @@ panel, under **Satellite data source**.
 | Account | No: by default, the MonitorEO shared account; or yours | No |
 | Speed | Seconds: it computes on Google's servers | Slower: it downloads the images |
 | Radar (Sentinel-1) | Yes (AUC 0.847) | No: it uses a model without radar (AUC 0.833) |
-| Borreguil purity and the map of your area | Yes | No |
+| Pixel homogeneity and the map of your area | Yes | No |
 
 **With the MonitorEO shared account there is nothing to do.** With the **Google Cloud
 project** field empty, which is how it comes, the app computes like the MonitorEO tools: it

@@ -49,7 +49,7 @@ tabla anterior.
 
 ## 4 · Mapa y 5 · Peso
 
-**4 · Mapa** clasifica cada píxel de la zona y añade la pureza dentro del píxel. En «Borreguil
+**4 · Mapa** clasifica cada píxel de la zona y añade la homogeneidad del píxel. En «Borreguil
 sí o no» (casilla **Decir el ambiente de cada píxel de borreguil**, marcada de entrada) y en
 «Ambiente y humedad», el ambiente lo pone el mapa por la cercanía a lagunas y cauces. **5 · Peso** dice
 cuánto pesa cada variable en el modelo y, debajo, cómo son las que más pesan en cada categoría que
@@ -100,7 +100,7 @@ Muchas variables dicen casi lo mismo (los índices de verdor, por ejemplo). En *
   categorías por sí sola.
 
 De entrada no se quita ninguna. En los dos, la altitud se queda siempre. Se calculan con los
-valores de las muestras, que se leen en **2 · Tabla**.
+valores de las muestras, que se leen en **2 · Tabla de entrenamiento**.
 
 El botón **✔ Aplicar el VIF** (o **✔ Aplicar el PCA**) enseña en **1 · Datos** qué variables se
 quedan y por qué, y deja **marcadas solo esas** en **Variables predictoras**. **↺ Volver a
