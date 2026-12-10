@@ -16,12 +16,12 @@ científico: cada resultado viene con su validación.
 
 La aplicación tiene tres pasos, como sus pantallas:
 
-1. **1 · Analizar.** A partir de datos topográficos, imágenes de satélite y ortofotos, el modelo
+- **1 · Analizar.** A partir de datos topográficos, imágenes de satélite y ortofotos, el modelo
    estima la probabilidad de presencia de pastos húmedos de alta montaña en cada punto, y de qué
    tipo (topografía, humedad y homogeneidad del píxel).
-2. **2 · Revisar.** Sobre la ortofoto, indicas si cada punto es pasto húmedo de alta montaña (sí,
+- **2 · Revisar.** Sobre la ortofoto, indicas si cada punto es pasto húmedo de alta montaña (sí,
    no o no estoy seguro/a), de qué tipo es, con qué certidumbre y, si quieres, un comentario.
-3. **3 · Hacer el mapa.** Con los puntos verificados, un modelo nuevo estima, para cada píxel de
+- **3 · Hacer el mapa.** Con los puntos verificados, un modelo nuevo estima, para cada píxel de
    10 m de tu zona, la probabilidad de presencia de pastos húmedos de alta montaña y su tipo.
 
 ¿No tienes puntos? La aplicación los genera al azar en tu zona.

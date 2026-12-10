@@ -16,12 +16,12 @@ comes with its validation.
 
 The app has three steps, like its screens:
 
-1. **1 · Set your analysis.** With terrain, satellite and aerial imagery, a model gives the
+- **1 · Set your analysis.** With terrain, satellite and aerial imagery, a model gives the
    probability of finding alpine wet meadows at each point, and of which type (topography,
    moisture and pixel homogeneity).
-2. **2 · Review.** On the orthophotos, you say for each point whether it is an alpine wet meadow
+- **2 · Review.** On the orthophotos, you say for each point whether it is an alpine wet meadow
    (yes, no or not sure), what type it is, how certain you are and, if you want, a comment.
-3. **3 · Create the map.** With the verified points, a new model gives, for each 10-metre pixel
+- **3 · Create the map.** With the verified points, a new model gives, for each 10-metre pixel
    of your area, the probability of alpine wet meadows and their type.
 
 No points? The app generates them at random in your area.
